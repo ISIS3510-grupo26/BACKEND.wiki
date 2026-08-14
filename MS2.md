@@ -137,7 +137,31 @@ Action: Thank them for their honesty, stating that the reasons not to use it are
 ### Interview 4: University Gastronomic Offer
 **Interviewer:** Gabriela Perdomo Quijano | **Techniques:** [Active Listening, Open-ended questions, Probing, Checking]
 
-[Interview](https://github.com/ISIS3510-grupo26/BACKEND/wiki/Interview-4:-University-Gastronomic-Offer)
+## Introduction (30 seconds)
+
+**Action:** Thank the interviewee for participating, explain that the interview seeks to understand how students discover and choose places to eat around the university, and request consent for audio recording.
+
+---
+
+## Questions
+
+| # | Question | Purpose |
+|---|---|---|
+| 1 | How often do you buy food or drinks near the university during a normal week? | Understand the participant's eating habits and exposure to the problem. |
+| 2 | Which places do you usually visit to eat or drink? | Identify the user's current gastronomic ecosystem. |
+| 3 | How did you first discover those places? | Understand the main discovery channels students use. |
+| 4 | How do you normally decide where to eat? | Identify the factors that drive decision-making. |
+| 5 | What information do you want to know before trying a new place? | Discover which information is most valuable before visiting a restaurant. |
+| 6 | Are there places you know exist but have never visited? Why? | Validate whether awareness translates into exploration. |
+| 7 | Tell me about the last new place you discovered. How did you find it? | Understand real experiences of discovering restaurants. |
+| 8 | What do you do when you want to try something new but don't know your options? | Identify current workarounds. |
+| 9 | Have you ever found it difficult to decide where to eat? | Explore moments of friction in the experience. |
+| 10 | Have you ended up eating somewhere familiar even though you wanted something different? Why? | Understand barriers preventing exploration. |
+| 11 | Do you think you know most of the food options around campus? Why? | Evaluate the perception of the existing offer. |
+| 12 | If you could improve one thing about how you find places to eat, what would it be? | Identify opportunities without suggesting a solution. |
+
+**Evidence: ** [Transcript](https://github.com/ISIS3510-grupo26/BACKEND/wiki/Interview-4:-University-Gastronomic-Offer)
+
 
 # Interview 5: Content Centralization
 **Interviewer:** Alejandro Enrique Vides Vivero | **Techniques:** [Active Listening, Open-ended questions, Probing]
@@ -164,7 +188,7 @@ Action: Thank them for their honesty, stating that the reasons not to use it are
 | 12 | If you could change one thing about how you find, save, or access content across platforms, what would you change? | To discover improvement opportunities directly from the user without suggesting a specific solution or assuming that centralization is necessarily the answer. |
 
 
-## Evidence
+## Evidence: ** 
 ---
 
 ## [2 POINTS] INTERVIEW SUMMARY PODCAST & INDIVIDUAL RECORDINGS
@@ -186,6 +210,10 @@ Action: Thank them for their honesty, stating that the reasons not to use it are
 
 ### Complete Individual Interview Recordings
 Interviews:
+
+* Interview 4: University Gastronomic Offer
+[Transcript](https://github.com/ISIS3510-grupo26/BACKEND/wiki/Interview-4:-University-Gastronomic-Offer)
+
 
 ---
 
