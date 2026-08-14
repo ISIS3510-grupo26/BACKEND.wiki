@@ -312,23 +312,5 @@ Action: Thank them for their honest feedback and ask if you can reach out in the
 
 **[Name 3-6]:** [Follow same format]
 
----
 
-## 📋 SUBMISSION CHECKLIST
-
-✅ **[0 pts]** 4 selected problems listed clearly  
-✅ **[2 pts]** Interview structure for all 6 interviews with questions & purposes  
-✅ **[2 pts]** Podcast summary ≤5 min + full transcripts for all 6 interviews  
-✅ **[2 pts]** 4 complete situations per interview using What-How-Why methodology  
-✅ **[2 pts]** Minimum 2 journey maps supported by interview data with visuals  
-✅ **[1 pt]** Brainstorming process description + all solutions generated + derivation methodology  
-✅ **[1 pt]** Video of low-fidelity prototype with explanation + team contribution evidence  
-✅ **All members** conducted at least 1 interview each  
-✅ **All members** contributed to prototype and video with documented evidence  
-✅ **All links** working and properly formatted  
-✅ **Wiki format** with clear navigation and structure  
-
-**Total Points Possible:** 10 points
-
----
 
