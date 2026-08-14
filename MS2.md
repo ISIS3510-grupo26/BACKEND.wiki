@@ -60,29 +60,46 @@ Action: Thank them for their honest feedback and ask if you can reach out in the
 Introduction (30 seconds)
 Hi, we are conducting a short interview to understand people's experiences and problems when using parking lots. There are no right or wrong answers—we're interested in your personal experience. The interview will take around 5 minutes.
 
-Question 1: General experience
+1: General experience
 
 How often do you use parking lots, and what do you usually use them for?
 
 Purpose: Understand the main situations in whic the interviewee is exposed to the problem 
 
 2. Recent experience
+
 Think about the last time you used a parking lot. Can you briefly walk me through the experience from when you arrived until you left?
+
 Puprose: Understand the full experience of the interviewee at all times when using parking lots
+
 3. Finding a parking lot
+
 When you need to park somewhere, how do you usually find a parking lot? What information do you look for before choosing one?
+
 Purpose: Understand the thought process of choosing a parking lot in preparation before the person leaves the house
+
 4. Availability & waiting
+
 Have you ever arrived at a parking lot and found it full, or had to spend a long time waiting or looking for a space? What happened?
+
 Purpose: Bring up common problems people experience when arriving to a parking lot to see if the intrviewee has experienced it
+
 5. Information problems
+
 Have you ever had trouble because you didn't know something about a parking lot beforehand, such as its price, opening hours, availability, payment methods, or location?
+
 Purpose: Bring up common problems people experience when looking for a parking lot to see if the intrviewee has experienced it
+
 6. Entering and leaving
+
 What problems, if any, have you experienced when entering, paying, or leaving a parking lot? For example, queues, payment problems, or delays.
+
 Purpose: Bring up common problems people experience when leaving a parking lot to see if the intrviewee has experienced it
+
 7. Ideal solution
+
 If you could change or improve one thing about the parking experience, what would it be?
+
 Purpose: Give a final space for the interviewee to state their biggest issue with parking lots and see how they would like to have it fixed
 
 ### Interview 3-6: [Follow same structure as Interview 1]
