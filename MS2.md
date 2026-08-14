@@ -59,10 +59,13 @@ Action: Thank them for their honest feedback and ask if you can reach out in the
 
 Introduction (30 seconds)
 Hi, we are conducting a short interview to understand people's experiences and problems when using parking lots. There are no right or wrong answers—we're interested in your personal experience. The interview will take around 5 minutes.
-Questions
+
 Question 1: General experience
+
 How often do you use parking lots, and what do you usually use them for?
+
 Purpose: Understand the main situations in whic the interviewee is exposed to the problem 
+
 2. Recent experience
 Think about the last time you used a parking lot. Can you briefly walk me through the experience from when you arrived until you left?
 Puprose: Understand the full experience of the interviewee at all times when using parking lots
