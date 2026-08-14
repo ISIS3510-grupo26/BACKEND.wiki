@@ -256,6 +256,33 @@ Interviews:
 - **How:** [User experience] - The user describes approaching strangers as scary and the first meetup as uncomfortable, since there is no shared topic to start from. The user recognizes it turns out easier than expected once the courage is found, but usually the courage does not arrive.
 - **Why:** [Root causes] - The social cost of initiating is paid entirely upfront and by one person, with a real risk of rejection. There is no context that legitimizes the approach, so avoiding it is the low risk default.
 
+
+### Interview 4 Situations
+
+**Situation 4.1: Relying on friends to discover new places**
+
+- **What:** [Observable behavior] - When looking for a new place to eat near the university, the user usually asks friends for recommendations or looks on TikTok.
+- **How:** [User experience] - The user relies on recommendations from people she knows to decide whether a new place is worth trying, rather than discovering most places independently.
+- **Why:** [Root causes] - Recommendations from friends provide a level of trust and confidence when choosing an unfamiliar place, reducing the uncertainty of trying somewhere new.
+
+**Situation 4.2: Choosing familiar places over unknown options**
+
+- **What:** [Observable behavior] - Even though the user knows there are places near the university that she has never visited, she usually chooses restaurants she already knows.
+- **How:** [User experience] - The user prefers to "play it safe" because she is concerned about spending money on food that she may not like.
+- **Why:** [Root causes] - Trying an unfamiliar restaurant involves financial uncertainty. If the food is disappointing, the user feels that she has wasted her money, making familiar restaurants the safer choice.
+
+**Situation 4.3: Choosing based on budget and available time**
+
+- **What:** [Observable behavior] - When deciding where to eat, the user considers her budget and how much time she has, often choosing places inside or very close to the university.
+- **How:** [User experience] - When she has limited time between classes, she prefers nearby options because leaving campus and returning before class is not practical.
+- **Why:** [Root causes] - Her class schedule limits the time available for eating, while her budget limits which options are affordable. These constraints make convenience and familiarity more important than trying new places.
+
+**Situation 4.4: Knowing places exist but not exploring them**
+
+- **What:** [Observable behavior] - The user knows that there are places around the university that she has never tried, but she continues visiting places she already knows.
+- **How:** [User experience] - The user considers her knowledge of the available food options to be relatively good, but recognizes that there are still places she could try. However, she tends to remain with familiar options unless a friend recommends going somewhere new.
+- **Why:** [Root causes] - Knowing that a restaurant exists is not enough to motivate the user to visit it. Lack of familiarity with the food and uncertainty about whether it will be worth the money create a barrier to exploration.
+
 ### Interview 2-6 Situations: [Repeat 1.1-1.4 format for each interview] 
 
 ---
