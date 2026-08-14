@@ -137,13 +137,13 @@ Action: Thank them for their honesty, stating that the reasons not to use it are
 ### Interview 4: University Gastronomic Offer
 **Interviewer:** Gabriela Perdomo Quijano | **Techniques:** [Active Listening, Open-ended questions, Probing, Checking]
 
-# Introduction (30 seconds)
+### Introduction (30 seconds)
 
 **Action:** Thank the interviewee for participating, explain that the interview seeks to understand how students discover and choose places to eat around the university, and request consent for audio recording.
 
 ---
 
-# Questions
+### Questions
 
 | # | Question | Purpose |
 |---|---|---|
