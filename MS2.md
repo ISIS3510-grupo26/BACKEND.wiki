@@ -103,7 +103,7 @@ If you could change or improve one thing about the parking experience, what woul
 Purpose: Give a final space for the interviewee to state their biggest issue with parking lots and see how they would like to have it fixed
 
 
-### Interview 3: Free time gaps between classes
+### Interview 3: Free time matching at u
 **Interviewer:** Esteban Alvarado | **Techniques:** [Active Listening, Open-ended questions, Probing, Checking]
 
 Introduction (20 Seconds)
