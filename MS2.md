@@ -102,7 +102,40 @@ If you could change or improve one thing about the parking experience, what woul
 
 Purpose: Give a final space for the interviewee to state their biggest issue with parking lots and see how they would like to have it fixed
 
-### Interview 3-6: [Follow same structure as Interview 1]
+
+### Interview 3: Free time gaps between classes
+**Interviewer:** Esteban Alvarado | **Techniques:** [Active Listening, Open-ended questions, Probing, Checking]
+
+Introduction (20 Seconds)
+Action: Introduce yourself and state that you are trying to understand how students experience the time between their classes. Make clear there are no right or wrong answers..
+
+Question 1: The Situation
+Question: "Tell me about the last time you had a two or three-hour gap between classes. What did you do, and who else was around you?"
+Purpose: To get to know the interviewee and understand the problem inside a concrete situation, capturing the context and the people involved, which is the raw material for the What-How-Why-Who analysis.
+
+Question 2: The Feeling
+Question: "When that happened, how did you feel about it?"
+Purpose: To find out whether the gap is actually a problem for them or time they enjoy alone, and to collect the emotional data needed for the journey map.
+
+Question 3: Current Workarounds
+Question: "After that happened, what did you do to find someone to spend that time with?"
+Purpose: To clarify the workaround they already use and locate the exact point where finding company breaks down.
+
+Question 4: The Barrier
+Question: "What made that hard, or what stopped you from even trying?"
+Purpose: To surface the real barrier, whether it is not knowing who is free, not wanting to bother other people, or simply not caring enough about it.
+
+Question 5: Confirming the Insight
+Question: "So if I understood correctly, the problem is not that you don't want company, it's that you have no way of knowing who's available, is that right?"
+Purpose: To confirm that the interviewer heard correctly and avoid assuming a need the interviewee never expressed. The wording is adapted to what the person actually said.
+
+Question 6: Solution Validation
+Question: "We're thinking about an app that connects students who have a free gap at the same time and suggests something simple to do together. Would you use it, and why or why not?"
+Purpose: To test the concept only at the end, once the experience has been described without influence. This is a leading question used deliberately as a last resource to validate or refute the main hypothesis.
+
+Closing (20 Seconds)
+Action: Thank them for their honesty, stating that the reasons not to use it are more valuable than the reasons to use it, and ask if you can reach out in the future when a prototype exists.
+**Evidence:** [Photo/screenshot of interviewer] | [Git commit link] | [Audio: Interview_3.mp3] | [Transcript: Interview_3.md]
 
 ---
 
