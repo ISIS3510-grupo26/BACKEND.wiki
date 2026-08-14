@@ -1,23 +1,6 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>MS2 Activity - User Research &amp; Prototyping | Complete Deliverable</h1>
-<p><strong>Team Members:</strong> [Names]  |  <strong>Course:</strong> [Course Name]  |  <strong>Date:</strong> [DD/MM/YYYY]  |  <strong>Project:</strong> [Title]</p>
-<hr>
-<h2>[0 POINTS] SELECTED PROBLEMS</h2>
-<h3>Problem 1: [Title]</h3>
-<p><strong>Domain:</strong> [Category] | <strong>Who is affected:</strong> [Users] | <strong>Why it matters:</strong> [Significance]</p>
-<h3>Problem 2: [Title]</h3>
-<p><strong>Domain:</strong> [Category] | <strong>Who is affected:</strong> [Users] | <strong>Why it matters:</strong> [Significance]</p>
-<h3>Problem 3: [Title]</h3>
-<p><strong>Domain:</strong> [Category] | <strong>Who is affected:</strong> [Users] | <strong>Why it matters:</strong> [Significance]</p>
-<h3>Problem 4: [Title]</h3>
-<p><strong>Domain:</strong> [Category] | <strong>Who is affected:</strong> [Users] | <strong>Why it matters:</strong> [Significance]</p>
-<hr>
-
-<h3>Individual Reflections</h3>
-<p><strong>[Name 1]:</strong> I conducted Interview 1, designed the wireframes for the prototype, and contributed to journey map ideation. I learned [key learning]. Challenge faced: [Challenge]. <a href="https://claude.ai/chat/github-link">Commit links</a></p>
-<p><strong>[Name 2]:</strong> [Contribution summary] | [Challenge] | [Learning] | <a href="https://claude.ai/chat/github-link">Commit links</a></p>
-<p><strong>[Name 3-6]:</strong> [Follow same format]</p>
 ## [0 POINTS] SELECTED PROBLEMS
 
 ### Problem 1: free time matching at the University
