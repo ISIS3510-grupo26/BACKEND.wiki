@@ -1,31 +1,15 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>MS2 Activity - User Research &amp; Prototyping | Complete Deliverable</h1>
-## [0 POINTS] SELECTED PROBLEMS
+##SELECTED PROBLEMS
 
 ### Problem 1: free time matching at the University
-**Who is affected:** Students who have free time in the university and do not know what to do with it | **Why it matters:** it does matter because people get bored in the time, or do not know what to do about it 
-
 ### Problem 2: Available Parking lots in the university
-**Who is affected:**  | **Why it matters:** [Significance]
-
 ### Problem 3: University Gastronomic Offer
-**Domain:** [Category] | **Who is affected:** [Users] | **Why it matters:** [Significance]
-
 ### Problem 4: content centralization
-**Domain:** [Category] | **Who is affected:** [Users] | **Why it matters:** [Significance]
-
 ---
 
-## [2 POINTS] INTERVIEW STRUCTURE & EXECUTION
-Interviewer | Interview | Problem | Date | Participant Profile | Duration
--- | -- | -- | -- | -- | --
-[Tomas Diaz] |  | free time matching in the university | 14/08/26 | [Age, background] | X min
-[Name 2] | #2 | Problem 2 | DD/MM | [Age, background] | X min
-[Name 3] | #3 | Problem 3 | DD/MM | [Age, background] | X min
-[Name 4] | #4 | Problem 1 | DD/MM | [Age, background] | X min
-[Name 5] | #5 | Problem 2 | DD/MM | [Age, background] | X min
-[Name 6] | #6 | Problem 4 | DD/MM | [Age, background] | X min
+##INTERVIEW STRUCTURE & EXECUTION
 
 ### Interview 1: Free time at the university
 **Interviewer:** Tomas Diaz | **Techniques:** [Active Listening, Open-ended questions, Probing]
@@ -70,7 +54,35 @@ Closing (30 Seconds)
 Action: Thank them for their honest feedback and ask if you can reach out in the future if you build a prototype.
 **Evidence:** [Photo/screenshot of interviewer] | [Git commit link] | [Audio: Interview_1.mp3] | [Transcript: Interview_1.md]
 
-### Interview 2-6: [Follow same structure as Interview 1]
+### Interview 2: Parking Lots
+**Interviewer:** Lucas Galindo | **Techniques:** [Active Listening, Open-ended questions, Pivoting]
+
+Introduction (30 seconds)
+Hi, we are conducting a short interview to understand people's experiences and problems when using parking lots. There are no right or wrong answers—we're interested in your personal experience. The interview will take around 5 minutes.
+Questions
+1. General experience
+How often do you use parking lots, and what do you usually use them for?
+Purpose: Understand the main situations in whic the interviewee is exposed to the problem 
+2. Recent experience
+Think about the last time you used a parking lot. Can you briefly walk me through the experience from when you arrived until you left?
+Puprose: Understand the full experience of the interviewee at all times when using parking lots
+3. Finding a parking lot
+When you need to park somewhere, how do you usually find a parking lot? What information do you look for before choosing one?
+Purpose: Understand the thought process of choosing a parking lot in preparation before the person leaves the house
+4. Availability & waiting
+Have you ever arrived at a parking lot and found it full, or had to spend a long time waiting or looking for a space? What happened?
+Purpose: Bring up common problems people experience when arriving to a parking lot to see if the intrviewee has experienced it
+5. Information problems
+Have you ever had trouble because you didn't know something about a parking lot beforehand, such as its price, opening hours, availability, payment methods, or location?
+Purpose: Bring up common problems people experience when looking for a parking lot to see if the intrviewee has experienced it
+6. Entering and leaving
+What problems, if any, have you experienced when entering, paying, or leaving a parking lot? For example, queues, payment problems, or delays.
+Purpose: Bring up common problems people experience when leaving a parking lot to see if the intrviewee has experienced it
+7. Ideal solution
+If you could change or improve one thing about the parking experience, what would it be?
+Purpose: Give a final space for the interviewee to state their biggest issue with parking lots and see how they would like to have it fixed
+
+### Interview 3-6: [Follow same structure as Interview 1]
 
 ---
 
