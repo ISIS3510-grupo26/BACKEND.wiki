@@ -4,10 +4,10 @@
 ## [0 POINTS] SELECTED PROBLEMS
 
 ### Problem 1: free time matching at the University
-**Domain:** [Category] | **Who is affected:** [Users] | **Why it matters:** [Significance]
+**Who is affected:** Students who have free time in the university and do not know what to do with it | **Why it matters:** it does matter because people get bored in the time, or do not know what to do about it 
 
 ### Problem 2: Available Parking lots in the university
-**Domain:** [Category] | **Who is affected:** [Users] | **Why it matters:** [Significance]
+**Who is affected:**  | **Why it matters:** [Significance]
 
 ### Problem 3: University Gastronomic Offer
 **Domain:** [Category] | **Who is affected:** [Users] | **Why it matters:** [Significance]
