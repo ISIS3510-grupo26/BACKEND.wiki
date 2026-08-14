@@ -172,6 +172,27 @@ Interviews:
 
 **Situation 1.4: [Title]** | **What:** [Description] | **How:** [User experience] | **Why:** [Root causes]
 
+### Interview 3 Situations
+**Situation 3.1: Studying alone in the library during the gap**
+- **What:** [Observable behavior] - During a two or three hour gap between classes, the user goes to the library to study, surrounded by many other students but interacting with none of them.
+- **How:** [User experience] - The user works productively at first and feels good about using the time well, but as the hours pass that feeling turns into loneliness because there is nobody to talk to. Being physically surrounded by students makes the isolation more noticeable, not less.
+- **Why:** [Root causes] - The user is in their last semester and most of their friends have already graduated or no longer share classes with them. The schedule overlap that used to create company disappeared and nothing replaced it.
+
+**Situation 3.2: Eating alone with no one to share the table**
+- **What:** [Observable behavior] - After studying, the user buys a snack or lunch and eats it alone somewhere on campus.
+- **How:** [User experience] - The user feels uncomfortable rather than simply bored, specifically because there is no one to sit at a table with. This is the moment where the discomfort peaks during the gap.
+- **Why:** [Root causes] - Meals are a social ritual, so doing it alone makes the lack of company visible in a way that studying alone does not. The user does not know who else is free at that exact hour to invite.
+
+**Situation 3.3: Asking around in class for people with a matching schedule**
+- **What:** [Observable behavior] - The user tries to solve the problem by asking classmates whether they have a similar schedule and a comparable free block.
+- **How:** [User experience] - The search is manual and one by one, done in person during class, and depends on guessing who might be available. The user wants to split the gap between productive alone time and time spent meeting new people.
+- **Why:** [Root causes] - There is no shared visibility of who is free at the same moment. Class schedules are private information, so the only available method is asking people individually and hoping for an overlap.
+
+**Situation 3.4: Backing out of approaching strangers**
+- **What:** [Observable behavior] - Faced with the option of walking up to unknown students to invite them, the user chooses to stay alone instead.
+- **How:** [User experience] - The user describes approaching strangers as scary and the first meetup as uncomfortable, since there is no shared topic to start from. The user recognizes it turns out easier than expected once the courage is found, but usually the courage does not arrive.
+- **Why:** [Root causes] - The social cost of initiating is paid entirely upfront and by one person, with a real risk of rejection. There is no context that legitimizes the approach, so avoiding it is the low risk default.
+
 ### Interview 2-6 Situations: [Repeat 1.1-1.4 format for each interview] 
 
 ---
