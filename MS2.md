@@ -13,41 +13,12 @@
 <h3>Problem 4: [Title]</h3>
 <p><strong>Domain:</strong> [Category] | <strong>Who is affected:</strong> [Users] | <strong>Why it matters:</strong> [Significance]</p>
 <hr>
-<h2>[2 POINTS] INTERVIEW STRUCTURE &amp; EXECUTION</h2>
-
-Interviewer | Interview | Problem | Date | Participant Profile | Duration
--- | -- | -- | -- | -- | --
-[Tomas Diaz] |  | free time matching in the university | 14/08/26 | [Age, background] | X min
-[Name 2] | #2 | Problem 2 | DD/MM | [Age, background] | X min
-[Name 3] | #3 | Problem 3 | DD/MM | [Age, background] | X min
-[Name 4] | #4 | Problem 1 | DD/MM | [Age, background] | X min
-[Name 5] | #5 | Problem 2 | DD/MM | [Age, background] | X min
-[Name 6] | #6 | Problem 4 | DD/MM | [Age, background] | X min
-
 
 <h3>Individual Reflections</h3>
 <p><strong>[Name 1]:</strong> I conducted Interview 1, designed the wireframes for the prototype, and contributed to journey map ideation. I learned [key learning]. Challenge faced: [Challenge]. <a href="https://claude.ai/chat/github-link">Commit links</a></p>
 <p><strong>[Name 2]:</strong> [Contribution summary] | [Challenge] | [Learning] | <a href="https://claude.ai/chat/github-link">Commit links</a></p>
 <p><strong>[Name 3-6]:</strong> [Follow same format]</p>
 <hr>
-<h2>📋 SUBMISSION CHECKLIST</h2>
-<p>✅ <strong>[0 pts]</strong> 4 selected problems listed clearly<br>
-✅ <strong>[2 pts]</strong> Interview structure for all 6 interviews with questions &amp; purposes<br>
-✅ <strong>[2 pts]</strong> Podcast summary ≤5 min + full transcripts for all 6 interviews<br>
-✅ <strong>[2 pts]</strong> 4 complete situations per interview using What-How-Why methodology<br>
-✅ <strong>[2 pts]</strong> Minimum 2 journey maps supported by interview data with visuals<br>
-✅ <strong>[1 pt]</strong> Brainstorming process description + all solutions generated + derivation methodology<br>
-✅ <strong>[1 pt]</strong> Video of low-fidelity prototype with explanation + team contribution evidence<br>
-✅ <strong>All members</strong> conducted at least 1 interview each<br>
-✅ <strong>All members</strong> contributed to prototype and video with documented evidence<br>
-✅ <strong>All links</strong> working and properly formatted<br>
-✅ <strong>Wiki format</strong> with clear navigation and structure</p>
-<p><strong>Total Points Possible:</strong> 10 points</p>
-<hr>
-<p><strong>Last Updated:</strong> DD/MM/YYYY | <strong>Repository:</strong> [GitHub Link] | <strong>Team:</strong> [Team Name]</p></body></html><!--EndFragment-->
-</body>
-</html># MS2 Activity - User Research & Prototyping | Complete Deliverable
-
 **Team Members:** [Names]  |  **Course:** [Course Name]  |  **Date:** [DD/MM/YYYY]  |  **Project:** [Title]
 
 ---
@@ -69,15 +40,14 @@ Interviewer | Interview | Problem | Date | Participant Profile | Duration
 ---
 
 ## [2 POINTS] INTERVIEW STRUCTURE & EXECUTION
-
-| Interviewer | Interview | Problem | Date | Participant Profile | Duration |
-|-------------|-----------|---------|------|-------------------|----------|
-| [Name 1] | #1 | Problem 1 | DD/MM | [Age, background] | X min |
-| [Name 2] | #2 | Problem 2 | DD/MM | [Age, background] | X min |
-| [Name 3] | #3 | Problem 3 | DD/MM | [Age, background] | X min |
-| [Name 4] | #4 | Problem 1 | DD/MM | [Age, background] | X min |
-| [Name 5] | #5 | Problem 2 | DD/MM | [Age, background] | X min |
-| [Name 6] | #6 | Problem 4 | DD/MM | [Age, background] | X min |
+Interviewer | Interview | Problem | Date | Participant Profile | Duration
+-- | -- | -- | -- | -- | --
+[Tomas Diaz] |  | free time matching in the university | 14/08/26 | [Age, background] | X min
+[Name 2] | #2 | Problem 2 | DD/MM | [Age, background] | X min
+[Name 3] | #3 | Problem 3 | DD/MM | [Age, background] | X min
+[Name 4] | #4 | Problem 1 | DD/MM | [Age, background] | X min
+[Name 5] | #5 | Problem 2 | DD/MM | [Age, background] | X min
+[Name 6] | #6 | Problem 4 | DD/MM | [Age, background] | X min
 
 ### Interview 1: Free time at the university
 **Interviewer:** Tomas Diaz | **Techniques:** [Active Listening, Open-ended questions, Probing]
