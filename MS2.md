@@ -60,7 +60,7 @@ Action: Thank them for their honest feedback and ask if you can reach out in the
 Introduction (30 seconds)
 Hi, we are conducting a short interview to understand people's experiences and problems when using parking lots. There are no right or wrong answers—we're interested in your personal experience. The interview will take around 5 minutes.
 
-1: General experience
+1. General experience
 
 How often do you use parking lots, and what do you usually use them for?
 
