@@ -139,6 +139,32 @@ Action: Thank them for their honesty, stating that the reasons not to use it are
 
 [Interview](https://github.com/ISIS3510-grupo26/BACKEND/wiki/Interview-4:-University-Gastronomic-Offer)
 
+# Interview 5: Content Centralization
+**Interviewer:** Alejandro Enrique Vides Vivero | **Techniques:** [Active Listening, Open-ended questions, Probing]
+
+## Introduction
+
+**Action:** Ask interviewee if they consent to being recorded and explain that the interview is focused on understanding how people consume, save, organize, and retrieve digital content across different platforms.
+
+## Questions
+
+| # | Question | Purpose |
+|---|---|---|
+| 1 | What apps do you usually use to consume or find content? | To understand the user’s current digital ecosystem and identify how many different platforms they use to access content. |
+| 2 | When you find content that you want to access again later, what do you usually do with it? | To understand the user’s current behavior for saving content and identify the methods or tools they already use. |
+| 3 | Can you walk me through the last time you tried to find something you had previously seen or saved? | To understand the steps the user follows when trying to retrieve content. |
+| 4 | How did you remember where you had saved or seen that content? | To understand how users keep track of where content is stored and whether they rely on memory, platform features, or other strategies. |
+| 5 | Have you ever had trouble finding something because you could not remember which platform it was on? | To identify specific problems caused by content being distributed across multiple platforms and understand the consequences for the user. |
+| 6 | When that happens, what do you usually do to try to find the content again? | To discover the workarounds users employ when they lose track of content. |
+| 7 | Do you currently use any method or tool to organize content from different platforms? | To identify existing solutions, habits, or tools used for content centralization and understand how effective they are. |
+| 8 | What is the most difficult or inconvenient part of managing content across different platforms? | To identify the user’s main pain points and determine which aspects of the current experience create the greatest annoyance. |
+| 9 | Are there certain types of content that are harder to keep track of than others? | To determine whether the problem varies depending on the type of content and identify situations in which content management becomes more difficult. |
+| 10 | How often do you save content intending to return to it but never actually find or use it again? What usually prevents you from doing so? | To understand whether poor content organization affects the user’s ability to reuse saved information and identify the reasons behind this behavior. |
+| 11 | What works well about the way you currently save and organize content? | To identify successful aspects of the current experience that users value and that should potentially be preserved in a future solution. |
+| 12 | If you could change one thing about how you find, save, or access content across platforms, what would you change? | To discover improvement opportunities directly from the user without suggesting a specific solution or assuming that centralization is necessarily the answer. |
+
+
+## Evidence
 ---
 
 ## [2 POINTS] INTERVIEW SUMMARY PODCAST & INDIVIDUAL RECORDINGS
