@@ -92,12 +92,7 @@ Action: Thank them for their honest feedback and ask if you can reach out in the
 ****
 
 ### Complete Individual Interview Recordings
-- **Interview 1:** [[⬇️ Audio](https://claude.ai/chat/Interview-1.mp3)](Interview-1.mp3) | [[📄 Transcript](https://claude.ai/chat/Interview-1-Transcript.md)](Interview-1-Transcript.md)
-- **Interview 2:** [[⬇️ Audio](https://claude.ai/chat/Interview-2.mp3)](Interview-2.mp3) | [[📄 Transcript](https://claude.ai/chat/Interview-2-Transcript.md)](Interview-2-Transcript.md)
-- **Interview 3:** [[⬇️ Audio](https://claude.ai/chat/Interview-3.mp3)](Interview-3.mp3) | [[📄 Transcript](https://claude.ai/chat/Interview-3-Transcript.md)](Interview-3-Transcript.md)
-- **Interview 4:** [[⬇️ Audio](https://claude.ai/chat/Interview-4.mp3)](Interview-4.mp3) | [[📄 Transcript](https://claude.ai/chat/Interview-4-Transcript.md)](Interview-4-Transcript.md)
-- **Interview 5:** [[⬇️ Audio](https://claude.ai/chat/Interview-5.mp3)](Interview-5.mp3) | [[📄 Transcript](https://claude.ai/chat/Interview-5-Transcript.md)](Interview-5-Transcript.md)
-- **Interview 6:** [[⬇️ Audio](https://claude.ai/chat/Interview-6.mp3)](Interview-6.mp3) | [[📄 Transcript](https://claude.ai/chat/Interview-6-Transcript.md)](Interview-6-Transcript.md)
+Interviews:
 
 ---
 
@@ -153,38 +148,9 @@ Action: Thank them for their honest feedback and ask if you can reach out in the
 
 ### Process Description
 
-**Step 1 - Preparation:** Reviewed 6 interviews, created affinity diagrams, displayed journey maps. (X min)
 
-**Step 2 - Ideation:** Used [Brainwriting/Starbursting/Rapid Prototyping] technique. Rules: Defer judgment ✓ Encourage wild ideas ✓ Build on others ✓. (X min)
+**Step 1 - BRAINSTORMING:** Used [Brainwriting/Starbursting/Rapid Prototyping] technique. Rules: Defer judgment ✓ Encourage wild ideas ✓ Build on others ✓. (X min)
 <img width="1150" height="565" alt="image" src="https://github.com/user-attachments/assets/1fd134a0-2802-45f8-8580-8e343af94878" />
-
-
-**Step 3 - Refinement:** Grouped similar ideas, eliminated duplicates, enhanced concepts. (X min)
-
-**Step 4 - Selection:** Scored ideas using [Voting method/Scoring matrix]. Criteria: Addresses pain points ✓ | Feasible to prototype ✓ | Solves real problems ✓ | Novel approach ✓. (X min)
-
-### All Solutions Generated (Raw Brainstorm List)
-
-| # | Solution Idea | Problem(s) | Category | Status |
-|---|---------------|-----------|----------|--------|
-| 1 | [Solution A: Brief description] | Problem 1 | [Type] | Shortlisted |
-| 2 | [Solution B: Brief description] | Problem 2 | [Type] | Shortlisted |
-| 3 | [Solution C: Brief description] | Problem 3 | [Type] | Shortlisted |
-| 4 | [Solution D: Brief description] | Problem 1 | [Type] | Considered |
-| 5 | [Solution E: Brief description] | Problem 2 | [Type] | Considered |
-| 6-30+ | [Additional ideas...] | [...] | [...] | [...] |
-
-### Shortlisted Solutions (Top 5)
-
-**Solution A: [Title]** - What: [How it works] | Why: [Key advantages] | Relates to: [Situations & Journeys it addresses]
-
-**Solution B: [Title]** - What: [How it works] | Why: [Key advantages] | Relates to: [Situations & Journeys it addresses]
-
-**Solution C: [Title]** - What: [How it works] | Why: [Key advantages] | Relates to: [Situations & Journeys it addresses]
-
-**Solution D: [Title]** - What: [How it works] | Why: [Key advantages] | Relates to: [Situations & Journeys it addresses]
-
-**Solution E: [Title]** - What: [How it works] | Why: [Key advantages] | Relates to: [Situations & Journeys it addresses]
 
 ### SELECTED SOLUTION FOR PROTOTYPING: [Final Solution Title]
 
