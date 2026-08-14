@@ -9,7 +9,7 @@
 ### Problem 4: content centralization
 ---
 
-##INTERVIEW STRUCTURE & EXECUTION
+## INTERVIEW STRUCTURE & EXECUTION
 
 ### Interview 1: Free time at the university
 **Interviewer:** Tomas Diaz | **Techniques:** [Active Listening, Open-ended questions, Probing]
