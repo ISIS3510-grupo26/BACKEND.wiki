@@ -17,7 +17,7 @@
 
 Interviewer | Interview | Problem | Date | Participant Profile | Duration
 -- | -- | -- | -- | -- | --
-[Name 1] | #1 | Problem 1 | DD/MM | [Age, background] | X min
+[Tomas Diaz] |  | free time matching in the university | 14/08/26 | [Age, background] | X min
 [Name 2] | #2 | Problem 2 | DD/MM | [Age, background] | X min
 [Name 3] | #3 | Problem 3 | DD/MM | [Age, background] | X min
 [Name 4] | #4 | Problem 1 | DD/MM | [Age, background] | X min
@@ -79,17 +79,47 @@ Interviewer | Interview | Problem | Date | Participant Profile | Duration
 | [Name 5] | #5 | Problem 2 | DD/MM | [Age, background] | X min |
 | [Name 6] | #6 | Problem 4 | DD/MM | [Age, background] | X min |
 
-### Interview 1: [Title]
-**Interviewer:** [Name] | **Techniques:** [Active Listening, Open-ended questions, Probing]
+### Interview 1: Free time at the university
+**Interviewer:** Tomas Diaz | **Techniques:** [Active Listening, Open-ended questions, Probing]
 
-| # | Question | Purpose |
-|---|----------|---------|
-| 1 | Tell me about your typical day with [problem]? | Icebreaker / Get to know interviewee |
-| 2 | Can you describe a time when [specific situation]? | Understand problem context |
-| 3 | How do you currently handle [challenge]? | Explore current solutions |
-| 4 | What frustrates you most about [aspect]? | Identify pain points |
-| 5 | What would an ideal solution look like? | Understand needs |
 
+Introduction (30 Seconds)
+
+Action: Briefly thank them for their time and state that you are exploring ways to improve the campus experience for students. Keep it casual to set them at ease.
+
+Question 1: The Routine
+
+Question: "Can you walk me through what a typical day on campus looks like for you, specifically focusing on the time between your classes?"
+
+Purpose: To get to know the interviewee and establish the baseline context of their daily schedule and whereabouts.
+
+Question 2: The Problem
+
+Question: "Think about the last time you had a two or three-hour gap between classes. Exactly how did you spend that time, and how did you feel about it?"
+
+Purpose: To better understand the problem they are experiencing, uncovering whether they actually feel bored or isolated, or if they prefer that alone time.
+
+Question 3: Current Workarounds
+
+Question: "How do you currently go about finding someone to hang out with or study with during those unexpected free blocks on campus?"
+
+Purpose: To clarify specific aspects of their current experience and identify the friction or roadblocks in their existing social habits.
+
+Question 4: Solution Validation
+
+Question: "If there was a platform that matched you with another student who also had a gap right at that moment, what kind of suggested activity would make you most comfortable actually meeting up?"
+
+Purpose: To test the core "match and suggest" concept of your app and understand user preferences for low-pressure plans (e.g., grabbing coffee vs. quiet studying).
+
+Question 5: Identifying Friction
+
+Question: "What would be your biggest hesitation or fear in using a spontaneous matching system like that?"
+
+Purpose: To uncover potential objections, safety concerns, or social anxiety points that the software needs to solve before launch.
+
+Closing (30 Seconds)
+
+Action: Thank them for their honest feedback and ask if you can reach out in the future if you build a prototype.
 **Evidence:** [Photo/screenshot of interviewer] | [Git commit link] | [Audio: Interview_1.mp3] | [Transcript: Interview_1.md]
 
 ### Interview 2-6: [Follow same structure as Interview 1]
@@ -101,7 +131,7 @@ Interviewer | Interview | Problem | Date | Participant Profile | Duration
 **Podcast Title:** "Voices from the Field: Understanding [Problem Domain]"  
 **Duration:** [X:XX] ≤ 5 minutes  
 **Format:** Podcast-style with interview excerpts  
-**[[⬇️ DOWNLOAD PODCAST](https://claude.ai/chat/link-to-podcast.mp3)](link-to-podcast.mp3)**
+****
 
 ### Podcast Content Structure
 - **[00:00-00:30]** Introduction to research topic
@@ -111,7 +141,7 @@ Interviewer | Interview | Problem | Date | Participant Profile | Duration
 - **[03:00-03:45]** Key excerpts from Interviews 4, 5, 6 (combined)
 - **[03:45-05:00]** Key takeaways and direction for prototyping
 
-**[[📄 Full Podcast Transcript](https://claude.ai/chat/Podcast-Transcript.md)](Podcast-Transcript.md)**
+****
 
 ### Complete Individual Interview Recordings
 - **Interview 1:** [[⬇️ Audio](https://claude.ai/chat/Interview-1.mp3)](Interview-1.mp3) | [[📄 Transcript](https://claude.ai/chat/Interview-1-Transcript.md)](Interview-1-Transcript.md)
