@@ -125,11 +125,7 @@ Question 4: The Barrier
 Question: "What made that hard, or what stopped you from even trying?"
 Purpose: To surface the real barrier, whether it is not knowing who is free, not wanting to bother other people, or simply not caring enough about it.
 
-Question 5: Confirming the Insight
-Question: "So if I understood correctly, the problem is not that you don't want company, it's that you have no way of knowing who's available, is that right?"
-Purpose: To confirm that the interviewer heard correctly and avoid assuming a need the interviewee never expressed. The wording is adapted to what the person actually said.
-
-Question 6: Solution Validation
+Question 5: Solution Validation
 Question: "We're thinking about an app that connects students who have a free gap at the same time and suggests something simple to do together. Would you use it, and why or why not?"
 Purpose: To test the concept only at the end, once the experience has been described without influence. This is a leading question used deliberately as a last resource to validate or refute the main hypothesis.
 
