@@ -137,13 +137,13 @@ Action: Thank them for their honesty, stating that the reasons not to use it are
 ### Interview 4: University Gastronomic Offer
 **Interviewer:** Gabriela Perdomo Quijano | **Techniques:** [Active Listening, Open-ended questions, Probing, Checking]
 
-## Introduction (30 seconds)
+# Introduction (30 seconds)
 
 **Action:** Thank the interviewee for participating, explain that the interview seeks to understand how students discover and choose places to eat around the university, and request consent for audio recording.
 
 ---
 
-## Questions
+# Questions
 
 | # | Question | Purpose |
 |---|---|---|
@@ -160,7 +160,7 @@ Action: Thank them for their honesty, stating that the reasons not to use it are
 | 11 | Do you think you know most of the food options around campus? Why? | Evaluate the perception of the existing offer. |
 | 12 | If you could improve one thing about how you find places to eat, what would it be? | Identify opportunities without suggesting a solution. |
 
-**Evidence: ** [Transcript](https://github.com/ISIS3510-grupo26/BACKEND/wiki/Interview-4:-University-Gastronomic-Offer)
+**Evidence:** [Transcript](https://github.com/ISIS3510-grupo26/BACKEND/wiki/Interview-4:-University-Gastronomic-Offer)
 
 
 # Interview 5: Content Centralization
