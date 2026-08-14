@@ -18,23 +18,18 @@
 <p><strong>[Name 1]:</strong> I conducted Interview 1, designed the wireframes for the prototype, and contributed to journey map ideation. I learned [key learning]. Challenge faced: [Challenge]. <a href="https://claude.ai/chat/github-link">Commit links</a></p>
 <p><strong>[Name 2]:</strong> [Contribution summary] | [Challenge] | [Learning] | <a href="https://claude.ai/chat/github-link">Commit links</a></p>
 <p><strong>[Name 3-6]:</strong> [Follow same format]</p>
-<hr>
-**Team Members:** [Names]  |  **Course:** [Course Name]  |  **Date:** [DD/MM/YYYY]  |  **Project:** [Title]
-
----
-
 ## [0 POINTS] SELECTED PROBLEMS
 
-### Problem 1: [Title]
+### Problem 1: free time matching at the University
 **Domain:** [Category] | **Who is affected:** [Users] | **Why it matters:** [Significance]
 
-### Problem 2: [Title]
+### Problem 2: Available Parking lots in the university
 **Domain:** [Category] | **Who is affected:** [Users] | **Why it matters:** [Significance]
 
-### Problem 3: [Title]
+### Problem 3: University Gastronomic Offer
 **Domain:** [Category] | **Who is affected:** [Users] | **Why it matters:** [Significance]
 
-### Problem 4: [Title]
+### Problem 4: content centralization
 **Domain:** [Category] | **Who is affected:** [Users] | **Why it matters:** [Significance]
 
 ---
@@ -178,6 +173,8 @@ Action: Thank them for their honest feedback and ask if you can reach out in the
 **Step 1 - Preparation:** Reviewed 6 interviews, created affinity diagrams, displayed journey maps. (X min)
 
 **Step 2 - Ideation:** Used [Brainwriting/Starbursting/Rapid Prototyping] technique. Rules: Defer judgment ✓ Encourage wild ideas ✓ Build on others ✓. (X min)
+<img width="1150" height="565" alt="image" src="https://github.com/user-attachments/assets/1fd134a0-2802-45f8-8580-8e343af94878" />
+
 
 **Step 3 - Refinement:** Grouped similar ideas, eliminated duplicates, enhanced concepts. (X min)
 
