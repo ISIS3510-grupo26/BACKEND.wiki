@@ -367,14 +367,16 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 
 ---
 
-## [2 POINTS] JOURNEY MAPS
+## JOURNEY MAPS
 
-### Journey Map 1: [User Type / Problem Focus]
+### Journey Map 1: Deciding Where to Eat Between Classes
 
-**User Persona:** [Name, Age, Background, Goals] | **Problem:** [Which problem they face]
+**User Persona:** Majo, 20 years old, Biologist student at Universidad de los Andes. She has a busy class schedule with short breaks between classes and usually eats on or near campus because of limited time and budget. | **Problem:** It is difficult for her to discover and try new food places because of time constraints, budget limitations, and uncertainty about new options.
 
+**Key Insights:** Majo eats near campus almost every day and mainly chooses familiar places because they are convenient, affordable, and predictable. Her decisions are strongly influenced by her available time and budget, while uncertainty about food quality, prices, and whether a new place is worth trying prevents her from exploring more options.
 
-**Key Insights:** [2-3 sentence summary of map]
+![JournyMapGastronomicOffer](https://github.com/user-attachments/assets/b68b9cac-0748-4ec2-aed4-80a5ce0b8afb)
+
 
 ### Journey Map 2: [User Type / Problem Focus]
 [Follow same structure as Journey Map 1]
@@ -385,7 +387,7 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 
 ---
 
-## [1 POINT] BRAINSTORMING PROCESS & SOLUTIONS
+## BRAINSTORMING PROCESS & SOLUTIONS
 
 ### Process Description
 
@@ -419,7 +421,7 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 
 ---
 
-## [1 POINT] PRESENTATION VIDEO
+## PRESENTATION VIDEO
 
 **Title:** MVP VIDEO  
  
@@ -433,11 +435,11 @@ https://bite-connect-uni.lovable.app/
 
 | Team Member | Role(s) 
 |------------|---------|
-| [Gabriela Perdomo] | Wireframe Designer |
-| [Alejandro Vides] | Sketch design | 
-| [Tomas Diaz and Lucas Galindo] | Video Producer 
-| [Esteban Alvarado] | Video Editor | 
-| [Camilo Linares] | Script | 
+| Gabriela Perdomo | Wireframe Designer |
+| Alejandro Vides | Sketch design | 
+| Tomas Diaz and Lucas Galindo | Video Producer |
+| Esteban Alvarado | Video Editor | 
+| Camilo Linares | Script | 
 
 
 
