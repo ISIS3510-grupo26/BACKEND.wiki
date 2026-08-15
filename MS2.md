@@ -19,35 +19,14 @@ Introduction (30 Seconds)
 
 Action: Briefly thank them for their time and state that you are exploring ways to improve the campus experience for students. Keep it casual to set them at ease.
 
-Question 1: The Routine
+| # | Question | Purpose |
+|---|---|---|
+| 1 | **Question 1: The Routine**<br><br>Question: "Can you walk me through what a typical day on campus looks like for you, specifically focusing on the time between your classes?" | Purpose: To get to know the interviewee and establish the baseline context of their daily schedule and whereabouts. |
+| 2 | **Question 2: The Problem**<br><br>Question: "Think about the last time you had a two or three-hour gap between classes. Exactly how did you spend that time, and how did you feel about it?" | Purpose: To better understand the problem they are experiencing, uncovering whether they actually feel bored or isolated, or if they prefer that alone time. |
+| 3 | **Question 3: Current Workarounds**<br><br>Question: "How do you currently go about finding someone to hang out with or study with during those unexpected free blocks on campus?" | Purpose: To clarify specific aspects of their current experience and identify the friction or roadblocks in their existing social habits. |
+| 4 | **Question 4: Solution Validation**<br><br>Question: "If there was a platform that matched you with another student who also had a gap right at that moment, what kind of suggested activity would make you most comfortable actually meeting up?" | Purpose: To test the core "match and suggest" concept of your app and understand user preferences for low-pressure plans (e.g., grabbing coffee vs. quiet studying). |
+| 5 | **Question 5: Identifying Friction**<br><br>Question: "What would be your biggest hesitation or fear in using a spontaneous matching system like that?" | Purpose: To uncover potential objections, safety concerns, or social anxiety points that the software needs to solve before launch. |
 
-Question: "Can you walk me through what a typical day on campus looks like for you, specifically focusing on the time between your classes?"
-
-Purpose: To get to know the interviewee and establish the baseline context of their daily schedule and whereabouts.
-
-Question 2: The Problem
-
-Question: "Think about the last time you had a two or three-hour gap between classes. Exactly how did you spend that time, and how did you feel about it?"
-
-Purpose: To better understand the problem they are experiencing, uncovering whether they actually feel bored or isolated, or if they prefer that alone time.
-
-Question 3: Current Workarounds
-
-Question: "How do you currently go about finding someone to hang out with or study with during those unexpected free blocks on campus?"
-
-Purpose: To clarify specific aspects of their current experience and identify the friction or roadblocks in their existing social habits.
-
-Question 4: Solution Validation
-
-Question: "If there was a platform that matched you with another student who also had a gap right at that moment, what kind of suggested activity would make you most comfortable actually meeting up?"
-
-Purpose: To test the core "match and suggest" concept of your app and understand user preferences for low-pressure plans (e.g., grabbing coffee vs. quiet studying).
-
-Question 5: Identifying Friction
-
-Question: "What would be your biggest hesitation or fear in using a spontaneous matching system like that?"
-
-Purpose: To uncover potential objections, safety concerns, or social anxiety points that the software needs to solve before launch.
 
 ### Interview 2: Parking Lots
 **Interviewer:** Lucas Galindo | **Techniques:** [Active Listening, Open-ended questions, Pivoting]
@@ -55,47 +34,15 @@ Purpose: To uncover potential objections, safety concerns, or social anxiety poi
 Introduction (30 seconds)
 Hi, we are conducting a short interview to understand people's experiences and problems when using parking lots. There are no right or wrong answers—we're interested in your personal experience. The interview will take around 5 minutes.
 
-1. General experience
-
-How often do you use parking lots, and what do you usually use them for?
-
-Purpose: Understand the main situations in whic the interviewee is exposed to the problem 
-
-2. Recent experience
-
-Think about the last time you used a parking lot. Can you briefly walk me through the experience from when you arrived until you left?
-
-Puprose: Understand the full experience of the interviewee at all times when using parking lots
-
-3. Finding a parking lot
-
-When you need to park somewhere, how do you usually find a parking lot? What information do you look for before choosing one?
-
-Purpose: Understand the thought process of choosing a parking lot in preparation before the person leaves the house
-
-4. Availability & waiting
-
-Have you ever arrived at a parking lot and found it full, or had to spend a long time waiting or looking for a space? What happened?
-
-Purpose: Bring up common problems people experience when arriving to a parking lot to see if the intrviewee has experienced it
-
-5. Information problems
-
-Have you ever had trouble because you didn't know something about a parking lot beforehand, such as its price, opening hours, availability, payment methods, or location?
-
-Purpose: Bring up common problems people experience when looking for a parking lot to see if the intrviewee has experienced it
-
-6. Entering and leaving
-
-What problems, if any, have you experienced when entering, paying, or leaving a parking lot? For example, queues, payment problems, or delays.
-
-Purpose: Bring up common problems people experience when leaving a parking lot to see if the intrviewee has experienced it
-
-7. Ideal solution
-
-If you could change or improve one thing about the parking experience, what would it be?
-
-Purpose: Give a final space for the interviewee to state their biggest issue with parking lots and see how they would like to have it fixed
+| # | Question | Purpose |
+|---|---|---|
+| 1 | **1. General experience**<br><br>How often do you use parking lots, and what do you usually use them for? | Purpose: Understand the main situations in which the interviewee is exposed to the problem |
+| 2 | **2. Recent experience**<br><br>Think about the last time you used a parking lot. Can you briefly walk me through the experience from when you arrived until you left? | Puprose: Understand the full experience of the interviewee at all times when using parking lots |
+| 3 | **3. Finding a parking lot**<br><br>When you need to park somewhere, how do you usually find a parking lot? What information do you look for before choosing one? | Purpose: Understand the thought process of choosing a parking lot in preparation before the person leaves the house |
+| 4 | **4. Availability & waiting**<br><br>Have you ever arrived at a parking lot and found it full, or had to spend a long time waiting or looking for a space? What happened? | Purpose: Bring up common problems people experience when arriving to a parking lot to see if the intrviewee has experienced it |
+| 5 | **5. Information problems**<br><br>Have you ever had trouble because you didn't know something about a parking lot beforehand, such as its price, opening hours, availability, payment methods, or location? | Purpose: Bring up common problems people experience when looking for a parking lot to see if the intrviewee has experienced it |
+| 6 | **6. Entering and leaving**<br><br>What problems, if any, have you experienced when entering, paying, or leaving a parking lot? For example, queues, payment problems, or delays. | Purpose: Bring up common problems people experience when leaving a parking lot to see if the intrviewee has experienced it |
+| 7 | **7. Ideal solution**<br><br>If you could change or improve one thing about the parking experience, what would it be? | Purpose: Give a final space for the interviewee to state their biggest issue with parking lots and see how they would like to have it fixed |
 
 
 ### Interview 3: Free time matching at u
@@ -104,25 +51,13 @@ Purpose: Give a final space for the interviewee to state their biggest issue wit
 Introduction (20 Seconds)
 Action: Introduce yourself and state that you are trying to understand how students experience the time between their classes. Make clear there are no right or wrong answers..
 
-Question 1: The Situation
-Question: "Tell me about the last time you had a two or three-hour gap between classes. What did you do, and who else was around you?"
-Purpose: To get to know the interviewee and understand the problem inside a concrete situation, capturing the context and the people involved, which is the raw material for the What-How-Why-Who analysis.
-
-Question 2: The Feeling
-Question: "When that happened, how did you feel about it?"
-Purpose: To find out whether the gap is actually a problem for them or time they enjoy alone, and to collect the emotional data needed for the journey map.
-
-Question 3: Current Workarounds
-Question: "After that happened, what did you do to find someone to spend that time with?"
-Purpose: To clarify the workaround they already use and locate the exact point where finding company breaks down.
-
-Question 4: The Barrier
-Question: "What made that hard, or what stopped you from even trying?"
-Purpose: To surface the real barrier, whether it is not knowing who is free, not wanting to bother other people, or simply not caring enough about it.
-
-Question 5: Solution Validation
-Question: "We're thinking about an app that connects students who have a free gap at the same time and suggests something simple to do together. Would you use it, and why or why not?"
-Purpose: To test the concept only at the end, once the experience has been described without influence. This is a leading question used deliberately as a last resource to validate or refute the main hypothesis.
+| # | Question | Purpose |
+|---|---|---|
+| 1 | **Question 1: The Situation**<br><br>Question: "Tell me about the last time you had a two or three-hour gap between classes. What did you do, and who else was around you?" | Purpose: To get to know the interviewee and understand the problem inside a concrete situation, capturing the context and the people involved, which is the raw material for the What-How-Why-Who analysis. |
+| 2 | **Question 2: The Feeling**<br><br>Question: "When that happened, how did you feel about it?" | Purpose: To find out whether the gap is actually a problem for them or time they enjoy alone, and to collect the emotional data needed for the journey map. |
+| 3 | **Question 3: Current Workarounds**<br><br>Question: "After that happened, what did you do to find someone to spend that time with?" | Purpose: To clarify the workaround they already use and locate the exact point where finding company breaks down. |
+| 4 | **Question 4: The Barrier**<br><br>Question: "What made that hard, or what stopped you from even trying?" | Purpose: To surface the real barrier, whether it is not knowing who is free, not wanting to bother other people, or simply not caring enough about it. |
+| 5 | **Question 5: Solution Validation**<br><br>Question: "We're thinking about an app that connects students who have a free gap at the same time and suggests something simple to do together. Would you use it, and why or why not?" | Purpose: To test the concept only at the end, once the experience has been described without influence. This is a leading question used deliberately as a last resource to validate or refute the main hypothesis. |
 
 Closing (20 Seconds)
 Action: Thank them for their honesty, stating that the reasons not to use it are more valuable than the reasons to use it, and ask if you can reach out in the future when a prototype exists.
@@ -397,7 +332,9 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 
 ### Journey Map 1: Deciding Where to Eat Between Classes
 
-**User Persona:** Majo, 20 years old, Biologist student at Universidad de los Andes. She has a busy class schedule with short breaks between classes and usually eats on or near campus because of limited time and budget. | **Problem:** It is difficult for her to discover and try new food places because of time constraints, budget limitations, and uncertainty about new options.
+**User Persona:** Majo, 20 years old, Biologist student at Universidad de los Andes. She has a busy class schedule with short breaks between classes and usually eats on or near campus because of limited time and budget. 
+
+**Problem:** It is difficult for her to discover and try new food places because of time constraints, budget limitations, and uncertainty about new options.
 
 **Key Insights:** Majo eats near campus almost every day and mainly chooses familiar places because they are convenient, affordable, and predictable. Her decisions are strongly influenced by her available time and budget, while uncertainty about food quality, prices, and whether a new place is worth trying prevents her from exploring more options.
 
@@ -405,11 +342,15 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 
 
 ### Journey Map 2: [User Type / Problem Focus]
-[Follow same structure as Journey Map 1]
+**User Persona:** Alberto, a 23 year-old student who regularly consumes content on TikTok, Instagram, and X. He frequently likes or saves useful posts, especially recipes, political content, and other information they may want to revisit later. 
 
-**Common Pain Points Across Users:** [Frustration 1] | [Frustration 2] | [Frustration 3]
+**Problem:** Content is distributed across different social media platforms, making it difficult for the user to remember where something was originally seen or saved and to retrieve it later.
 
-**Intervention Opportunities:** Users would benefit most from solutions at the [Stage name] and [Stage name] phases.
+**Key Insights:** Alberto relies mainly on each platform's built-in save, like, and viewing-history features. Topic-specific folders help when content has been organized properly, but the user still has difficulty remembering which platform contains a particular post. Additionally, much of the saved content is never revisited, and some content may disappear entirely if the original post is deleted.
+
+<img width="1134" height="631" alt="image" src="https://github.com/user-attachments/assets/d5c64361-ae8a-4a29-ad53-c95e3d2d9ac2" />
+
+**Summary:** The user can save content effectively when they remember to organize it into specific folders, but the experience becomes difficult when content is distributed across TikTok, Instagram, and X. The main friction occurs when the user remembers the content but not the platform where it was originally found.
 
 ---
 
