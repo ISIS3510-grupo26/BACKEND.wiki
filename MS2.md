@@ -222,19 +222,19 @@ Action: Thank the interviewee for their time and honesty.
 ---
 
 ## [2 POINTS] INTERVIEW SUMMARY PODCAST & INDIVIDUAL RECORDINGS
-
-**Podcast Title:** "Voices from the Field: Understanding [Problem Domain]"  
-**Duration:** [X:XX] ≤ 5 minutes  
-**Format:** Podcast-style with interview excerpts  
+ 
+**Podcast with higights:** [Audio](https://github.com/ISIS3510-grupo26/BACKEND/blob/main/MS2_Interview_Podcast.mp3)
 ****
 
 ### Podcast Content Structure
-- **[00:00-00:30]** Introduction to research topic
-- **[00:30-02:00]** Key excerpt from Interview 1: "[User quote about problem]"
-- **[01:00-02:00]** Key excerpt from Interview 2: "[User quote about solution idea]"
-- **[02:00-03:00]** Key excerpt from Interview 3: "[User quote about frustration]"
-- **[03:00-03:45]** Key excerpts from Interviews 4, 5, 6 (combined)
-- **[03:45-05:00]** Key takeaways and direction for prototyping
+ **[00:00-00:43]** Introduction to research topic: the four problems explored and the six interviews conducted, one per team member
+- **[00:43-01:18]** Key excerpts from Interview 3, Esteban Alvarado: *"As time went by I started feeling very lonely because I had nobody to talk to"* and *"Sometimes there's many people that are alone around school not because they don't have friends, but because they simply don't know these people also have this free time"*
+- **[01:18-01:47]** Key excerpt from Interview 1, Tomas Diaz: *"Maybe you could just link up with someone that you don't really have a good connection with, so you're just stuck with them for the rest of the gap time"*
+- **[01:47-02:29]** Key excerpts from Interview 4, Gabriela Perdomo: *"Presupuesto y qué tanta hambre tenga"* and *"Los precios y el tipo de comida que venden"*
+- **[02:29-02:55]** Key excerpt from Interview 2, Lucas Galindo: *"It said daily, and I assumed daily would be 24 hours, but no, the daily was only 12 hours"*
+- **[02:55-03:25]** Key excerpt from Interview 6, Camilo Linares: *"It's really difficult to find a spot to park after 10 a.m."* and it takes *"anywhere from 15 to 20 minutes"*
+- **[03:25-03:53]** Key excerpts from Interview 5, Alejandro Vides: *"You have four different apps open and you still can't find the one video or photo that you're trying to search for"*
+- **[03:53-04:22]** Key takeaways and direction for prototyping: across all six interviews students lack visibility into what is available to them at a given moment, whether that is a classmate who is free, a parking spot or a place to eat
 
 ****
 
