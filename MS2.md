@@ -460,7 +460,7 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 
 **Title:** [Video Title]  
 **Duration:** [X minutes]  
-**[[▶️ WATCH VIDEO](https://claude.ai/chat/video-link.mp4)](video-link.mp4)**
+
 
 ### Video Structure
 - **[00:00-00:30]** Problem context & solution overview
@@ -468,8 +468,8 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 - **[02:00-02:30]** How it emerged from brainstorming
 - **[02:30-03:00]** Next steps & planned improvements
 
-**[[📄 Full Video Transcript](https://claude.ai/chat/Video-Transcript.md)](Video-Transcript.md)**
-
+** MVP**
+ \hline https://bite-connect-uni.lovable.app/
 ### Team Contributions to Prototype & Video
 
 | Team Member | Role(s) | Evidence |
