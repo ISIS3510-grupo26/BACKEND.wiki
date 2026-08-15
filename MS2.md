@@ -430,9 +430,9 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 
 ## [1 POINT] PRESENTATION VIDEO
 
-**Title:** [Video Title]  
-**Duration:** [X minutes]  
-
+**Title:** MVP VIDEO  
+ 
+[![Mira el video](https://img.youtube.com/vi/LxZ2KVZEkVg/0.jpg)](https://www.youtube.com/watch?v=LxZ2KVZEkVg)
 
 
 
