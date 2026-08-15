@@ -96,7 +96,7 @@ Action: Thank them for their honesty, stating that the reasons not to use it are
 ### Interview 5: Content Centralization
 **Interviewer:** Alejandro Enrique Vides Vivero | **Techniques:** [Active Listening, Open-ended questions, Probing]
 
-### Introduction
+Introduction
 
 **Action:** Ask interviewee if they consent to being recorded and explain that the interview is focused on understanding how people consume, save, organize, and retrieve digital content across different platforms.
 
