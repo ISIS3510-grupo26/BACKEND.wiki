@@ -227,7 +227,7 @@ Interviews:
 
 ### Interview 1 Situations
 
-Situation 3.1: Spending the gap with friends when schedules align
+Situation 1.1: Spending the gap with friends when schedules align
 
 What: [Observable behavior] - During the gap between classes, the user sometimes hangs out with friends who happen to be free at the same time.
 
@@ -235,7 +235,7 @@ How: [User experience] - These moments work well and the user enjoys them — th
 
 Why: [Root causes] - The user already has friends at university, but the friend's schedule doesn't always line up with the user's own free blocks, so this only happens some of the time.
 
-Situation 3.2: Sitting through the gap alone when friends aren't free
+Situation 1.2: Sitting through the gap alone when friends aren't free
 
 What: [Observable behavior] - When no friends happen to be free during the gap, the user spends the time by themselves — studying, killing time, or just waiting — without connecting with anyone around them.
 
@@ -243,7 +243,7 @@ How: [User experience] - The gap feels long and empty in contrast to the times f
 
 Why: [Root causes] - There's no easy way to know who else on campus is free at that same moment, so when friends aren't available, the default is to spend the gap solo even when the user would rather not.
 
-Situation 3.3: Wanting to meet people with similar interests, not just anyone
+Situation 1.3: Wanting to meet people with similar interests, not just anyone
 
 What: [Observable behavior] - When imagining using an app to meet people during these gaps, the user specifically wants to be matched with people who share their interests, not just any random student who happens to be free.
 
@@ -251,7 +251,7 @@ How: [User experience] - The user feels that shared interests would make the int
 
 Why: [Root causes] - Common ground is what makes a conversation with a stranger feel natural instead of effortful. Without it, there's no starting point, and the meetup risks becoming just as isolating as being alone.
 
-Situation 3.4: Hesitating because the meetup itself feels risky
+Situation 1.4: Hesitating because the meetup itself feels risky
 
 What: [Observable behavior] - Even with the idea of an app to find people, the user expresses worry about actually going through with meeting someone new.
 
@@ -259,7 +259,7 @@ How: [User experience] - The user anticipates the interaction being uncomfortabl
 
 Why: [Root causes] - Meeting a stranger is a step into the unknown with real potential for an awkward or wasted encounter, unlike hanging out with a friend where that uncertainty doesn't exist.
 
-Situation 3.5: Wanting a preview of the person before meeting
+Situation 1.5: Wanting a preview of the person before meeting
 
 What: [Observable behavior] - The user wants to be able to see something about the other person — who they are, what they're like — before agreeing to meet up with them.
 
@@ -283,7 +283,7 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 - **How:** [User experience] - People are often surprised when they are billed because of the fees not being clear.
 - **Why:** [Root causes] - Often parkin glots don't bother with posting fees online and rather wait for people to arrive.
 
-**Situation 2.3: Knowing where to park**
+**Situation 2.4: Knowing where to park**
 - **What:** [Observable behavior] - Often times when looking up parking lots its not the mos trustworthy since it changes from what it looks like online.
 - **How:** [User experience] - When peiple arrive they find spots might be too tight or the parking lot is not what expected
 - **Why:** [Root causes] - Often parkin glots don't bother with posting exactly how the experience will be or how it looks.
