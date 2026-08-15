@@ -395,16 +395,27 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 **Step 1 - BRAINSTORMING:** Used [Brainwriting/Starbursting/Rapid Prototyping] technique. Rules: Defer judgment, encourage wild ideas, build on others. (
 <img width="1150" height="565" alt="image" src="https://github.com/user-attachments/assets/1fd134a0-2802-45f8-8580-8e343af94878" />
 
-### SELECTED SOLUTION FOR PROTOTYPING: [Final Solution Title]
+SELECTED SOLUTION FOR PROTOTYPING: Gastro Match — Taste-Based Restaurant Recommendations
 
-**Description:** [Comprehensive explanation of how it works]
+Description: A mobile feature that recommends nearby restaurants and food spots to students based on the tastes and past choices of other students with similar preferences. Instead of relying on manual word-of-mouth or scrolling TikTok, users get a personalized feed of places "people like you" have tried and liked, with enough context (price range, cuisine type, distance from campus) to decide quickly whether it's worth trying.
 
-**Why this solution:**
-- ✓ Addresses multiple pain points from Situations 2.1, 2.3, 4.2
-- ✓ Improves Awareness & Exploration stages in journey maps
-- ✓ Directly addresses user quote: "[Direct quote from Interview 3]"
-- ✓ Feasible timeline for low-fidelity prototype
-- ✓ High team alignment and impact potential
+Why this solution:
+
+✓ Addresses multiple pain points from Situations 4.1, 4.2, 4.4
+✓ Improves the Exploration & Decision stages in the gastronomic journey map
+✓ Directly addresses the user's reliance on friend recommendations and TikTok as her main discovery channel (Interview 4)
+✓ Reduces the financial-uncertainty barrier behind "playing it safe" (Situation 4.2) by surfacing trusted, taste-matched recommendations instead of anonymous ones
+✓ Feasible timeline for a low-fidelity prototype
+✓ Landed in both "Rational Choice" and "The Darling" quadrants during brainstorming — high team alignment and impact potential
+
+Derivation Methodology:
+
+From Situations: The recurring "Why" across Situations 4.1, 4.2 and 4.4 is that trust — not lack of options — is what blocks exploration; a recommendation system addresses that root cause directly.
+From Journeys: Targets the Awareness and Decision stages, where the highest friction and financial hesitation appear.
+From Interviews: Interview 4's insight that friend recommendations are the main trust signal directly informed the "similar tastes" matching mechanic.
+Cross-reference: Validated against the brainstorming board, where this idea scored highest on rational impact and emotional appeal ("The Darling")
+<img width="1280" height="827" alt="image" src="https://github.com/user-attachments/assets/ae7f26ed-39e8-4912-9881-179ef01f3119" />
+
 
 **Derivation Methodology:**
 1. **From Situations:** Identified intervention points in "Why" analysis
