@@ -274,9 +274,19 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 - **Why:** [Root causes] - Parking lots are free to receive only the payment methods they want however not advertising it causes problems for customers
 
 **Situation 2.2: Large queues form at the exit**
-- **What:** [Observable behavior] - Queues form at the exit of parking lots .
+- **What:** [Observable behavior] - Queues form at the exit of parking lots because of people having to give way.
 - **How:** [User experience] - People in the queue have to wait long times before exiting 
-- **Why:** [Root causes] - Parking lots are free to receive only the payment methods they want however not advertising it causes problems for customers
+- **Why:** [Root causes] - Traffic jams outside the parking lot affect the flow inside of it making exits slow.
+
+**Situation 2.3: Not knowing fees in advance**
+- **What:** [Observable behavior] - Often times in google maps its hard to find the fees for every parking lot.
+- **How:** [User experience] - People are often surprised when they are billed because of the fees not being clear.
+- **Why:** [Root causes] - Often parkin glots don't bother with posting fees online and rather wait for people to arrive.
+
+**Situation 2.3: Knowing where to park**
+- **What:** [Observable behavior] - Often times when looking up parking lots its not the mos trustworthy since it changes from what it looks like online.
+- **How:** [User experience] - When peiple arrive they find spots might be too tight or the parking lot is not what expected
+- **Why:** [Root causes] - Often parkin glots don't bother with posting exactly how the experience will be or how it looks.
 
 ### Interview 3 Situations
 **Situation 3.1: Studying alone in the library during the gap**
