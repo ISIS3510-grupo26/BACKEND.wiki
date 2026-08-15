@@ -1,4 +1,4 @@
-<html>
+# <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>MS2 Activity - User Research &amp; Prototyping | Complete Deliverable</h1>
 ## SELECTED PROBLEMS
@@ -428,34 +428,12 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 3. **From Interviews:** Direct quotes informed features
 4. **Cross-reference:** Validated against all data sources
 
-**[[📸 Brainstorm Session Photos](https://claude.ai/chat/brainstorm-images.zip)](brainstorm-images.zip)**
+
 
 ---
 
-## [1 POINT] LOW-FIDELITY PROTOTYPE & VIDEO
 
-**Solution:** [Solution Title] | **Fidelity:** Low-fidelity (Wireframes/Sketches) | **Status:** ✅ Complete
 
-### Solution Overview
-**Problem It Solves:** [Clear problem statement]  
-**How It Works:** [Step-by-step user flow - 5-7 steps]  
-**Key Features:** 
-- ✓ Feature 1: [Brief description]
-- ✓ Feature 2: [Brief description]
-- ✓ Feature 3: [Brief description]
-
-### Prototype Visuals
-
-**Screen 1 - [Name]:** [🖼️ Wireframe image] → [Caption: What user sees and does]
-
-**Screen 2 - [Name]:** [🖼️ Wireframe image] → [Caption: What user sees and does]
-
-**Screen 3 - [Name]:** [🖼️ Wireframe image] → [Caption: What user sees and does]
-
-**User Flow Diagram:** [🖼️ Flow diagram showing navigation between screens]
-
-### Connection to Brainstorming
-**Evolution:** Initial concept → Refined for feasibility → Structured around journey → Wireframed for communication
 
 ---
 
@@ -483,7 +461,7 @@ https://bite-connect-uni.lovable.app/
 
 ---
 
-## ✅ TEAM CONTRIBUTIONS & PARTICIPATION EVIDENCE
+## TEAM CONTRIBUTIONS & PARTICIPATION EVIDENCE
 
 ### Summary by Activity
 
