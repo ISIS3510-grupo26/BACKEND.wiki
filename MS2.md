@@ -227,17 +227,45 @@ Interviews:
 
 ### Interview 1 Situations
 
-**Situation 1.1: [Title]**
-- **What:** [Observable behavior] - When applying for jobs, the user must fill out repetitive forms on different platforms.
-- **How:** [User experience] - The user manually enters information into 5-10 forms, copying contact details repeatedly. Takes 30-45 minutes per application.
-- **Why:** [Root causes] - Each company uses its own system with different fields. No standardized format or data sharing between platforms.
+Situation 3.1: Spending the gap with friends when schedules align
 
-**Situation 1.2: [Title]** | **What:** [Description] | **How:** [User experience] | **Why:** [Root causes]
+What: [Observable behavior] - During the gap between classes, the user sometimes hangs out with friends who happen to be free at the same time.
 
-**Situation 1.3: [Title]** | **What:** [Description] | **How:** [User experience] | **Why:** [Root causes]
+How: [User experience] - These moments work well and the user enjoys them — the gap feels like normal social time rather than dead time. This is the version of the gap the user is comparing everything else against.
 
-**Situation 1.4: [Title]** | **What:** [Description] | **How:** [User experience] | **Why:** [Root causes]
+Why: [Root causes] - The user already has friends at university, but the friend's schedule doesn't always line up with the user's own free blocks, so this only happens some of the time.
 
+Situation 3.2: Sitting through the gap alone when friends aren't free
+
+What: [Observable behavior] - When no friends happen to be free during the gap, the user spends the time by themselves — studying, killing time, or just waiting — without connecting with anyone around them.
+
+How: [User experience] - The gap feels long and empty in contrast to the times friends are around. It's not that the user dislikes being alone in general, but the gap specifically becomes something to get through rather than enjoy.
+
+Why: [Root causes] - There's no easy way to know who else on campus is free at that same moment, so when friends aren't available, the default is to spend the gap solo even when the user would rather not.
+
+Situation 3.3: Wanting to meet people with similar interests, not just anyone
+
+What: [Observable behavior] - When imagining using an app to meet people during these gaps, the user specifically wants to be matched with people who share their interests, not just any random student who happens to be free.
+
+How: [User experience] - The user feels that shared interests would make the interaction meaningful rather than forced, closer to hanging out with a friend than a random encounter. Meeting someone with nothing in common would feel like a waste of the gap, or worse, an awkward obligation.
+
+Why: [Root causes] - Common ground is what makes a conversation with a stranger feel natural instead of effortful. Without it, there's no starting point, and the meetup risks becoming just as isolating as being alone.
+
+Situation 3.4: Hesitating because the meetup itself feels risky
+
+What: [Observable behavior] - Even with the idea of an app to find people, the user expresses worry about actually going through with meeting someone new.
+
+How: [User experience] - The user anticipates the interaction being uncomfortable — an unknown person, an unknown dynamic, no way to tell in advance if it will go well. This anticipation is enough to make them hesitant to commit to a meetup at all.
+
+Why: [Root causes] - Meeting a stranger is a step into the unknown with real potential for an awkward or wasted encounter, unlike hanging out with a friend where that uncertainty doesn't exist.
+
+Situation 3.5: Wanting a preview of the person before meeting
+
+What: [Observable behavior] - The user wants to be able to see something about the other person — who they are, what they're like — before agreeing to meet up with them.
+
+How: [User experience] - The user feels this preview would make the decision to meet feel safer and more informed, turning an unpredictable encounter into a more reassured choice.
+
+Why: [Root causes] - The discomfort around meeting strangers comes largely from not knowing anything about them in advance. A preview would let the user pre-screen for compatibility and comfort, shifting some control back to them before any risk is taken.
 ### Interview 2 Situations
 
 **Situation 2.1: Trouble when paying cash**
