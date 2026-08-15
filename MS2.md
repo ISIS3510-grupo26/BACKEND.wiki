@@ -380,15 +380,6 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 
 **User Persona:** [Name, Age, Background, Goals] | **Problem:** [Which problem they face]
 
-| Stage | What Happens | Touchpoints | Emotions | Pain Points | Opportunities |
-|-------|--------------|------------|----------|------------|-----------------|
-| **1. Awareness** | User realizes they have problem | [Channel 1, 2] | 😕 Confused | [Frustration 1, 2] | [Improvement idea] |
-| **2. Exploration** | User searches for solutions | [Channel 1, 2] | 😐 Uncertain | [Frustration 1, 2] | [Improvement idea] |
-| **3. Decision** | User evaluates options | [Channel 1, 2] | 😟 Worried | [Frustration 1, 2] | [Improvement idea] |
-| **4. Implementation** | User adopts solution | [Channel 1, 2] | 😌 Hopeful | [Frustration 1, 2] | [Improvement idea] |
-| **5. Evaluation** | User assesses results | [Channel 1, 2] | 😊 Satisfied | [Frustration 1, 2] | [Improvement idea] |
-
-**Visual Journey Map:** [🖼️ Image/Diagram showing journey]
 
 **Key Insights:** [2-3 sentence summary of map]
 
@@ -473,17 +464,7 @@ https://bite-connect-uni.lovable.app/
 | | [Name 4] | Interviewer & Transcriber | Interview 4 Audio + Transcript |
 | | [Name 5] | Interviewer & Transcriber | Interview 5 Audio + Transcript |
 | | [Name 6] | Interviewer & Transcriber | Interview 6 Audio + Transcript |
-| **Situations** | [Name 1-6] | Analysis & Documentation | Situations 1.1-6.4 (What-How-Why) |
-| **Journey Maps** | [Names 1+2] | Design & Illustration | Journey Map 1 |
-| | [Names 3+4] | Design & Illustration | Journey Map 2 |
-| **Brainstorming** | [Names 1-6] | Ideation & Selection | All solutions + Final selection |
-| **Podcast** | [Names 1-6] | Content & Production | Interview Summary Podcast |
-| **Prototype** | [Name 1] | Wireframe Designer | Screens 1-3, Flow diagram |
-| | [Name 2] | Flow Design | User flow & interaction paths |
-| | [Name 3] | Video Director | Concept & direction |
-| | [Name 4] | Video Editor | Post-production |
-| | [Name 5] | Narrator | Voiceover & script |
-| | [Name 6] | Project Lead | QA & coordination |
+
 
 ### Individual Reflections
 
