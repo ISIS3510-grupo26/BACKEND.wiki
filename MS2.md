@@ -462,12 +462,12 @@ https://bite-connect-uni.lovable.app/
 
 | Activity | Member | Role | Deliverable |
 |----------|--------|------|-------------|
-| **Interviews** | [Tomas Diaz] | Interviewer | Interview 1 Audio |
-| | [Name 2] | Interviewer & Transcriber | Interview 2 Audio + Transcript |
-| | [Name 3] | Interviewer & Transcriber | Interview 3 Audio + Transcript |
-| | [Name 4] | Interviewer & Transcriber | Interview 4 Audio + Transcript |
-| | [Name 5] | Interviewer & Transcriber | Interview 5 Audio + Transcript |
-| | [Name 6] | Interviewer & Transcriber | Interview 6 Audio + Transcript |
+| **Interviews** | Tomas Diaz | Interviewer | Interview 1 Audio |
+| **Interviews** | Lucas Galindo | Interviewer | Interview 2 Audio |
+| **Interviews** | Esteban Alvarado | Interviewer | Interview 3 Audio |
+| **Interviews** | Gabriela Perdomo Quijano | Interviewer & Transcriber | Interview 4 Transcript |
+| **Interviews** | Alejandro Enrique Vides Vivero | Interviewer | Interview 5 Audio |
+| **Interviews** | Camilo Linares | Interviewer | Interview 6 Audio |
 
 
 
