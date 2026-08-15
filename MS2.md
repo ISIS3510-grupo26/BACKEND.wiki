@@ -131,7 +131,7 @@ Purpose: To test the concept only at the end, once the experience has been descr
 
 Closing (20 Seconds)
 Action: Thank them for their honesty, stating that the reasons not to use it are more valuable than the reasons to use it, and ask if you can reach out in the future when a prototype exists.
-**Evidence:** [Photo/screenshot of interviewer] | [Git commit link] | [Audio: Interview_3.mp3] | [Transcript: Interview_3.md]
+**Evidence:** [Audio](https://github.com/ISIS3510-grupo26/BACKEND/blob/main/Interview_3.mp3)
 
 
 ### Interview 4: University Gastronomic Offer
@@ -248,7 +248,7 @@ Interviews:
 [Audio](https://github.com/ISIS3510-grupo26/BACKEND/tree/main/Interview.m4a)
 
 * Interview 3: Free Time Matching at U
-[Audio](https://github.com/ISIS3510-grupo26/BACKEND/tree/main/Interview_3)
+[Audio](https://github.com/ISIS3510-grupo26/BACKEND/blob/main/Interview_3.mp3)
 
 * Interview 4: University Gastronomic Offer
 [Transcript](https://github.com/ISIS3510-grupo26/BACKEND/wiki/Interview-4:-University-Gastronomic-Offer)
