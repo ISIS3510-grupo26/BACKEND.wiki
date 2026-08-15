@@ -223,7 +223,7 @@ Interviews:
 
 ---
 
-## [2 POINTS] SITUATION ANALYSIS - WHAT/HOW/WHY
+## SITUATION ANALYSIS - WHAT/HOW/WHY
 
 ### Interview 1 Situations
 
@@ -237,6 +237,20 @@ Interviews:
 **Situation 1.3: [Title]** | **What:** [Description] | **How:** [User experience] | **Why:** [Root causes]
 
 **Situation 1.4: [Title]** | **What:** [Description] | **How:** [User experience] | **Why:** [Root causes]
+
+### Interview 2 Situations
+
+**Situation 1.1: Trouble when paying cash**
+- **What:** [Observable behavior] - Most people nowadays don't use cash and parking lots never advertise the supported payment methods.
+- **How:** [User experience] - People are surprised when trying to pay and then have to find cash from wherever because they only use card or bank transfer
+- **Why:** [Root causes] - Parking lots are free to receive only the payment methods they want however not advertising it causes problems for customers
+
+**Situation 1.2: [Title]** | **What:** [Description] | **How:** [User experience] | **Why:** [Root causes]
+
+**Situation 1.3: [Title]** | **What:** [Description] | **How:** [User experience] | **Why:** [Root causes]
+
+**Situation 1.4: [Title]** | **What:** [Description] | **How:** [User experience] | **Why:** [Root causes]
+
 
 ### Interview 3 Situations
 **Situation 3.1: Studying alone in the library during the gap**
