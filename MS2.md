@@ -466,13 +466,6 @@ https://bite-connect-uni.lovable.app/
 | | [Name 6] | Interviewer & Transcriber | Interview 6 Audio + Transcript |
 
 
-### Individual Reflections
-
-**[Name 1]:** I conducted Interview 1, designed the wireframes for the prototype, and contributed to journey map ideation. I learned [key learning]. Challenge faced: [Challenge]. [[Commit links](https://claude.ai/chat/github-link)](github-link)
-
-**[Name 2]:** [Contribution summary] | [Challenge] | [Learning] | [[Commit links](https://claude.ai/chat/github-link)](github-link)
-
-**[Name 3-6]:** [Follow same format]
 
 
 
