@@ -49,11 +49,6 @@ Question: "What would be your biggest hesitation or fear in using a spontaneous 
 
 Purpose: To uncover potential objections, safety concerns, or social anxiety points that the software needs to solve before launch.
 
-Closing (30 Seconds)
-
-Action: Thank them for their honest feedback and ask if you can reach out in the future if you build a prototype.
-**Evidence:** [Photo/screenshot of interviewer] | [Git commit link] | [Audio: Interview_1.mp3] | [Transcript: Interview_1.md]
-
 ### Interview 2: Parking Lots
 **Interviewer:** Lucas Galindo | **Techniques:** [Active Listening, Open-ended questions, Pivoting]
 
@@ -370,8 +365,6 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 - **How:** [User experience] - The user considers her knowledge of the available food options to be relatively good, but recognizes that there are still places she could try. However, she tends to remain with familiar options unless a friend recommends going somewhere new.
 - **Why:** [Root causes] - Knowing that a restaurant exists is not enough to motivate the user to visit it. Lack of familiarity with the food and uncertainty about whether it will be worth the money create a barrier to exploration.
 
-### Interview 2-6 Situations: [Repeat 1.1-1.4 format for each interview] 
-
 ---
 
 ## [2 POINTS] JOURNEY MAPS
@@ -394,12 +387,10 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 
 ## [1 POINT] BRAINSTORMING PROCESS & SOLUTIONS
 
-**Date:** DD/MM/YYYY | **Duration:** X hours | **Participants:** [All team names] | **Facilitator:** [Name]
-
 ### Process Description
 
 
-**Step 1 - BRAINSTORMING:** Used [Brainwriting/Starbursting/Rapid Prototyping] technique. Rules: Defer judgment ✓ Encourage wild ideas ✓ Build on others ✓. (X min)
+**Step 1 - BRAINSTORMING:** Used [Brainwriting/Starbursting/Rapid Prototyping] technique. Rules: Defer judgment, encourage wild ideas, build on others. (
 <img width="1150" height="565" alt="image" src="https://github.com/user-attachments/assets/1fd134a0-2802-45f8-8580-8e343af94878" />
 
 ### SELECTED SOLUTION FOR PROTOTYPING: [Final Solution Title]
