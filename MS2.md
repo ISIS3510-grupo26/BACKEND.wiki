@@ -158,10 +158,10 @@ Action: Thank them for their honesty, stating that the reasons not to use it are
 **Evidence:** [Transcript](https://github.com/ISIS3510-grupo26/BACKEND/wiki/Interview-4:-University-Gastronomic-Offer)
 
 
-# Interview 5: Content Centralization
+### Interview 5: Content Centralization
 **Interviewer:** Alejandro Enrique Vides Vivero | **Techniques:** [Active Listening, Open-ended questions, Probing]
 
-## Introduction
+### Introduction
 
 **Action:** Ask interviewee if they consent to being recorded and explain that the interview is focused on understanding how people consume, save, organize, and retrieve digital content across different platforms.
 
@@ -169,12 +169,12 @@ Action: Thank them for their honesty, stating that the reasons not to use it are
 
 | # | Question | Purpose |
 |---|---|---|
-| 1 | What apps do you usually use to consume or find content? | To understand the user’s current digital ecosystem and identify how many different platforms they use to access content. |
+| 1 | What apps do you usually use to consume or find content? | To identify how many different platforms the user uses to access content. |
 | 2 | When you find content that you want to access again later, what do you usually do with it? | To understand the user’s current behavior for saving content and identify the methods or tools they already use. |
 | 3 | Can you walk me through the last time you tried to find something you had previously seen or saved? | To understand the steps the user follows when trying to retrieve content. |
-| 4 | How did you remember where you had saved or seen that content? | To understand how users keep track of where content is stored and whether they rely on memory, platform features, or other strategies. |
-| 5 | Have you ever had trouble finding something because you could not remember which platform it was on? | To identify specific problems caused by content being distributed across multiple platforms and understand the consequences for the user. |
-| 6 | When that happens, what do you usually do to try to find the content again? | To discover the workarounds users employ when they lose track of content. |
+| 4 | How did you remember where you had saved or seen that content? | To understand how users keep track of where content is stored and whether they rely on other strategies. |
+| 5 | Have you ever had trouble finding something because you could not remember which platform it was on? | To identify specific problems for the user caused by content being distributed across multiple platforms. |
+| 6 | When that happens, what do you usually do to try to find the content again? | To discover the workarounds the user employ when they lose track of content. |
 | 7 | Do you currently use any method or tool to organize content from different platforms? | To identify existing solutions, habits, or tools used for content centralization and understand how effective they are. |
 | 8 | What is the most difficult or inconvenient part of managing content across different platforms? | To identify the user’s main pain points and determine which aspects of the current experience create the greatest annoyance. |
 | 9 | Are there certain types of content that are harder to keep track of than others? | To determine whether the problem varies depending on the type of content and identify situations in which content management becomes more difficult. |
@@ -364,6 +364,32 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 - **What:** [Observable behavior] - The user knows that there are places around the university that she has never tried, but she continues visiting places she already knows.
 - **How:** [User experience] - The user considers her knowledge of the available food options to be relatively good, but recognizes that there are still places she could try. However, she tends to remain with familiar options unless a friend recommends going somewhere new.
 - **Why:** [Root causes] - Knowing that a restaurant exists is not enough to motivate the user to visit it. Lack of familiarity with the food and uncertainty about whether it will be worth the money create a barrier to exploration.
+
+### Interview 5 Situations
+
+#### Situation 5.1: Searching for a previously saved recipe
+
+- **What:** [Observable behavior] - The user wants to make buttermilk pancakes and searches through previously saved posts until finding the recipe, which had been stored in a specific recipes folder.
+- **How:** [User experience] - The user relies on the platform’s built-in saving system and topic-based folders to retrieve content. When the content has been categorized correctly, finding it again is relatively straightforward.
+- **Why:** [Root causes] - The user consumes content mainly through TikTok, Instagram, and X and does not use an external system to centralize it. Organizing saved posts into folders by topic is their main strategy for keeping useful content accessible.
+
+#### Situation 5.2: Searching for content without remembering the platform
+
+- **What:** [Observable behavior] - The user remembers a post they previously saw but cannot remember whether it was on TikTok, Instagram, or X, so they search across different apps using the title, saved posts, likes, or viewing history.
+- **How:** [User experience] - The search becomes repetitive because the user has to check several independent platforms. The main difficulty is not remembering the content itself, but remembering where it was originally found.
+- **Why:** [Root causes] - The user’s content is distributed across multiple platforms that maintain separate saved posts, likes, and viewing histories. Since there is no centralized view of this information, the user must rely on memory to determine where to search.
+
+#### Situation 5.3: Trying to retrieve political content that is no longer available
+
+- **What:** [Observable behavior] - The user tries to return to political content that they previously encountered or saved, but sometimes discovers that the post has been deleted.
+- **How:** [User experience] - Political content is harder for the user to keep track of because saving a post does not guarantee that it will remain available later. Even when the user remembers where the content was located, the original post may no longer exist.
+- **Why:** [Root causes] - The user depends on the original platform to preserve saved content. When a post is deleted, the saved reference or history is no longer sufficient to recover the information.
+
+#### Situation 5.4: Saving content but rarely returning to it
+
+- **What:** [Observable behavior] - The user frequently likes or saves posts with the intention of viewing or using them later, but often leaves them in the saved-content section without returning to them.
+- **How:** [User experience] - The user has accumulated saved content and tries to make it more manageable by creating folders for different topics. However, organization alone does not make the user remember to revisit what was saved.
+- **Why:** [Root causes] - The current platforms allow the user to save and categorize content, but they do not actively remind the user to return to it. For this reason, the user identified a reminder feature as a useful improvement to determine whether they are still interested in previously saved content.
 
 ---
 
