@@ -462,26 +462,21 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 **Duration:** [X minutes]  
 
 
-### Video Structure
-- **[00:00-00:30]** Problem context & solution overview
-- **[00:30-02:00]** Solution walkthrough with wireframes
-- **[02:00-02:30]** How it emerged from brainstorming
-- **[02:30-03:00]** Next steps & planned improvements
+
 
 ** MVP**
- \hline https://bite-connect-uni.lovable.app/
+https://bite-connect-uni.lovable.app/
 ### Team Contributions to Prototype & Video
 
-| Team Member | Role(s) | Evidence |
-|------------|---------|----------|
-| [Name 1] | Wireframe Designer | [Commits: abc123, def456] [Screenshots] |
-| [Name 2] | User Flow Designer | [Commits: ghi789] [Diagrams] |
-| [Name 3] | Video Producer | [Commits: jkl012] [Production notes] |
-| [Name 4] | Video Editor | [Commits: mno345] [Editing files] |
-| [Name 5] | Narrator/Script | [Commits: pqr678] [Script file] |
-| [Name 6] | Prototype Lead/QA | [Commits: stu901] [Direction docs] |
+| Team Member | Role(s) 
+|------------|---------|
+| [Gabriela Perdomo] | Wireframe Designer |
+| [Alejandro Vides] | Sketch design | 
+| [Tomas Diaz and Lucas Galindo] | Video Producer 
+| [Esteban Alvarado] | Video Editor | 
+| [Camilo Linares] | Script | 
 
-**[[View Git Commit History](https://claude.ai/chat/github-commits-link)](github-commits-link)**
+
 
 ---
 
@@ -491,7 +486,7 @@ Why: [Root causes] - The discomfort around meeting strangers comes largely from 
 
 | Activity | Member | Role | Deliverable |
 |----------|--------|------|-------------|
-| **Interviews** | [Name 1] | Interviewer & Transcriber | Interview 1 Audio + Transcript |
+| **Interviews** | [Tomas Diaz] | Interviewer | Interview 1 Audio |
 | | [Name 2] | Interviewer & Transcriber | Interview 2 Audio + Transcript |
 | | [Name 3] | Interviewer & Transcriber | Interview 3 Audio + Transcript |
 | | [Name 4] | Interviewer & Transcriber | Interview 4 Audio + Transcript |
