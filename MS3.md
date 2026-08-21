@@ -46,10 +46,10 @@ Each of the six members had three votes to distribute freely, eighteen votes in 
 
 | Solution | Votes |
 |---|---|
-| University Gastronomic offer | 8 |
+| University Gastronomic offer | 6 |
 | FRee time matching at U | 5 |
-| Parking lots | 3 |
-| Content centralization | 2 |
+| Parking lots | 4 |
+| Content centralization | 3 |
 
 The two least voted solutions were discarded.
 
