@@ -53,7 +53,7 @@ Each of the six members had three votes to distribute freely, eighteen votes in 
 
 Parking lots was discarted
 
-<img width="1800" height="960" alt="image" src="https://github.com/user-attachments/assets/3bd59d40-f640-40be-b79d-28884a1ce4dc" />
+<img width="1800" height="960" alt="MS3_postit_voting (2)" src="https://github.com/user-attachments/assets/d8a6c48a-d9db-4c65-b9d0-115cc957c968" />
 
 
 ### Convergence — Stage 2: Four Categories
