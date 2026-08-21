@@ -127,6 +127,7 @@ this is the case of a person who likes to socialized while eating cause he belie
 
 <img width="700" height="750" alt="DanielHernandez drawio" src="https://github.com/user-attachments/assets/3db281c1-0402-49af-8413-1404fc566b10" />
 
+_**Credits:** The photograph of the fictional person was generated using artificial intelligence with ChatGPT. The rest of the content was created by the team._
 
 ### Persona 2: Santiago Lievano
 
