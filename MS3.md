@@ -108,7 +108,8 @@ A student who wants to find new places and have constant assurance that no money
 ### Empathy Map 4: Student with limited time
 
 <img width="758" height="829" alt="image" src="https://github.com/user-attachments/assets/de762af5-0af5-451d-8c82-6dbdca8d309f" />
- This is a students who have limited time cause the lunch time is between classes, he would like to know new places which could be practical and easy to get close to his classes.
+ 
+This is a students who have limited time cause the lunch time is between classes, he would like to know new places which could be practical and easy to get close to his classes.
 
 
 ### Empathy Map 5: the student who wants to socialize while eat
