@@ -3,9 +3,7 @@
 
 ## SELECTED IDEA
 
-**Idea selected for the semester:** [Name of the selected idea/solution]
-**Problem it addresses:** [Problem X: ...]
-
+**Idea selected for the semester:** Gastronomic offer at university - App where people can publish restaurant reviews and experiences
 ---
 
 ## [1 POINT] BRAINSTORMING PROCESS & SOLUTIONS
