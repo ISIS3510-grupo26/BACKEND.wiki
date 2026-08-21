@@ -107,17 +107,9 @@ A student who wants to find new places and have constant assurance that no money
 
 ### Empathy Map 4: [Prospective User Type, e.g. "Student with gaps between classes"]
 **Based on:** [Interview # / persona source]
+<img width="368" height="448" alt="image" src="https://github.com/user-attachments/assets/d561cee9-1c14-4bb0-bce4-9438811e01bd" />
 
-| Quadrant | Answer |
-|---|---|
-| **Says** | [What they explicitly said] |
-| **Thinks** | [What they think but may not say] |
-| **Does** | [Observed or reported behaviors] |
-| **Feels** | [Emotions expressed] |
-| **Pains** | [Frustrations, fears, obstacles] |
-| **Gains** | [Wants, needs, measures of success] |
 
-**Evidence:** [Empathy map screenshot / template link](#)
 
 ### Empathy Map 5: [Prospective User Type, e.g. "Student with gaps between classes"]
 **Based on:** [Interview # / persona source]
