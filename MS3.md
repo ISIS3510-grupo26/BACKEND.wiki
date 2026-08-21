@@ -53,9 +53,7 @@ Action: [Brief framing of the session — restate the goal was to generate solut
 
 ---
 
-## [2 POINTS] EMPATHY MAPS
-
-Teams of 6 and 5 will submit at least 5 empathy maps, teams of 4 will submit at least 4 empathy maps, and teams of 3 will submit at least 3 empathy maps.
+## EMPATHY MAPS
 
 ### Empathy Map 1: Student who wants to try new things but does not want to take a risk
 **Based on:** [Interview 4](https://github.com/ISIS3510-grupo26/BACKEND/wiki/Interview-4:-University-Gastronomic-Offer)
