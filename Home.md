@@ -5,6 +5,7 @@
 * Lucas Galindo
 * Esteban Alvarado
 * Camilo Linares
+* Alejandro Vides
 
 
 ***
