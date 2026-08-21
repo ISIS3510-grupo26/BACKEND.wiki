@@ -99,19 +99,12 @@ the ingredients and options offered at campus allows them to find a place to eat
 
 **Evidence:** [Empathy map screenshot](#)
 
-### Empathy Map 3: [Prospective User Type, e.g. "Student with gaps between classes"]
-**Based on:** [Interview # / persona source]
+### Empathy Map 3: Student who is a gastronomic enthusiast and is constantly looking for new restaurants
 
-| Quadrant | Answer |
-|---|---|
-| **Says** | [What they explicitly said] |
-| **Thinks** | [What they think but may not say] |
-| **Does** | [Observed or reported behaviors] |
-| **Feels** | [Emotions expressed] |
-| **Pains** | [Frustrations, fears, obstacles] |
-| **Gains** | [Wants, needs, measures of success] |
+<img width="540" height="491" alt="map" src="https://github.com/user-attachments/assets/0c5050d3-aeeb-47ac-8220-886a6f390a85" />
 
-**Evidence:** [Empathy map screenshot / template link](#)
+A student who wants to find new places and have constant assurance that no money will go to waste when looking for them, also someone that wants to find people with similar tastes and interests to be sure they will like it.
+
 ### Empathy Map 4: [Prospective User Type, e.g. "Student with gaps between classes"]
 **Based on:** [Interview # / persona source]
 
