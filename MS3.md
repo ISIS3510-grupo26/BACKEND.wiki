@@ -11,8 +11,13 @@
 **Facilitators:** Esteban Alvarado, Camilo Linares
 **Technique:** Divergence with "Yes, and..."
 
-<table> <thead> <tr><th>#</th><th>Step</th><th>Technique used</th><th>Description</th></tr> </thead> <tbody> <tr><td>1</td><td>Reviewing the Define stage</td><td>-</td><td>The four situations and the two journey maps from MS2 were reviewed to ground the session in real user evidence, following the persona and problem hypotheses framework from class.</td></tr> <tr><td>2</td><td>Structuring each idea with the PAS List</td><td><b>The PAS List (Problems, Alternatives, Solutions)</b></td><td>For each of the four candidate ideas we wrote out the Problem, the Alternative, and a first-pass Solution, following the format taught in class. Detailed below.</td></tr> <tr><td>3</td><td>Divergence</td><td><b>"Yes, and..." exercise</b></td><td>Each member wrote as many ideas as possible on post-its, quantity over quality, without judging. Ideas were shared out loud and every comment had to build on the previous one ("Yes, and..."); "Yes, but" was forbidden. This produced the four candidate solutions below.</td></tr> <tr><td>4</td><td>Grouping and consolidating</td><td>-</td><td>Duplicate ideas were merged and grouped into the four candidate solutions shown below.</td></tr> <tr><td>5</td><td>Smart features</td><td>-</td><td>For each solution the team defined its Sensors, Storage and Processing layers.</td></tr> <tr><td>6</td><td>Convergence, Stage 1: Dot voting</td><td><b>Post-it dot voting</b></td><td>Each of the six members had three votes to distribute freely (18 votes total), based on strength of MS2 evidence, frequency of the problem, and technical viability within the semester.</td></tr> <tr><td>7</td><td>Convergence, Stage 2: Four categories</td><td><b>The 4-category selection technique</b> (The Rational Choice, The Most Likely to Delight, The Darling, The Long Shot)</td><td>The remaining ideas were placed on a 2x2 map to weigh feasibility against team excitement/impact, exactly as taught in class.</td></tr> </tbody> </table>
-
+| # | Step | Technique used | Description |
+|---|---|---|---|
+| 1 | Reviewing the Define stage | — | The four situations and the two journey maps from MS2 were reviewed to ground the session in real user evidence, following the persona and problem hypotheses framework from class. |
+| 2 | Structuring each idea with the PAS List | The PAS List | For each of the four candidate ideas we wrote out the Problem, the Alternative , and a Solution, following the format taught in class. |
+| 3 | Divergence | "Yes, and..." exercise | Each member wrote as many ideas as possible on post-its, quantity over quality, without judging. Ideas were shared out loud and every comment had to build on the previous one ("Yes, and..."); "Yes, but" was forbidden. |
+| 4 | Grouping and consolidating | — | Duplicate ideas were merged and grouped into the four candidate solutions. |
+| 5 | Smart features | — | For each solution the team defined its Sensors, Storage and Processing layers. |
 
 ### Solutions and Smart Features
 
