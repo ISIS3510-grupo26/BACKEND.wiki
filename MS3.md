@@ -125,7 +125,7 @@ this is the case of a person who likes to socialized while eating cause he belie
 ### Persona 1: Daniel Hernandez
 **Interviewer/Source:** [Empathy Map 1 clustered from Interview 4](https://github.com/ISIS3510-grupo26/BACKEND/wiki/MS3#empathy-map-1-student-who-wants-to-try-new-things-but-does-not-want-to-take-a-risk)
 
-<img width="600" height="646" alt="DanielHernandez drawio" src="https://github.com/user-attachments/assets/3db281c1-0402-49af-8413-1404fc566b10" />
+<img width="700" height="750" alt="DanielHernandez drawio" src="https://github.com/user-attachments/assets/3db281c1-0402-49af-8413-1404fc566b10" />
 
 
 ### Persona 2: Santiago Lievano
