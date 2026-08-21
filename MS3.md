@@ -6,7 +6,7 @@
 **Idea selected for the semester:** University Gastronomic offer
 ---
 
-## [1 POINT] BRAINSTORMING PROCESS & SOLUTIONS
+## BRAINSTORMING PROCESS & SOLUTIONS
 
 **Facilitators:** Esteban Alvarado, Camilo Linares
 **Technique:** Divergence with "Yes, and..."
@@ -31,7 +31,7 @@
 
 ---
 
-## [1 POINT] DECISION PROCESS: DIVERGENCE & CONVERGENCE
+## DECISION PROCESS: DIVERGENCE & CONVERGENCE
 
 ### Divergence
 
@@ -118,14 +118,14 @@ This is a students who have limited time cause the lunch time is between classes
 <img width="776" height="802" alt="image" src="https://github.com/user-attachments/assets/8f9316e3-f074-4882-9ad7-3a2920a023ae" />
 
 this is the case of a person who likes to socialized while eating cause he believes ist a great time to have a conversation and to get to know them.
-## [3 POINTS] PERSONAS
 
-Teams of 6 will submit at least 3 personas; teams of 5, 4, and 3 will submit at least 2 personas.
+
+## PERSONAS
 
 ### Persona 1: Daniel Hernandez
 **Interviewer/Source:** [Empathy Map 1 clustered from Interview 4](https://github.com/ISIS3510-grupo26/BACKEND/wiki/MS3#empathy-map-1-student-who-wants-to-try-new-things-but-does-not-want-to-take-a-risk)
 
-
+<img width="600" height="646" alt="DanielHernandez drawio" src="https://github.com/user-attachments/assets/3db281c1-0402-49af-8413-1404fc566b10" />
 
 
 ### Persona 2: Santiago Lievano
@@ -151,7 +151,7 @@ As seen before in the empathy map, this student is someone who struggles with fi
 
 ---
 
-## [3 POINTS] SOLUTION DESCRIPTION
+## SOLUTION DESCRIPTION
 
 ### Problem Selected
 University Gastronomic Offer: students struggle to discover and explore different gastronomic offers near the university. This barrier comes not from a lack of options but a lack of trust, and a fear of unknown. Students usually don't know whether a place is worth their money, their time, or (for some) whether it fits their dietary needs, and google reviews don't resolve that uncertainty.
