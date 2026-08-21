@@ -163,10 +163,10 @@ As seen before in the empathy map, this student is someone who struggles with fi
 ## [3 POINTS] SOLUTION DESCRIPTION
 
 ### Problem Selected
-[Problem X: short restatement of the chosen problem]
+University Gastronomic Offer: students struggle to discover and explore different gastronomic offers near the university. This barrier comes not from a lack of options but a lack of trust, and a fear of unknown. Students usually don't know whether a place is worth their money, their time, or (for some) whether it fits their dietary needs, and google reviews don't resolve that uncertainty.
 
 ### General Description of the Solution
-[High-level description of how the app/solution addresses the problem end-to-end — the core flow, the main features, and how it resolves the pains identified in the empathy maps and personas above.]
+Gastro Match is a feed that recommends nearby restaurants based on the taste profile and choices of other students with similar preferences, instead of generic star ratings or influencer content. Each recommendation gives the student enough context, price range, cuisine, distance, and dietary compatibility for a student to decide in seconds whether it's worth trying, replacing the current word-of-mouth/TikTok search with a more systematic and personalized one.
 
 | # | Aspect | Description |
 |---|---|---|
