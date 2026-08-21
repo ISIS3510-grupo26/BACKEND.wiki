@@ -94,6 +94,8 @@ A student who wants to explore new food options, but he does not want to take a 
 
 <img width="916" height="824" alt="image" src="https://github.com/user-attachments/assets/73c8a129-fa0d-4895-91ed-8232c5f6bc69" />
 
+_**Credits:** The photograph of the fictional person was generated using artificial intelligence with ChatGPT. The rest of the content was created by the team._
+
 A student who wants to eat at campus but they feel that most restaurants don't feel their dietary needs. Having additional and clear information about
 the ingredients and options offered at campus allows them to find a place to eat more easily
 
