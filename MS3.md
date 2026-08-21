@@ -60,7 +60,7 @@ Action: [Brief framing of the session — restate the goal was to generate solut
 
 <img width="600" height="808" alt="Empathy_Map" src="https://github.com/user-attachments/assets/1d7b184d-6085-4c4c-a15d-e8017a1e4511" />
 
-Daniel wants to explore new food options, but he does not want to take a completely blind risk. Having reliable information or a recommendation from someone with similar tastes makes him more willing to try an unfamiliar place.
+A student who wants to explore new food options, but he does not want to take a completely blind risk. Having reliable information or a recommendation from someone with similar tastes makes him more willing to try an unfamiliar place.
 
 
 
@@ -125,20 +125,11 @@ Daniel wants to explore new food options, but he does not want to take a complet
 
 Teams of 6 will submit at least 3 personas; teams of 5, 4, and 3 will submit at least 2 personas.
 
-### Persona 1: [Fictional name]
-**Interviewer/Source:** [Empathy maps clustered from Interview #s]
+### Persona 1: Daniel Hernandez
+**Interviewer/Source:** [Empathy Map 1 clustered from Interview 4](https://github.com/ISIS3510-grupo26/BACKEND/wiki/MS3#empathy-map-1-student-who-wants-to-try-new-things-but-does-not-want-to-take-a-risk)
 
-| Attribute | Description |
-|---|---|
-| **Age / Occupation** | [...] |
-| **Background** | [Short bio / context] |
-| **Goals** | [What they want to achieve] |
-| **Frustrations** | [Main pain points] |
-| **Motivations** | [What drives them] |
-| **Key behaviors** | [Relevant habits] |
-| **Representative quote** | "[Quote summarizing their need]" |
 
-**Evidence:** [Persona card screenshot](#)
+
 
 ### Persona 2: [Fictional name]
 **Interviewer/Source:** [Empathy maps clustered from Interview #s]
