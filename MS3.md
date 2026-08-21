@@ -134,20 +134,10 @@ this is the case of a person who likes to socialized while eating cause he belie
 
 As seen before in the empathy map, this student is someone who struggles with finding reliable sources on the restaurants near university and also someone who wants to dig deeper on the gastronomic offerings to find hidden gems that he can recomend to friends and keep on going back.
 
-### Persona 3: [Fictional name]
-**Interviewer/Source:** [Empathy maps clustered from Interview #s]
+### Persona 3: Valentina Ruiz
+**Interviewer/Source:** [Empathy Map 2 clustered from Interview 4](https://github.com/ISIS3510-grupo26/BACKEND/wiki/MS3#empathy-map-2-Student-with-dietary-restrictions-looking-for-somewhere-to-eat)
 
-| Attribute | Description |
-|---|---|
-| **Age / Occupation** | [...] |
-| **Background** | [...] |
-| **Goals** | [...] |
-| **Frustrations** | [...] |
-| **Motivations** | [...] |
-| **Key behaviors** | [...] |
-| **Representative quote** | "[...]" |
-
-**Evidence:** [Persona card screenshot](#)
+<img width="828" height="883" alt="image" src="https://github.com/user-attachments/assets/c84239af-d8d6-48b4-8ba0-e7942e70877d" />
 
 ---
 
