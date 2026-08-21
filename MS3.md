@@ -89,17 +89,13 @@ A student who wants to explore new food options, but he does not want to take a 
 
 
 
-### Empathy Map 2: [Prospective User Type]
-**Based on:** [Interview # / persona source]
+### Empathy Map 2: Student with dietary restrictions looking for somewhere to eat 
+**Based on:** [Interview 4](https://github.com/ISIS3510-grupo26/BACKEND/wiki/Interview-4:-University-Gastronomic-Offer)
 
-| Quadrant | Answer |
-|---|---|
-| **Says** | [...] |
-| **Thinks** | [...] |
-| **Does** | [...] |
-| **Feels** | [...] |
-| **Pains** | [...] |
-| **Gains** | [...] |
+<img width="893" height="858" alt="image" src="https://github.com/user-attachments/assets/76f5b178-c3d5-41f5-badc-b99d28c00576" />
+
+A student who wants to eat at campus but they feel that most restaurants don't feel their dietary needs. Having additional and clear information about
+the ingredients and options offered at campus allows them to find a place to eat more easily
 
 **Evidence:** [Empathy map screenshot](#)
 
