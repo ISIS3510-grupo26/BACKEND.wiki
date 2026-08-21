@@ -145,20 +145,11 @@ Teams of 6 will submit at least 3 personas; teams of 5, 4, and 3 will submit at 
 
 
 
-### Persona 2: [Fictional name]
-**Interviewer/Source:** [Empathy maps clustered from Interview #s]
+### Persona 2: Santiago Lievano
 
-| Attribute | Description |
-|---|---|
-| **Age / Occupation** | [...] |
-| **Background** | [...] |
-| **Goals** | [...] |
-| **Frustrations** | [...] |
-| **Motivations** | [...] |
-| **Key behaviors** | [...] |
-| **Representative quote** | "[...]" |
+<img width="1522" height="1637" alt="persona" src="https://github.com/user-attachments/assets/d045edeb-d9e4-4dd9-b7d3-ecabbf2a7110" />
 
-**Evidence:** [Persona card screenshot](#)
+As seen before in the empathy map, this student is someone who struggles with finding reliable sources on the restaurants near university and also someone who wants to dig deeper on the gastronomic offerings to find hidden gems that he can recomend to friends and keep on going back.
 
 ### Persona 3: [Fictional name]
 **Interviewer/Source:** [Empathy maps clustered from Interview #s]
