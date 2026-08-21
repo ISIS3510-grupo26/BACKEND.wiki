@@ -48,10 +48,13 @@ Each of the six members had three votes to distribute freely, eighteen votes in 
 |---|---|
 | University Gastronomic offer | 6 |
 | FRee time matching at U | 5 |
-| Parking lots | 4 |
-| Content centralization | 3 |
+| Parking lots | 3 |
+| Content centralization | 4 |
 
-The two least voted solutions were discarded.
+Parking lots was discarted
+
+<img width="1800" height="960" alt="image" src="https://github.com/user-attachments/assets/3bd59d40-f640-40be-b79d-28884a1ce4dc" />
+
 
 ### Convergence — Stage 2: Four Categories
 
@@ -62,7 +65,6 @@ The two least voted solutions were discarded.
 | **The Darling** | University Gastronomic offer | The team's favourite. All six members face this pain daily near campus, so the prototype can be tested on ourselves |
 | **The Long Shot** | Content centralization | High value, but depends on closed APIs. |
 
-ParkRadar Andes was discarded at the voting stage: real occupancy data requires sensors installed in the lots or agreements with the operators.
 
 ### Final Decision
 
