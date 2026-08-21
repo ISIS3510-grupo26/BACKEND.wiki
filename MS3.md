@@ -105,28 +105,18 @@ the ingredients and options offered at campus allows them to find a place to eat
 
 A student who wants to find new places and have constant assurance that no money will go to waste when looking for them, also someone that wants to find people with similar tastes and interests to be sure they will like it.
 
-### Empathy Map 4: [Prospective User Type, e.g. "Student with gaps between classes"]
-**Based on:** [Interview # / persona source]
+### Empathy Map 4: Student with limited time
+
 <img width="758" height="829" alt="image" src="https://github.com/user-attachments/assets/de762af5-0af5-451d-8c82-6dbdca8d309f" />
+ This is a students who have limited time cause the lunch time is between classes, he would like to know new places which could be practical and easy to get close to his classes.
 
 
+### Empathy Map 5: the student who wants to socialize while eat
 
-### Empathy Map 5: [Prospective User Type, e.g. "Student with gaps between classes"]
-**Based on:** [Interview # / persona source]
 
-| Quadrant | Answer |
-|---|---|
-| **Says** | [What they explicitly said] |
-| **Thinks** | [What they think but may not say] |
-| **Does** | [Observed or reported behaviors] |
-| **Feels** | [Emotions expressed] |
-| **Pains** | [Frustrations, fears, obstacles] |
-| **Gains** | [Wants, needs, measures of success] |
+<img width="776" height="802" alt="image" src="https://github.com/user-attachments/assets/8f9316e3-f074-4882-9ad7-3a2920a023ae" />
 
-**Evidence:** [Empathy map screenshot / template link](#)
-
----
-
+this is the case of a person who likes to socialized while eating cause he believes ist a great time to have a conversation and to get to know them.
 ## [3 POINTS] PERSONAS
 
 Teams of 6 will submit at least 3 personas; teams of 5, 4, and 3 will submit at least 2 personas.
