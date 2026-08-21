@@ -57,19 +57,14 @@ Action: [Brief framing of the session — restate the goal was to generate solut
 
 Teams of 6 and 5 will submit at least 5 empathy maps, teams of 4 will submit at least 4 empathy maps, and teams of 3 will submit at least 3 empathy maps.
 
-### Empathy Map 1: [Prospective User Type, e.g. "Student with gaps between classes"]
-**Based on:** [Interview # / persona source]
+### Empathy Map 1: Student who wants to try new things but does not want to take a risk
+**Based on:** [Interview 4](https://github.com/ISIS3510-grupo26/BACKEND/wiki/Interview-4:-University-Gastronomic-Offer)
 
-| Quadrant | Answer |
-|---|---|
-| **Says** | [What they explicitly said] |
-| **Thinks** | [What they think but may not say] |
-| **Does** | [Observed or reported behaviors] |
-| **Feels** | [Emotions expressed] |
-| **Pains** | [Frustrations, fears, obstacles] |
-| **Gains** | [Wants, needs, measures of success] |
+<img width="600" height="808" alt="Empathy_Map" src="https://github.com/user-attachments/assets/1d7b184d-6085-4c4c-a15d-e8017a1e4511" />
 
-**Evidence:** [Empathy map screenshot / template link](#)
+Daniel wants to explore new food options, but he does not want to take a completely blind risk. Having reliable information or a recommendation from someone with similar tastes makes him more willing to try an unfamiliar place.
+
+
 
 ### Empathy Map 2: [Prospective User Type]
 **Based on:** [Interview # / persona source]
