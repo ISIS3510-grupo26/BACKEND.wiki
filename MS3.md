@@ -1,4 +1,4 @@
-<h1>MS2 Activity - Ideation, Empathy Maps &amp; Personas | Complete Deliverable</h1>
+<h1>MS3 Activity - Ideation, Empathy Maps &amp; Personas </h1>
 
 <h2>SELECTED IDEA</h2>
 <p><strong>Idea selected for the semester:</strong> [Name of the selected idea/solution]</p>
