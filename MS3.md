@@ -142,7 +142,7 @@ As seen before in the empathy map, this student is someone who struggles with fi
 
 <img width="828" height="883" alt="image" src="https://github.com/user-attachments/assets/c84239af-d8d6-48b4-8ba0-e7942e70877d" />
 
-As seen before in the empathy map, this student is someone who struggles with finding places to eat based their dietary restrictions. In this case the person is a vegeterarian who tries to find restaurants with a good selection of meals they can enjoy.
+### As seen before in the empathy map, this student is someone who struggles with finding places to eat based their dietary restrictions. In this case the person is a vegeterarian who tries to find restaurants with a good selection of meals they can enjoy.
 ---
 
 ## SOLUTION DESCRIPTION
