@@ -1,221 +1,166 @@
-\documentclass[11pt]{article}
+<h1>MS2 Activity - Ideation, Empathy Maps &amp; Personas | Complete Deliverable</h1>
 
-% ============================================================
-%  SKETCH / TEMPLATE — Entrega: Brainstorming, Convergencia,
-%  Empathy Maps y Personas
-%  Nota: este .tex es un ESQUELETO para llenar contenido.
-%  Si el destino final es la Wiki de GitHub (que usa Markdown),
-%  puedes compilar este documento a PDF y adjuntarlo, o
-%  convertir el texto final a Markdown (los títulos \section
-%  pasan a "##", etc.).
-% ============================================================
+<h2>SELECTED IDEA</h2>
+<p><strong>Idea selected for the semester:</strong> [Name of the selected idea/solution]</p>
 
-\usepackage[utf8]{inputenc}
-\usepackage[spanish]{babel}
-\usepackage{graphicx}
-\usepackage{geometry}
-\usepackage{enumitem}
-\usepackage{hyperref}
-\usepackage{xcolor}
-\usepackage{float}
+<hr>
 
-\geometry{margin=2.5cm}
-\hypersetup{colorlinks=true, linkcolor=blue, urlcolor=blue}
+<h2>[1 POINT] BRAINSTORMING PROCESS &amp; SOLUTIONS</h2>
 
-\title{Entrega: Brainstorming, Ideación, Empathy Maps y Personas}
-\author{[Nombre del equipo] \\ [Integrantes]}
-\date{\today}
+<h3>Brainstorming Session</h3>
+<p><strong>Facilitator(s):</strong> [Name(s)] | <strong>Technique(s) used:</strong> [e.g. Crazy 8s, SCAMPER, Brainwriting, How Might We]</p>
+<p><strong>Input material used:</strong> Situations, journey maps, and interviews from the delivered report (see <a href="#">Interviews Wiki Page</a>).</p>
 
-\begin{document}
+<h3>Procedure Followed</h3>
+<table>
+<thead>
+<tr><th>#</th><th>Step</th><th>Description</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td><strong>Framing</strong></td><td>Reformulated each pain point identified in the situations/journey maps/interviews into a "How Might We..." question.</td></tr>
+<tr><td>2</td><td><strong>Individual ideation</strong></td><td>Each team member generated ideas independently for [X] minutes without discussion.</td></tr>
+<tr><td>3</td><td><strong>Sharing &amp; clustering</strong></td><td>Ideas were shared, grouped by theme, and duplicates were merged.</td></tr>
+<tr><td>4</td><td><strong>Smart feature exploration</strong></td><td>For each surviving idea, the team discussed which "smart" capability (automation, recommendation, notification, AI-assisted, etc.) could enhance it.</td></tr>
+</tbody>
+</table>
 
-\maketitle
-\tableofcontents
-\newpage
+<h3>Solutions Generated</h3>
+<table>
+<thead>
+<tr><th>#</th><th>Solution</th><th>Originating Situation / Journey Map / Interview</th><th>Smart Feature</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>[Solution name]</td><td>[e.g. Interview 1 — Free time matching]</td><td>[e.g. automatic gap-matching based on schedule + suggested activity]</td></tr>
+<tr><td>2</td><td>[Solution name]</td><td>[e.g. Interview 6 — Parking Lots]</td><td>[e.g. real-time parking availability alerts]</td></tr>
+<tr><td>3</td><td>[Solution name]</td><td>[e.g. Interview 4 — Gastronomic Offer]</td><td>[e.g. personalized restaurant discovery recommendations]</td></tr>
+<tr><td>4</td><td>[Solution name]</td><td>[e.g. Interview 5 — Content Centralization]</td><td>[e.g. AI-assisted cross-platform content search]</td></tr>
+</tbody>
+</table>
 
-% ============================================================
-\section{Proceso de Brainstorming y Soluciones (1 punto)}
-% ============================================================
+<p><strong>Evidence:</strong> <a href="#">Brainstorming board screenshot 1</a> · <a href="#">Brainstorming board screenshot 2</a></p>
 
-\subsection{Contexto y punto de partida}
-% Referenciar las situaciones, journey maps y entrevistas del reporte entregado.
-Las ideas generadas en esta sesión de brainstorming parten directamente de:
-\begin{itemize}
-    \item Las \textbf{situaciones} identificadas en el reporte entregado (Sección X).
-    \item Los \textbf{journey maps} construidos previamente (Sección X).
-    \item Los hallazgos de las \textbf{entrevistas} realizadas (Sección X).
-\end{itemize}
+<hr>
 
-\subsection{Procedimiento seguido}
-% Describir la técnica de brainstorming usada (ej. brainwriting, SCAMPER, Crazy 8s, etc.)
-\begin{enumerate}
-    \item [Paso 1: preparación — reunión de insights, formulación del "How Might We"...]
-    \item [Paso 2: generación individual/grupal de ideas...]
-    \item [Paso 3: agrupación y depuración de ideas...]
-    \item [Paso 4: identificación de posibles "smart features"...]
-\end{enumerate}
+<h2>[1 POINT] DECISION PROCESS — CONVERGENCE &amp; DIVERGENCE</h2>
 
-\subsection{Soluciones generadas}
-% Listar cada solución y de qué situación/journey map/entrevista proviene.
-\begin{enumerate}[label=\textbf{Solución \arabic*:}]
-    \item [Nombre de la solución] — origen: [situación / journey map / entrevista].
-    \begin{itemize}
-        \item Descripción breve.
-        \item \textbf{Smart feature incluida:} [ej. recomendaciones automáticas, notificaciones inteligentes, IA generativa, etc.]
-    \end{itemize}
-    \item [Solución 2] — origen: ...
-    \item [Solución 3] — origen: ...
-    % Agregar tantas soluciones como se hayan generado
-\end{enumerate}
+<p><strong>Technique used:</strong> [e.g. Dot Voting, Impact/Effort Matrix, Now-How-Wow Matrix]</p>
 
-\subsection{Evidencia del ejercicio}
-% Insertar capturas de pantalla del tablero de brainstorming (Miro, Figma, post-its, etc.)
-\begin{figure}[H]
-    \centering
-    % \includegraphics[width=0.8\textwidth]{brainstorming_evidencia_1.png}
-    \caption{Evidencia del proceso de brainstorming — [descripción].}
-    \label{fig:brainstorming1}
-\end{figure}
+<h3>Process Followed</h3>
+<table>
+<thead>
+<tr><th>#</th><th>Stage</th><th>Description</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td><strong>Divergence</strong></td><td>All solutions listed above were laid out on the board without filtering.</td></tr>
+<tr><td>2</td><td><strong>Evaluation criteria</strong></td><td>Ideas were scored against: [e.g. feasibility, impact on users, technical viability, alignment with team skills].</td></tr>
+<tr><td>3</td><td><strong>Convergence</strong></td><td>Team voted/scored each idea using [technique]; lowest-scoring ideas were discarded.</td></tr>
+<tr><td>4</td><td><strong>Final decision</strong></td><td>[Selected idea] was chosen as the idea for the semester.</td></tr>
+</tbody>
+</table>
 
-\begin{figure}[H]
-    \centering
-    % \includegraphics[width=0.8\textwidth]{brainstorming_evidencia_2.png}
-    \caption{Evidencia adicional — [descripción].}
-    \label{fig:brainstorming2}
-\end{figure}
+<h3>Justification</h3>
+<p>[Short explanation of why the selected idea outperformed the others on the criteria above.]</p>
 
-\newpage
-% ============================================================
-\section{Proceso de Decisión: Convergencia y Divergencia (1 punto)}
-% ============================================================
+<p><strong>Evidence:</strong> <a href="#">Decision matrix / voting board screenshot</a></p>
 
-\subsection{Técnica utilizada}
-% Nombrar explícitamente la técnica vista en clase (ej. Dot Voting, Matriz de Impacto/Esfuerzo,
-% Now-How-Wow, etc.)
-Para seleccionar la idea a desarrollar durante el semestre se utilizó la técnica
-de \textbf{[nombre de la técnica de convergencia/divergencia vista en clase]}.
+<hr>
 
-\subsection{Aplicación del proceso}
-\begin{enumerate}
-    \item \textbf{Divergencia:} [cómo se amplió el abanico de opciones — todas las soluciones del punto 1].
-    \item \textbf{Criterios de evaluación:} [ej. viabilidad, impacto, factibilidad técnica, alineación con el usuario].
-    \item \textbf{Convergencia:} [cómo se filtraron/priorizaron las ideas hasta llegar a una sola].
-    \item \textbf{Resultado:} [idea seleccionada final].
-\end{enumerate}
+<h2>[2 POINTS] EMPATHY MAPS</h2>
+<blockquote>Minimum required: teams of 6/5 → 5 maps · teams of 4 → 4 maps · teams of 3 → 3 maps.</blockquote>
 
-\subsection{Justificación de la idea seleccionada}
-% Explicar por qué esta idea fue la ganadora frente a las demás.
-[Justificación basada en los criterios anteriores y en los insights de usuario.]
+<h3>Empathy Map 1: [Prospective User Type, e.g. "Student with gaps between classes"]</h3>
+<p><strong>Based on:</strong> [Interview # / persona source]</p>
+<table>
+<thead>
+<tr><th>Quadrant</th><th>Answer</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Says</strong></td><td>[What they explicitly said]</td></tr>
+<tr><td><strong>Thinks</strong></td><td>[What they think but may not say]</td></tr>
+<tr><td><strong>Does</strong></td><td>[Observed or reported behaviors]</td></tr>
+<tr><td><strong>Feels</strong></td><td>[Emotions expressed]</td></tr>
+<tr><td><strong>Pains</strong></td><td>[Frustrations, fears, obstacles]</td></tr>
+<tr><td><strong>Gains</strong></td><td>[Wants, needs, measures of success]</td></tr>
+</tbody>
+</table>
+<p><strong>Evidence:</strong> <a href="#">Empathy map screenshot / template link</a></p>
 
-\subsection{Evidencia}
-\begin{figure}[H]
-    \centering
-    % \includegraphics[width=0.8\textwidth]{matriz_decision.png}
-    \caption{Matriz / tablero de decisión utilizado para converger en la idea final.}
-    \label{fig:decision}
-\end{figure}
+<h3>Empathy Map 2: [Prospective User Type]</h3>
+<p><strong>Based on:</strong> [Interview # / persona source]</p>
+<table>
+<thead>
+<tr><th>Quadrant</th><th>Answer</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Says</strong></td><td>[...]</td></tr>
+<tr><td><strong>Thinks</strong></td><td>[...]</td></tr>
+<tr><td><strong>Does</strong></td><td>[...]</td></tr>
+<tr><td><strong>Feels</strong></td><td>[...]</td></tr>
+<tr><td><strong>Pains</strong></td><td>[...]</td></tr>
+<tr><td><strong>Gains</strong></td><td>[...]</td></tr>
+</tbody>
+</table>
+<p><strong>Evidence:</strong> <a href="#">Empathy map screenshot</a></p>
 
-\newpage
-% ============================================================
-\section{Empathy Maps (2 puntos)}
-% ============================================================
+<!-- Duplicate the "Empathy Map N" block below for each additional prospective user, up to the minimum required for your team size. -->
 
-% Duplicar esta subsección tantas veces como usuarios prospectivos se requiera
-% (equipos de 6 y 5 -> mínimo 5 mapas; equipos de 4 -> mínimo 4; equipos de 3 -> mínimo 3)
+<h3>Empathy Map N: [Prospective User Type]</h3>
+<p><strong>Based on:</strong> [Interview # / persona source]</p>
+<table>
+<thead>
+<tr><th>Quadrant</th><th>Answer</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Says</strong></td><td>[...]</td></tr>
+<tr><td><strong>Thinks</strong></td><td>[...]</td></tr>
+<tr><td><strong>Does</strong></td><td>[...]</td></tr>
+<tr><td><strong>Feels</strong></td><td>[...]</td></tr>
+<tr><td><strong>Pains</strong></td><td>[...]</td></tr>
+<tr><td><strong>Gains</strong></td><td>[...]</td></tr>
+</tbody>
+</table>
+<p><strong>Evidence:</strong> <a href="#">Empathy map screenshot</a></p>
 
-\subsection{Empathy Map — Usuario Prospectivo 1: [Nombre/Rol]}
-\begin{description}
-    \item[Qué piensa y siente:] [respuesta]
-    \item[Qué ve:] [respuesta]
-    \item[Qué dice y hace:] [respuesta]
-    \item[Qué oye:] [respuesta]
-    \item[Dolores (Pains):] [respuesta]
-    \item[Ganancias (Gains):] [respuesta]
-\end{description}
+<hr>
 
-\begin{figure}[H]
-    \centering
-    % \includegraphics[width=0.7\textwidth]{empathy_map_1.png}
-    \caption{Empathy map — Usuario 1: [Nombre/Rol].}
-\end{figure}
+<h2>[3 POINTS] PERSONAS</h2>
 
-\subsection{Empathy Map — Usuario Prospectivo 2: [Nombre/Rol]}
-\begin{description}
-    \item[Qué piensa y siente:] [respuesta]
-    \item[Qué ve:] [respuesta]
-    \item[Qué dice y hace:] [respuesta]
-    \item[Qué oye:] [respuesta]
-    \item[Dolores (Pains):] [respuesta]
-    \item[Ganancias (Gains):] [respuesta]
-\end{description}
+<h3>Persona 1: [Fictional name]</h3>
+<p><strong>Interviewer/Source:</strong> [Empathy maps clustered from Interview #s]</p>
+<table>
+<thead>
+<tr><th>Attribute</th><th>Description</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Age / Occupation</strong></td><td>[...]</td></tr>
+<tr><td><strong>Background</strong></td><td>[Short bio / context]</td></tr>
+<tr><td><strong>Goals</strong></td><td>[What they want to achieve]</td></tr>
+<tr><td><strong>Frustrations</strong></td><td>[Main pain points]</td></tr>
+<tr><td><strong>Motivations</strong></td><td>[What drives them]</td></tr>
+<tr><td><strong>Key behaviors</strong></td><td>[Relevant habits]</td></tr>
+<tr><td><strong>Representative quote</strong></td><td>"[Quote summarizing their need]"</td></tr>
+</tbody>
+</table>
+<p><strong>Evidence:</strong> <a href="#">Persona card screenshot</a></p>
 
-\begin{figure}[H]
-    \centering
-    % \includegraphics[width=0.7\textwidth]{empathy_map_2.png}
-    \caption{Empathy map — Usuario 2: [Nombre/Rol].}
-\end{figure}
+<h3>Persona 2: [Fictional name]</h3>
+<p><strong>Interviewer/Source:</strong> [Empathy maps clustered from Interview #s]</p>
+<table>
+<thead>
+<tr><th>Attribute</th><th>Description</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Age / Occupation</strong></td><td>[...]</td></tr>
+<tr><td><strong>Background</strong></td><td>[...]</td></tr>
+<tr><td><strong>Goals</strong></td><td>[...]</td></tr>
+<tr><td><strong>Frustrations</strong></td><td>[...]</td></tr>
+<tr><td><strong>Motivations</strong></td><td>[...]</td></tr>
+<tr><td><strong>Key behaviors</strong></td><td>[...]</td></tr>
+<tr><td><strong>Representative quote</strong></td><td>"[...]"</td></tr>
+</tbody>
+</table>
+<p><strong>Evidence:</strong> <a href="#">Persona card screenshot</a></p>
 
-% --- Repetir bloque anterior (subsección + description + figure) para cada
-%     usuario adicional hasta cumplir el mínimo requerido según el tamaño
-%     del equipo (3, 4 o 5 mapas) ---
+<!-- Duplicate the "Persona N" block above for each additional persona identified from the empathy map clusters. -->
 
-\subsection{Empathy Map — Usuario Prospectivo N: [Nombre/Rol]}
-\begin{description}
-    \item[Qué piensa y siente:] [respuesta]
-    \item[Qué ve:] [respuesta]
-    \item[Qué dice y hace:] [respuesta]
-    \item[Qué oye:] [respuesta]
-    \item[Dolores (Pains):] [respuesta]
-    \item[Ganancias (Gains):] [respuesta]
-\end{description}
-
-\begin{figure}[H]
-    \centering
-    % \includegraphics[width=0.7\textwidth]{empathy_map_n.png}
-    \caption{Empathy map — Usuario N: [Nombre/Rol].}
-\end{figure}
-
-\newpage
-% ============================================================
-\section{Personas (3 puntos)}
-% ============================================================
-
-% Duplicar esta subsección para cada persona identificada
-% (usualmente el número de personas se deriva de los clusters de empathy maps)
-
-\subsection{Persona 1: [Nombre ficticio]}
-\begin{description}
-    \item[Edad / Ocupación:] [dato]
-    \item[Contexto / Background:] [descripción breve]
-    \item[Objetivos (Goals):] [qué busca lograr]
-    \item[Frustraciones (Frustrations):] [principales dolores]
-    \item[Motivaciones:] [qué la impulsa]
-    \item[Comportamientos clave:] [hábitos relevantes]
-    \item[Cita representativa:] ``[frase que resuma su necesidad]''
-\end{description}
-
-\begin{figure}[H]
-    \centering
-    % \includegraphics[width=0.7\textwidth]{persona_1.png}
-    \caption{Persona 1 — [Nombre ficticio].}
-\end{figure}
-
-\subsection{Persona 2: [Nombre ficticio]}
-\begin{description}
-    \item[Edad / Ocupación:] [dato]
-    \item[Contexto / Background:] [descripción breve]
-    \item[Objetivos (Goals):] [qué busca lograr]
-    \item[Frustraciones (Frustrations):] [principales dolores]
-    \item[Motivaciones:] [qué la impulsa]
-    \item[Comportamientos clave:] [hábitos relevantes]
-    \item[Cita representativa:] ``[frase que resuma su necesidad]''
-\end{description}
-
-\begin{figure}[H]
-    \centering
-    % \includegraphics[width=0.7\textwidth]{persona_2.png}
-    \caption{Persona 2 — [Nombre ficticio].}
-\end{figure}
-
-% --- Repetir para cada persona adicional identificada ---
-
-\end{document}
+<hr>
