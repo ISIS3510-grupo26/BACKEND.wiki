@@ -1,5 +1,5 @@
 <body>
-<!--StartFragment--><html><head></head><body><h1>MS3 Activity - Ideation, Empathy Maps, Personas &amp; Solution | Complete Deliverable</h1>
+<!--StartFragment--><html><head></head><body><h1>MS3 Activity - Ideation, Empathy Maps, Personas and Solution</h1>
 
 ## SELECTED IDEA
 
