@@ -107,7 +107,7 @@ A student who wants to find new places and have constant assurance that no money
 
 ### Empathy Map 4: [Prospective User Type, e.g. "Student with gaps between classes"]
 **Based on:** [Interview # / persona source]
-<img width="368" height="448" alt="image" src="https://github.com/user-attachments/assets/d561cee9-1c14-4bb0-bce4-9438811e01bd" />
+<img width="758" height="829" alt="image" src="https://github.com/user-attachments/assets/de762af5-0af5-451d-8c82-6dbdca8d309f" />
 
 
 
