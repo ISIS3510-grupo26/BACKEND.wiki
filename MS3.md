@@ -129,6 +129,8 @@ this is the case of a person who likes to socialized while eating cause he belie
 
 _**Credits:** The photograph of the fictional person was generated using artificial intelligence with ChatGPT. The rest of the content was created by the team._
 
+As seen before in the empathy map, this student is someone who wants to break out of his routine and discover new food options, but struggles with the fear of wasting money on a disappointing experience. In this case, the person is an adventurous but cautious eater who relies heavily on trustworthy visual reviews and specific recommendations from people with similar tastes to feel confident enough to try unfamiliar restaurants near campus.
+
 ### Persona 2: Santiago Lievano
 
 <img width="1522" height="1637" alt="persona" src="https://github.com/user-attachments/assets/d045edeb-d9e4-4dd9-b7d3-ecabbf2a7110" />
