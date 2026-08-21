@@ -87,21 +87,46 @@ Teams of 6 and 5 will submit at least 5 empathy maps, teams of 4 will submit at 
 
 **Evidence:** [Empathy map screenshot](#)
 
-<!-- Duplicate the "Empathy Map N" block below for each additional prospective user, up to the minimum required for your team size (3, 4, or 5 maps). -->
-
-### Empathy Map N: [Prospective User Type]
+### Empathy Map 3: [Prospective User Type, e.g. "Student with gaps between classes"]
 **Based on:** [Interview # / persona source]
 
 | Quadrant | Answer |
 |---|---|
-| **Says** | [...] |
-| **Thinks** | [...] |
-| **Does** | [...] |
-| **Feels** | [...] |
-| **Pains** | [...] |
-| **Gains** | [...] |
+| **Says** | [What they explicitly said] |
+| **Thinks** | [What they think but may not say] |
+| **Does** | [Observed or reported behaviors] |
+| **Feels** | [Emotions expressed] |
+| **Pains** | [Frustrations, fears, obstacles] |
+| **Gains** | [Wants, needs, measures of success] |
 
-**Evidence:** [Empathy map screenshot](#)
+**Evidence:** [Empathy map screenshot / template link](#)
+### Empathy Map 4: [Prospective User Type, e.g. "Student with gaps between classes"]
+**Based on:** [Interview # / persona source]
+
+| Quadrant | Answer |
+|---|---|
+| **Says** | [What they explicitly said] |
+| **Thinks** | [What they think but may not say] |
+| **Does** | [Observed or reported behaviors] |
+| **Feels** | [Emotions expressed] |
+| **Pains** | [Frustrations, fears, obstacles] |
+| **Gains** | [Wants, needs, measures of success] |
+
+**Evidence:** [Empathy map screenshot / template link](#)
+
+### Empathy Map 5: [Prospective User Type, e.g. "Student with gaps between classes"]
+**Based on:** [Interview # / persona source]
+
+| Quadrant | Answer |
+|---|---|
+| **Says** | [What they explicitly said] |
+| **Thinks** | [What they think but may not say] |
+| **Does** | [Observed or reported behaviors] |
+| **Feels** | [Emotions expressed] |
+| **Pains** | [Frustrations, fears, obstacles] |
+| **Gains** | [Wants, needs, measures of success] |
+
+**Evidence:** [Empathy map screenshot / template link](#)
 
 ---
 
@@ -139,7 +164,20 @@ Teams of 6 will submit at least 3 personas; teams of 5, 4, and 3 will submit at 
 
 **Evidence:** [Persona card screenshot](#)
 
-<!-- Duplicate the "Persona N" block above for each additional persona, up to the minimum required for your team size. -->
+### Persona 3: [Fictional name]
+**Interviewer/Source:** [Empathy maps clustered from Interview #s]
+
+| Attribute | Description |
+|---|---|
+| **Age / Occupation** | [...] |
+| **Background** | [...] |
+| **Goals** | [...] |
+| **Frustrations** | [...] |
+| **Motivations** | [...] |
+| **Key behaviors** | [...] |
+| **Representative quote** | "[...]" |
+
+**Evidence:** [Persona card screenshot](#)
 
 ---
 
