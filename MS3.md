@@ -151,12 +151,12 @@ As seen before in the empathy map, this student is someone who struggles with fi
 University Gastronomic Offer: students struggle to discover and explore different gastronomic offers near the university. This barrier comes not from a lack of options but a lack of trust, and a fear of unknown. Students usually don't know whether a place is worth their money, their time, or (for some) whether it fits their dietary needs, and google reviews don't resolve that uncertainty.
 
 ### General Description of the Solution
-Gastro Match is a feed that recommends nearby restaurants based on the taste profile and choices of other students with similar preferences, instead of generic star ratings or influencer content. Each recommendation gives the student enough context, price range, cuisine, distance, and dietary compatibility for a student to decide in seconds whether it's worth trying, replacing the current word-of-mouth/TikTok search with a more systematic and personalized one.
+Gastro Match is a feed that recommends nearby restaurants based on the taste profile and choices of other students with similar preferences, instead of generic star ratings or influencer content. Each recommendation gives the student enough context, price range, cuisine, distance, and dietary compatibility for a student to decide in seconds whether it's worth trying, replacing the current word of mouth/TikTok search with a more systematic and personalized one.
 
 | # | Aspect | Description |
 |---|---|---|
-| 1 | **Core value proposition** | [What the solution offers and to whom] |
-| 2 | **Main flow** | [Step-by-step of how a user experiences the solution] |
+| 1 | **Core value proposition** | Instead of anonymous stars or outdated reviews, Gastro Match surfaces places validated by students with a similar taste profile and, when relevant, the same dietary restrictions. It turns a seemingly uncomfortable choice into a new adventure. |
+| 2 | **Main flow** | 1) User sets basic preferences once (cuisine likes, budget range, dietary restrictions). 2) On open, the app shows a feed ranked by taste match score, filtered automatically by time available and proximity to campus. 3) Each card shows price, distance, cuisine, and dietary tags confirmed by other students. 4) User taps a place to see photos and short reviews from similar taste students, or applies a dietary filter to narrow the feed. 5) User can save a trusted place or rate it after visiting, feeding the recommendation engine. |
 | 3 | **Key features** | [List of the main features, including the smart feature(s) from Section 1] |
 | 4 | **How it solves the problem** | [Direct link back to the pains/gains from the empathy maps and personas] |
 
