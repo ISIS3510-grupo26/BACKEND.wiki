@@ -157,7 +157,7 @@ Gastro Match is a feed that recommends nearby restaurants based on the taste pro
 |---|---|---|
 | 1 | **Core value proposition** | Instead of anonymous stars or outdated reviews, Gastro Match surfaces places validated by students with a similar taste profile and, when relevant, the same dietary restrictions. It turns a seemingly uncomfortable choice into a new adventure. |
 | 2 | **Main flow** | 1) User sets basic preferences once (cuisine likes, budget range, dietary restrictions). 2) On open, the app shows a feed ranked by taste match score, filtered automatically by time available and proximity to campus. 3) Each card shows price, distance, cuisine, and dietary tags confirmed by other students. 4) User taps a place to see photos and short reviews from similar taste students, or applies a dietary filter to narrow the feed. 5) User can save a trusted place or rate it after visiting, feeding the recommendation engine. |
-| 3 | **Key features** | [List of the main features, including the smart feature(s) from Section 1] |
+| 3 | **Key features** | (a) Smart feature: collaborative filtering over ratings, purchase history and reported prices, so the feed reorders itself by where the user is, time left, and budget, with no manual filters. (b) Dietary restriction tags on menu items, taken from student reports instead of from the restaurant. (c) Taste similarity replacing normal star ratings. (d) Budget and time aware sorting for people with shorter time availability. |
 | 4 | **How it solves the problem** | [Direct link back to the pains/gains from the empathy maps and personas] |
 
 **Evidence:** [Wireframe / mockup screenshot](#)
