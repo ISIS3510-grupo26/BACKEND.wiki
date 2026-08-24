@@ -1,6 +1,3 @@
-# MS3 Activity (Part 2) — Analytics, Context and Business Questions
-
-**Selected idea:** [University Gastronomic Offer / CampusBites]
 
 ---
 
