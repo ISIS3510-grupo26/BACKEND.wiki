@@ -16,17 +16,7 @@
 
 ## 2. Analytics Persona
 
-| Field | Description |
-|---|---|
-| **Persona name** | |
-| **Role** | |
-| **Primary data goals** | |
-| **Key metrics / KPIs monitored** | |
-| **Data sources consumed** | |
-| **Analytical tasks & frequency** | |
-| **Decisions influenced by data** | |
-| **Tools / technical proficiency** | |
-| **Pain points with current data** | |
+
 
 ---
 
@@ -51,17 +41,6 @@
 
 ## 4. Context Canvas
 
-| Dimension | Description |
-|---|---|
-| **Who** | |
-| **What (activity)** | |
-| **Where** | |
-| **When** | |
-| **Why (motivation)** | |
-| **How (device/tech)** | |
-| **Constraints** | |
-| **Social context** | |
-| **Emotional state** | |
 
 ---
 
@@ -84,15 +63,3 @@
 
 ## 6. VD Map (Value–Data Map)
 
-| # | Business Question | Data Needed | Data Source |
-|---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
-| 6 | | | |
-| 7 | | | |
-| 8 | | | |
-| 9 | | | |
-| 10 | | | |
