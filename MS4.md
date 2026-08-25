@@ -54,7 +54,7 @@
 
 ### **Type 3**
 6. How many active users add one or more restaurants to their favorites each month? 
-7. What percentage of restaurant page visits include an interaction with the comments section during a month?
+7. What percentage of restaurant page visits include an interaction with the comments each month?
 8. What is the rate of users that visit restaurants based on the app's compatibility recomendations each month?
 
 ### **Type 4**
