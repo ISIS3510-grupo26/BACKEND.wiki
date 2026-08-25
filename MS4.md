@@ -43,24 +43,24 @@
 
 ## 5. Business Questions
 
-**Type 1**
+#**Type 1**
 1. What is the percentage of restaurant page loads that take more than 3 seconds? By device an OS
 
-Type 2 – Direct User Experience Improvement
-2. What are the nearest restaurants with the highest average rating that the user hasn't tried yet?
+#**Type 2**
+2. What are the nearest restaurants with the highest average rating that the user hasn't tried yet?\n
 3. What is the last reported waiting time for each restaurant?
 4. Which restaurants in the user’s favorite list are open now and within a 15 minute walk?
 5.Which restaurants have the lowest waiting times and highest compatibility with the user'spreferences?
 
-Type 3 – Features Analysis
+#**Type 3**
 6. How many active users add one or more restaurants to their favorites each month? 
 7. What percentage of restaurant page visits include an interaction with the comments section during a month?
 8. What is the rate of users that visit restaurants based on the app's compatibility recomendations each month?
 
-Type 4 – Benefits from Data
+#**Type 4**
 9. Which restaurants receive the highest number of page views and searches during each hour?
 
-Type * – Mixed Questions
+#**Type ***
 10.How does the number of app crashes during the restaurant review submission affect the number of reviews successfully published and what changes to the review submission feature should be prioritized based on this information?
 
 ---
