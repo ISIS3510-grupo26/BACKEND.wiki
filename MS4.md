@@ -13,7 +13,9 @@
 
 ## 2. Analytics Persona
 
+<img width="1522" height="1637" alt="AnalyticPersona drawio" src="https://github.com/user-attachments/assets/59cb9c0e-a533-41e2-9a09-37f2f2bba6b6" />
 
+**Credits:** The photograph of the fictional person was generated using artificial intelligence with ChatGPT. The rest of the content was created by the team.
 
 ---
 
