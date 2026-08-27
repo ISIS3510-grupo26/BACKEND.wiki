@@ -23,8 +23,8 @@
 
 | # | Problem | Alternative (what they do today) | Solution (proposed feature) |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
+| 1 | I need a way to quickly find a restaurant near the university that matches my budget, available time, and food preferences without risking money on a place I may not like. | I usually ask my friends for recommendations, search Google Maps, TikTok or Instagram, compare different reviews and menus, or simply return to a restaurant I already know. | A personalized food discovery feed that recommends nearby restaurants based on the student’s location, available time, budget, and taste profile. |
+| 2 | I need a way to know which restaurants near the university have good vegetarian meals before I spend time going there or paying for food. | I check restaurant menus, search vegetarian options on Google Maps or social media, read reviews to see if anyone mentions vegetarian dishes, ask friends, or keep returning to the same restaurants that I already know have something I can eat. | Personalized recommendations based on dietary preference, price, distance and reviews |
 | 3 | | | |
 | 4 | | | |
 | 5 | | | |
