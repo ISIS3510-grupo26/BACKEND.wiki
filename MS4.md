@@ -7,8 +7,7 @@
 University students near Los Andes struggle to discover new places to eat that match their tastes and budget. Most rely on friend recommendations or Google Maps, which limits their exposure to more local places that they have never tried. This leads students to choose the same restaurants often, because trying somewhere unknown can be uncomfortable; the food might be disappointing or not worth the money. There is no reliable way to know whether a new place suits their preferences before experimenting.
 
 **Solution.**
-A mobile app that recommends nearby restaurants and food spots based on the tastes of other students with similar preferences. Instead of relying on word of mouth, the app surfaces personalized recommendations with key details (price range, cuisine, distance from campus), reducing the uncertainty that keeps students defaulting to familiar options.
-
+A mobile app that recommends nearby restaurants and food spots based on the tastes of other students with similar preferences. Instead of relying on word of mouth, the app surfaces personalized recommendations with key details (price range, cuisine, distance from campus), reducing the uncertainty that keeps students defaulting to familiar options. By continuously learning from what similar users rate and revisit, the app helps students explore new places with more confidence.
 ---
 
 ## 2. Analytics Persona
@@ -25,18 +24,16 @@ A mobile app that recommends nearby restaurants and food spots based on the tast
 |---|---|---|---|
 | 1 | I need a way to quickly find a restaurant near the university that matches my budget, available time, and food preferences without risking money on a place I may not like. | I usually ask my friends for recommendations, search Google Maps, TikTok or Instagram, compare different reviews and menus, or simply return to a restaurant I already know. | A personalized food discovery feed that recommends nearby restaurants based on the student’s location, available time, budget, and taste profile. |
 | 2 | I need a way to know which restaurants near the university have good vegetarian meals before I spend time going there or paying for food. | I check restaurant menus, search vegetarian options on Google Maps or social media, read reviews to see if anyone mentions vegetarian dishes, ask friends, or keep returning to the same restaurants that I already know have something I can eat. | Personalized recommendations based on dietary preference, price, distance and reviews |
-
-| 3 | Students don't trust unfamiliar restaurants enough to try them, fearing wasted money on food they won't like (Situation 4.2, Persona: Daniel Hernandez). | They ask friends for recommendations or scroll TikTok before deciding (Situation 4.1). | A taste-match feed that surfaces places validated by students with a similar taste profile, replacing word-of-mouth/TikTok search with systematic, personalized trust signals. |
-| 4 | Students know places exist near campus but never visit them because awareness alone doesn't motivate exploration (Situation 4.4). | They keep returning to the same familiar spots unless a friend explicitly pushes them to try somewhere new. | A "hidden gems near you" ranking that resurfaces unexplored but taste-matched places already known to exist, nudging exploration with low-risk framing (price, reviews from similar-taste students). |
-| 5 | Students with short class gaps can't afford to spend their limited free time traveling far or waiting long for food (Situation 4.3, Empathy Map 4). | They default to whatever is closest or fastest, even if it's not what they actually want. | A time-and-proximity-aware sort that reorders the feed automatically by how much time is left and walking distance, with no manual filtering needed. |
-| 6 | Students with dietary restrictions can't tell which restaurants genuinely accommodate their needs, since menus rarely list this clearly (Empathy Map 2, Persona: Valentina Ruiz). | They rely on trial and error or stick to a small set of "safe" restaurants they've already vetted themselves. | Crowdsourced dietary tags (vegetarian, gluten-free, etc.) submitted by other students, shown directly on each recommendation card. |
-| 7 | Gastronomic enthusiasts feel overwhelmed by the sheer number of choices and lack a reliable way to filter for genuinely good, personally-relevant options (Empathy Map 3, Persona: Santiago Lievano). | They dig manually through reviews and social media, hoping to find "hidden gems" worth recommending to friends. | A ranked discovery feed driven by collaborative filtering on ratings and reported prices, so high-affinity matches rise to the top without manual digging. |
-| 8 | Students who want to eat socially have no easy way to know where other students with similar tastes are eating or would want to go together (Empathy Map 5). | They coordinate informally by asking around or defaulting to whoever's already nearby, regardless of taste fit. | Taste-matched place suggestions that double as a shared reference point — surfacing where "students like you" are eating, making it easier to propose a place together. |
-| 9 | Students feel their decision is essentially a financial gamble because generic star ratings and Google reviews don't resolve real uncertainty about value for money (Problem Selected, Solution Description). | They stick to known places to avoid the risk of "wasting" a meal's budget on a disappointing new spot. | Replace star ratings with a taste-similarity score plus visual context (photos, price, cuisine, distance) from students with matching preferences, turning an uncertain gamble into an informed choice. |
+| 3 | | | |
+| 4 | | | |
+| 5 | | | |
+| 6 | | | |
+| 7 | | | |
+| 8 | | | |
+| 9 | | | |
 | 10 | | | |
 | 11 | | | |
 | 12 | | | |
-
 
 ---
 
