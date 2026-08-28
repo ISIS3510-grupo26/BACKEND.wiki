@@ -8,6 +8,7 @@ University students near Los Andes struggle to discover new places to eat that m
 
 **Solution.**
 A mobile app that recommends nearby restaurants and food spots based on the tastes of other students with similar preferences. Instead of relying on word of mouth, the app surfaces personalized recommendations with key details (price range, cuisine, distance from campus), reducing the uncertainty that keeps students defaulting to familiar options. By continuously learning from what similar users rate and revisit, the app helps students explore new places with more confidence.
+
 ---
 
 ## 2. Analytics Persona
