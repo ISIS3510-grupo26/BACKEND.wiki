@@ -7,7 +7,7 @@
 University students near Los Andes struggle to discover new places to eat that match their tastes and budget. Most rely on friend recommendations or Google Maps, which limits their exposure to more local places that they have never tried. This leads students to choose the same restaurants often, because trying somewhere unknown can be uncomfortable; the food might be disappointing or not worth the money. There is no reliable way to know whether a new place suits their preferences before experimenting.
 
 **Solution.**
-[Short description of the proposed solution]
+A mobile app that recommends nearby restaurants and food spots based on the tastes of other students with similar preferences. Instead of relying on word of mouth, the app surfaces personalized recommendations with key details (price range, cuisine, distance from campus), reducing the uncertainty that keeps students defaulting to familiar options.
 
 ---
 
