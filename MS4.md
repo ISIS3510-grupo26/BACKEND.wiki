@@ -70,26 +70,6 @@ A mobile app that recommends nearby restaurants and food spots based on the tast
 
 ## 6. VD Map (Value–Data Map)
 
-# MS4 — VD Map
-
-## A. Data Sources
-
-The map uses four data nodes. Three are captured natively by the app and one is an external seed, drawn with a dotted line because the team does not hold that data yet.
-
-**Device sensors.** GPS readings taken by the phone at query time. Used to compute distance and walking time between the student and each place. No external hardware required.
-
-**Users_DB.** `User_ID`, `Device_Model`, `OS_Version`, `Food_Preferences_Tags`, `Favorites_List`, `Visited_Restaurants_History`. All of it is produced by the user's own activity inside the app.
-
-**Restaurants_DB.** `Restaurant_ID`, `Name`, `Latitude`, `Longitude`, `Operating_Hours`, `Average_Rating`, `Price_Range_Tier`. Ratings and prices come from student reviews. Names, coordinates and opening hours are seeded from publicly available place data, which is why that link is dotted.
-
-**Interactions_Logs.** Event logs written by the app itself: `Page_Load_Telemetry`, `Wait_Time_Reports`, `Page_Views_and_Searches`, `Comment_Interactions`, `Recommendations_Clicks`, `Crash_Telemetry`, `Published_Reviews`.
-
-None of these require restricted third party APIs or external sensors, which keeps the solution inside the Rational Choice constraint set in MS3.
-
----
-
-## B. VD Map
-
 ```mermaid
 flowchart LR
   SENS[("Device GPS")]
@@ -179,21 +159,4 @@ flowchart LR
 ```
 
 **Legend.** Cylinders are data sources, circles are aggregation nodes, rectangles are visualizations and clouds are business questions, coloured by type. The dotted line marks data the team does not hold yet.
-
----
-
-## C. Value–Data Mapping
-
-| Q | Type | Data sources | Processing | Visualization |
-|---|---|---|---|---|
-| Q1 | 1 | `Page_Load_Telemetry`: `Page`, `Load_Time_Seconds`, `Device_Model`, `OS_Version` | Filter `Page = restaurant_detail`, then `COUNT(Load_Time_Seconds > 3) / COUNT(*)` grouped by `Device_Model` and `OS_Version` | Stacked bar chart, one bar per device, split by OS version |
-| Q2 | 2 | Device GPS; `Restaurants_DB`: coordinates, `Average_Rating`; `Users_DB`: `Visited_Restaurants_History` | Haversine distance from the current position, exclude `Restaurant_ID` present in the visit history, sort by rating and keep the nearest N | In app ranked list with pins on the map |
-| Q3 | 2 | `Wait_Time_Reports`: `Restaurant_ID`, `Reported_Minutes`, `Timestamp` | For each `Restaurant_ID`, take the row with the maximum `Timestamp`. Discard reports older than a freshness threshold | Badge with the reported minutes on the restaurant card |
-| Q4 | 2 | Device GPS; `Users_DB`: `Favorites_List`; `Restaurants_DB`: coordinates, `Operating_Hours` | Restrict to the favorites list, filter by `Operating_Hours` containing the current time, then keep those whose walking time is under 15 minutes | In app map showing only open favorites within range |
-| Q5 | 2 | `Users_DB`: `Food_Preferences_Tags`; `Restaurants_DB`: tags, `Price_Range_Tier`; `Wait_Time_Reports` | Compatibility score from the overlap between user tags and restaurant tags, combined with the latest reported wait time into a single ranking | In app sorted list showing the match score and the wait |
-| Q6 | 3 | `Users_DB`: `Favorites_List` with timestamps; `Page_Views_and_Searches` for the active user base | `COUNT(DISTINCT User_ID)` with at least one favorite added, grouped by month, over the count of active users | Monthly KPI card with a trend line |
-| Q7 | 3 | `Page_Views_and_Searches`; `Comment_Interactions` | Join both by `User_ID` and `Restaurant_ID` within the same session, then `visits_with_interaction / total_visits` grouped by month | Monthly percentage line chart |
-| Q8 | 3 | `Recommendations_Clicks`: `Clicked_From_Rec`; `Page_Views_and_Searches`; `Users_DB`: `Visited_Restaurants_History` | Count visits whose origin was a recommendation over total visits, grouped by month | Monthly KPI card plus a funnel from recommendation shown to visit |
-| Q9 | 4 | `Page_Views_and_Searches`: `Restaurant_ID`, `Action_Type`, `Timestamp`; `Restaurants_DB`: `Name` | Group views and searches by `HOUR(Timestamp)` and `Restaurant_ID`, then rank within each hour | Heat map with hours on one axis and restaurants on the other |
-| Q10 | * | `Crash_Telemetry`: `Event_Name`, `Screen_State`; `Published_Reviews`: `Status`, `Timestamp` | Aggregate crashes and successfully published reviews per day, compute the correlation between the two series, and break crashes down by `Screen_State` to identify the failing step | Scatter plot of crashes against published reviews, plus a bar chart of crashes by screen state to prioritise the fix |
 
