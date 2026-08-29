@@ -13,7 +13,7 @@ A mobile app that recommends nearby restaurants and food spots based on the tast
 
 ## 2. Analytics Persona
 
-<img width="1522" height="1637" alt="AnalyticPersona drawio" src="https://github.com/user-attachments/assets/59cb9c0e-a533-41e2-9a09-37f2f2bba6b6" />
+<img width="1000" height="1074" alt="AnalyticPersona drawio" src="https://github.com/user-attachments/assets/59cb9c0e-a533-41e2-9a09-37f2f2bba6b6" />
 
 **Credits:** The photograph of the fictional person was generated using artificial intelligence with ChatGPT. The rest of the content was created by the team.
 
@@ -39,6 +39,7 @@ A mobile app that recommends nearby restaurants and food spots based on the tast
 ---
 
 ## 4. Context Canvas
+<img width="1200" height="706" alt="Conext_Canvas drawio" src="https://github.com/user-attachments/assets/2c71fb81-e9b7-4396-b143-0ef7d54d3606" />
 
 
 ---
