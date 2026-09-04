@@ -96,7 +96,7 @@ the ingredients and options offered at campus allows them to find a place to eat
 
 ### Empathy Map 3: Student who is a gastronomic enthusiast and is constantly looking for new restaurants
 
-<img width="540" height="491" alt="map" src="https://github.com/user-attachments/assets/0c5050d3-aeeb-47ac-8220-886a6f390a85" />
+<img width="470" height="395" alt="image" src="https://github.com/user-attachments/assets/c27352f8-fd3a-4b28-a49a-fdc40e655dd3" />
 
 A student who wants to find new places and have constant assurance that no money will go to waste when looking for them, also someone that wants to find people with similar tastes and interests to be sure they will like it.
 
