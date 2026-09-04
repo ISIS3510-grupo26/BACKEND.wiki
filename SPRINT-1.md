@@ -79,7 +79,7 @@ As seen before in the empathy map, this student is someone who struggles with fi
 
 ### As seen before in the empathy map, this student is someone who struggles with finding places to eat based their dietary restrictions. In this case the person is a vegeterarian who tries to find restaurants with a good selection of meals they can enjoy.
 ---
-## Persona 4: Mariana Torrez
+## Persona 4: Mariana Torres
 <img width="1000" height="1074" alt="AnalyticPersona drawio" src="https://github.com/user-attachments/assets/59cb9c0e-a533-41e2-9a09-37f2f2bba6b6" />
 
 **Credits:** The photograph of the fictional person was generated using artificial intelligence with ChatGPT. The rest of the content was created by the team.
