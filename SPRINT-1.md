@@ -11,7 +11,7 @@ A mobile app that recommends nearby restaurants and food spots based on the tast
 
 1. External Advertisements
 
-Since the app will not have an established user base at the beginning external advertisements can be the first source of revenue, businesses that want to reach students around Los Andes like gyms, clothing stores, banks, events, etc... can pay to advertise in the app. The ad format used for these ads will be native image ads placed naturally within the app’s feed and clearly labeled as “Ad” This keeps the ads noticeable without making them too intrusive so as not to loose users.
+Since the app will not have an established user base at the beginning external advertisements can be the first source of revenue, businesses that want to reach students around Los Andes like gyms, clothing stores, banks, events, etc... can pay to advertise in the app. The ad format used for these ads will be native image ads placed naturally within the app’s feed and clearly labeled as “Ad”, this makes it so they are not too intrusive so as not to loose users.
 
 2. Sponsored Placements
 
