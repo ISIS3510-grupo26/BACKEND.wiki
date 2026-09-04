@@ -56,6 +56,7 @@
 - Does: [...] (linked to problem)
 ... (repeat for maps 2–4)
 
+## 6. Business Questions (14 total)
 ---
 | # | Problem | Alternative (what they do today) | Solution (proposed feature) |
 |---|---|---|---|
