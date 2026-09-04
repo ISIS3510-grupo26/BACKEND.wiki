@@ -1,13 +1,14 @@
 
 ## 1. Problem, Solution, Revenue Model & Value Proposition
 
-**Problem.**
+### **Problem:**
 University students near Los Andes struggle to discover new places to eat that match their tastes and budget. Most rely on friend recommendations or Google Maps, which limits their exposure to more local places that they have never tried. This leads students to choose the same restaurants often, because trying somewhere unknown can be uncomfortable; the food might be disappointing or not worth the money. There is no reliable way to know whether a new place suits their preferences before experimenting.
 
-**Solution.**
+### **Solution:**
 A mobile app that recommends nearby restaurants and food spots based on the tastes of other students with similar preferences. Instead of relying on word of mouth, the app surfaces personalized recommendations with key details (price range, cuisine, distance from campus), reducing the uncertainty that keeps students defaulting to familiar options. By continuously learning from what similar users rate and revisit, the app helps students explore new places with more confidence.
 
-**Revenue models**
+
+### **Revenue Models:**
 
 1. External Advertisements
 
@@ -21,8 +22,13 @@ As the app gains more users restaurants can pay to have their restaurant shown f
 
 Once restaurants see value in the platform they can pay to promote special deals or discounts to students, for example, a restaurant could offer 10% off on certain days based on our data of which days are most active or special student meals. This gives restaurants another way to attract customers and also gives users an extra reason to try a new place. We will get a small royalty for each redeemed promotion.
 
-**Value proposition.**
-[...]
+
+### **Value Proposition:**
+Gastro Match helps university students discover nearby restaurants with greater confidence by providing personalized recommendations based on their tastes, budget, available time, dietary preferences, and experiences from other students.
+
+Unlike generic platforms that rely mainly on anonymous ratings or broad recommendations, Gastro Match focuses on the university community and uses information from students with similar preferences. This allows users to quickly identify restaurants that are more relevant to them and reduce the risk of spending time and money on an unsatisfactory option.
+
+The main value provided by Gastro Match is personalized and trustworthy food discovery. Instead of searching through multiple platforms, menus, reviews, and social media posts, students can receive relevant recommendations in one place, helping them make faster and more confident decisions about where to eat.
 
 ---
 
