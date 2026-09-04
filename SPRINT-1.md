@@ -124,13 +124,13 @@ this is the case of a person who likes to socialized while eating cause he belie
 3. What are the nearest restaurants with the highest average rating that the user hasn't tried yet?
 4. What is the last reported waiting time for each restaurant?
 5. Which restaurants in the user’s favorite list are open now and within a 15 minute walk?
-6. Which restaurants have the lowest waiting times and highest compatibility with the user'spreferences?
+6. Which restaurants have the lowest waiting times and highest compatibility with the user's preferences?
 
 ### **Type 3**
 7. How many active users add one or more restaurants to their favorites each month? 
 8. What percentage of restaurant page visits include an interaction with the comments each month?
 9. What is the rate of users that visit restaurants based on the app's compatibility recomendations each month?
-10. What percentage of the users use the restaurant rating feature when lokking at a restaurants page?
+10. What percentage of the users use the restaurant rating feature when looking at a restaurants page?
 
 ### **Type 4**
 11. Which restaurants receive the highest number of page views and searches during each hour?
