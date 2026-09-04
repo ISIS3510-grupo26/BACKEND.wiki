@@ -8,7 +8,18 @@ University students near Los Andes struggle to discover new places to eat that m
 A mobile app that recommends nearby restaurants and food spots based on the tastes of other students with similar preferences. Instead of relying on word of mouth, the app surfaces personalized recommendations with key details (price range, cuisine, distance from campus), reducing the uncertainty that keeps students defaulting to familiar options. By continuously learning from what similar users rate and revisit, the app helps students explore new places with more confidence.
 
 **Revenue model.**
-[...]
+
+1. External Advertisements
+
+Since the app will not have an established user base at the beginning external advertisements can be the first source of revenue, businesses that want to reach students around Los Andes like gyms, clothing stores, banks, events, etc... can pay to advertise through the app. The ad format used for these ads will be native image ads placed naturally within the app’s feed and clearly labeled as “Ad” This keeps the ads noticeable without making them too intrusive so as not to loose users.
+
+2. Sponsored Placements
+
+As the app gains more users restaurants can pay to have their restaurant shown first or to more users in the apps recommendations. For example, a sponsored restaurant could appear near the top when students are looking for somewhere to eat.
+
+3. Promotions
+Once restaurants see value in the platform they can pay to promote special deals or discounts to students, for example, a restaurant could offer 10% off on certain days based on our data of which days are most active or special student lunch deals. This gives restaurants a direct way to attract students while giving users an extra reason to try a new place. We will get a small royalty for each redeemed promotion.
+
 **Value proposition.**
 [...]
 
