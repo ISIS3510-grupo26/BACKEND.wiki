@@ -67,12 +67,50 @@ As seen before in the empathy map, this student is someone who struggles with fi
 ---
 
 ## 5. Empathy Maps (4 minimum)
-### Empathy Map 1 — [Persona name]
-- Thinks: [...] (linked to problem)
-- Sees: [...] (linked to problem)
-- Feels: [...] (linked to problem)
-- Does: [...] (linked to problem)
-... (repeat for maps 2–4)
+
+### Empathy Map 1: Student who wants to try new things but does not want to take a risk
+**Based on:** [Interview 4](https://github.com/ISIS3510-grupo26/BACKEND/wiki/Interview-4:-University-Gastronomic-Offer)
+
+<img width="600" height="808" alt="Empathy_Map" src="https://github.com/user-attachments/assets/1d7b184d-6085-4c4c-a15d-e8017a1e4511" />
+
+_**Credits:** The photograph of the fictional person was generated using artificial intelligence with ChatGPT. The rest of the content was created by the team._
+
+A student who wants to explore new food options, but he does not want to take a completely blind risk. Having reliable information or a recommendation from someone with similar tastes makes him more willing to try an unfamiliar place.
+
+
+
+### Empathy Map 2: Student with dietary restrictions looking for somewhere to eat 
+**Based on:** [Interview 4](https://github.com/ISIS3510-grupo26/BACKEND/wiki/Interview-4:-University-Gastronomic-Offer)
+
+<img width="916" height="824" alt="image" src="https://github.com/user-attachments/assets/73c8a129-fa0d-4895-91ed-8232c5f6bc69" />
+
+_**Credits:** The photograph of the fictional person was generated using artificial intelligence with ChatGPT. The rest of the content was created by the team._
+
+A student who wants to eat at campus but they feel that most restaurants don't feel their dietary needs. Having additional and clear information about
+the ingredients and options offered at campus allows them to find a place to eat more easily
+
+**Evidence:** [Empathy map screenshot](#)
+
+### Empathy Map 3: Student who is a gastronomic enthusiast and is constantly looking for new restaurants
+
+<img width="540" height="491" alt="map" src="https://github.com/user-attachments/assets/0c5050d3-aeeb-47ac-8220-886a6f390a85" />
+
+A student who wants to find new places and have constant assurance that no money will go to waste when looking for them, also someone that wants to find people with similar tastes and interests to be sure they will like it.
+
+### Empathy Map 4: Student with limited time
+
+<img width="758" height="829" alt="image" src="https://github.com/user-attachments/assets/de762af5-0af5-451d-8c82-6dbdca8d309f" />
+ 
+This is a students who have limited time cause the lunch time is between classes, he would like to know new places which could be practical and easy to get close to his classes.
+
+
+### Empathy Map 5: the student who wants to socialize while eat
+
+
+<img width="776" height="802" alt="image" src="https://github.com/user-attachments/assets/8f9316e3-f074-4882-9ad7-3a2920a023ae" />
+
+this is the case of a person who likes to socialized while eating cause he believes ist a great time to have a conversation and to get to know them.
+
 
 ## 6. Business Questions (14 total)
 ---
