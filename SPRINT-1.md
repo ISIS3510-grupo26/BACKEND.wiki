@@ -37,14 +37,32 @@
 ---
 
 ## 4. Personas
-### Prospective Persona 1
-[Template fields]
-### Prospective Persona 2
-[Template fields]
-### Prospective Persona 3
-[Template fields]
-### Analytics Persona
-[Template fields]
+### Persona 1: Daniel Hernandez
+**Interviewer/Source:** [Empathy Map 1 clustered from Interview 4](https://github.com/ISIS3510-grupo26/BACKEND/wiki/MS3#empathy-map-1-student-who-wants-to-try-new-things-but-does-not-want-to-take-a-risk)
+
+<img width="700" height="750" alt="DanielHernandez drawio" src="https://github.com/user-attachments/assets/3db281c1-0402-49af-8413-1404fc566b10" />
+
+_**Credits:** The photograph of the fictional person was generated using artificial intelligence with ChatGPT. The rest of the content was created by the team._
+
+As seen before in the empathy map, this student is someone who wants to break out of his routine and discover new food options, but struggles with the fear of wasting money on a disappointing experience. In this case, the person is an adventurous but cautious eater who relies heavily on trustworthy visual reviews and specific recommendations from people with similar tastes to feel confident enough to try unfamiliar restaurants near campus.
+
+### Persona 2: Santiago Lievano
+
+<img width="1522" height="1637" alt="persona" src="https://github.com/user-attachments/assets/d045edeb-d9e4-4dd9-b7d3-ecabbf2a7110" />
+
+As seen before in the empathy map, this student is someone who struggles with finding reliable sources on the restaurants near university and also someone who wants to dig deeper on the gastronomic offerings to find hidden gems that he can recomend to friends and keep on going back.
+
+### Persona 3: Valentina Ruiz
+**Interviewer/Source:** [Empathy Map 2 clustered from Interview 4](https://github.com/ISIS3510-grupo26/BACKEND/wiki/MS3#empathy-map-2-Student-with-dietary-restrictions-looking-for-somewhere-to-eat)
+
+<img width="828" height="883" alt="image" src="https://github.com/user-attachments/assets/c84239af-d8d6-48b4-8ba0-e7942e70877d" />
+
+### As seen before in the empathy map, this student is someone who struggles with finding places to eat based their dietary restrictions. In this case the person is a vegeterarian who tries to find restaurants with a good selection of meals they can enjoy.
+---
+## Persona 4: Mariana Torrez
+<img width="1000" height="1074" alt="AnalyticPersona drawio" src="https://github.com/user-attachments/assets/59cb9c0e-a533-41e2-9a09-37f2f2bba6b6" />
+
+**Credits:** The photograph of the fictional person was generated using artificial intelligence with ChatGPT. The rest of the content was created by the team.
 
 ---
 
