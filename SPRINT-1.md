@@ -251,7 +251,10 @@ flowchart LR
 ## 8. Functional Scenarios (12 minimum)
 | # | User Action | System Response | Execution Context |
 |---|---|---|---|
-| 1 | | | |
+| 1 |The student opens Gastro Match to find a place to eat. | The system uses the student's location, taste profile, budget, and available time to display a personalized list of nearby restaurants. | The student is near the university and needs to decide where to eat during a break between classes. |
+| 2 | The student selects their dietary preference and searches for restaurants. | The system displays restaurants and food options that match the student's dietary preference and shows the corresponding dietary tags. | The student needs to find a suitable place to eat without spending time checking every restaurant manually. |
+| 3 | The student selects a recommended restaurant to view more information. | The system displays the restaurant's price range, distance, cuisine, student reviews, ratings, and photos. | The student is considering trying an unfamiliar restaurant and wants enough information to decide whether it is worth their time and money. |
+| 4 | The student rates a restaurant and submits a review with a photo after visiting it. | The system stores the rating, review, and photo and makes the information available to other students as part of the restaurant's user-generated content. | The student has visited a restaurant and wants to share their experience to help other students make more informed decisions. |
 ...
 | 12 | | | |
 
