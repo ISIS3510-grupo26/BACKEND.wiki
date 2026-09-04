@@ -118,24 +118,27 @@ this is the case of a person who likes to socialized while eating cause he belie
 ---
 ### **Type 1**
 1. What is the percentage of restaurant page loads that take more than 3 seconds? By device an OS
+2. 
 
 ### **Type 2**
-2. What are the nearest restaurants with the highest average rating that the user hasn't tried yet?
-3. What is the last reported waiting time for each restaurant?
-4. Which restaurants in the user’s favorite list are open now and within a 15 minute walk?
-5. Which restaurants have the lowest waiting times and highest compatibility with the user'spreferences?
+3. What are the nearest restaurants with the highest average rating that the user hasn't tried yet?
+4. What is the last reported waiting time for each restaurant?
+5. Which restaurants in the user’s favorite list are open now and within a 15 minute walk?
+6. Which restaurants have the lowest waiting times and highest compatibility with the user'spreferences?
 
 ### **Type 3**
-6. How many active users add one or more restaurants to their favorites each month? 
-7. What percentage of restaurant page visits include an interaction with the comments each month?
-8. What is the rate of users that visit restaurants based on the app's compatibility recomendations each month?
+7. How many active users add one or more restaurants to their favorites each month? 
+8. What percentage of restaurant page visits include an interaction with the comments each month?
+9. What is the rate of users that visit restaurants based on the app's compatibility recomendations each month?
+10. 
 
 ### **Type 4**
-9. Which restaurants receive the highest number of page views and searches during each hour?
+11. Which restaurants receive the highest number of page views and searches during each hour?
+12.
 
 ### **Type \***
-10. How does the number of app crashes during the restaurant review submission affect the number of reviews successfully published and what changes to the review submission feature should be prioritized based on this information?
-
+13. How does the number of app crashes during the restaurant review submission affect the number of reviews successfully published and what changes to the review submission feature should be prioritized based on this information?
+14. 
 
 ---
 ## 7. VD Map (Value–Data Map)
