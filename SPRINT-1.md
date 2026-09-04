@@ -118,7 +118,7 @@ this is the case of a person who likes to socialized while eating cause he belie
 ---
 ### **Type 1**
 1. What is the percentage of restaurant page loads that take more than 3 seconds? By device an OS
-2. 
+2. What is the percentage of failed requests when loading the restaurants information?
 
 ### **Type 2**
 3. What are the nearest restaurants with the highest average rating that the user hasn't tried yet?
@@ -130,15 +130,15 @@ this is the case of a person who likes to socialized while eating cause he belie
 7. How many active users add one or more restaurants to their favorites each month? 
 8. What percentage of restaurant page visits include an interaction with the comments each month?
 9. What is the rate of users that visit restaurants based on the app's compatibility recomendations each month?
-10. 
+10. What percentage of the users use the restaurant rating feature when lokking at a restaurants page?
 
 ### **Type 4**
 11. Which restaurants receive the highest number of page views and searches during each hour?
-12.
+12. Which days of the week have the highest number of restaurant searches?
 
 ### **Type \***
 13. How does the number of app crashes during the restaurant review submission affect the number of reviews successfully published and what changes to the review submission feature should be prioritized based on this information?
-14. 
+14. How does the number of users who leave reviews change after receiving a notification asking them to leave a review and should the app continue using these notifications?
 
 ---
 ## 7. VD Map (Value–Data Map)
