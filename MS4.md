@@ -40,7 +40,10 @@ A mobile app that recommends nearby restaurants and food spots based on the tast
 
 ## 4. Context Canvas
 <img width="1200" height="706" alt="Conext_Canvas drawio" src="https://github.com/user-attachments/assets/2c71fb81-e9b7-4396-b143-0ef7d54d3606" />
-[Context_Canvas](https://drive.google.com/file/d/1l99g-sJMvv0M2ZC5LP2oYlrK1RKuCy_2/view?usp=sharing)
+
+[Context_Canvas_Drive](https://drive.google.com/file/d/1l99g-sJMvv0M2ZC5LP2oYlrK1RKuCy_2/view?usp=sharing)
+
+[Context_Canvas_Drawio](https://app.diagrams.net/#G1l99g-sJMvv0M2ZC5LP2oYlrK1RKuCy_2#%7B%22pageId%22%3A%222fe18623-542f-d003-d1d0-6d74b0816c63%22%7D)
 
 ---
 
