@@ -172,63 +172,82 @@ flowchart LR
   EXT -.-> DB2
 
   A1(("Load time filter<br>and percentage<br>by device and OS"))
-  A2(("Distance, rating<br>and exclusion of<br>visited places"))
-  A3(("Latest wait time<br>per restaurant"))
-  A4(("Open now and<br>under 15 min walk<br>on favorites"))
-  A5(("Compatibility score<br>and wait time<br>ranking"))
-  A6(("Monthly count of<br>users adding<br>favorites"))
-  A7(("Monthly ratio of<br>visits with comment<br>interaction"))
-  A8(("Monthly conversion<br>from recommendation<br>to visit"))
-  A9(("Grouping of views<br>and searches<br>by hour"))
-  A10(("Correlation of crashes<br>and published reviews<br>by screen state"))
+  A2(("Failed request rate<br>by endpoint<br>and error code"))
+  A3(("Distance, rating<br>and exclusion of<br>visited places"))
+  A4(("Latest wait time<br>per restaurant"))
+  A5(("Open now and<br>under 15 min walk<br>on favorites"))
+  A6(("Compatibility score<br>and wait time<br>ranking"))
+  A7(("Monthly count of<br>users adding<br>favorites"))
+  A8(("Monthly ratio of<br>visits with comment<br>interaction"))
+  A9(("Monthly conversion<br>from recommendation<br>to visit"))
+  A10(("Monthly ratio of<br>visits that end in<br>a rating"))
+  A11(("Grouping of views<br>and searches<br>by hour"))
+  A12(("Grouping of searches<br>by day of<br>the week"))
+  A13(("Correlation of crashes<br>and published reviews<br>by screen state"))
+  A14(("Map failure rate<br>and location mismatch<br>per session"))
 
   V1["Stacked bar chart<br>by device and OS"]
-  V2["In app ranked list<br>with map pins"]
-  V3["Wait time badge on<br>the restaurant card"]
-  V4["In app map of open<br>favorites nearby"]
-  V5["In app sorted list<br>with a match score"]
-  V6["Monthly KPI card<br>and trend line"]
-  V7["Monthly percentage<br>line chart"]
-  V8["Monthly KPI card<br>and funnel"]
-  V9["Heat map of hours<br>against restaurants"]
-  V10["Scatter plot plus<br>bar chart of crash<br>screens"]
+  V2["Error rate trend<br>broken down<br>by endpoint"]
+  V3["In app ranked list<br>with map pins"]
+  V4["Wait time badge on<br>the restaurant card"]
+  V5["In app map of open<br>favorites nearby"]
+  V6["In app sorted list<br>with a match score"]
+  V7["Monthly KPI card<br>and trend line"]
+  V8["Monthly percentage<br>line chart"]
+  V9["Monthly KPI card<br>and funnel"]
+  V10["Monthly percentage<br>line chart of<br>rating usage"]
+  V11["Heat map of hours<br>against restaurants<br>with a slot price table"]
+  V12["Bar chart by weekday<br>with a promotion<br>calendar"]
+  V13["Scatter plot plus<br>bar chart of crash<br>screens"]
+  V14["Bar chart of map<br>failure types plus<br>trend line"]
 
-  Q1(["Type 1<br>Q1 Percentage of restaurant page<br>loads over 3 seconds by device and OS"])
-  Q2(["Type 2<br>Q2 Nearest highest rated restaurants<br>the user has not tried"])
-  Q3(["Type 2<br>Q3 Last reported waiting time<br>for each restaurant"])
-  Q4(["Type 2<br>Q4 Favorites open now within<br>a 15 minute walk"])
-  Q5(["Type 2<br>Q5 Lowest waiting times with highest<br>compatibility with preferences"])
-  Q6(["Type 3<br>Q6 Active users adding favorites<br>each month"])
-  Q7(["Type 3<br>Q7 Percentage of visits with a<br>comment interaction each month"])
-  Q8(["Type 3<br>Q8 Rate of visits driven by<br>compatibility recommendations"])
-  Q9(["Type 4<br>Q9 Restaurants with most views<br>and searches per hour"])
-  Q10(["Type *<br>Q10 Effect of crashes during review<br>submission on published reviews"])
+  Q1(["Type 1<br>Q1 Percentage of restaurant page loads<br>over 3 seconds by device and OS"])
+  Q2(["Type 1<br>Q2 Percentage of failed requests when<br>loading restaurant information"])
+  Q3(["Type 2<br>Q3 Nearest highest rated restaurants<br>the user has not tried"])
+  Q4(["Type 2<br>Q4 Last reported waiting time<br>for each restaurant"])
+  Q5(["Type 2<br>Q5 Favorites open now within<br>a 15 minute walk"])
+  Q6(["Type 2<br>Q6 Lowest waiting times with highest<br>compatibility with preferences"])
+  Q7(["Type 3<br>Q7 Active users adding favorites<br>each month"])
+  Q8(["Type 3<br>Q8 Percentage of visits with a<br>comment interaction each month"])
+  Q9(["Type 3<br>Q9 Rate of visits driven by<br>compatibility recommendations"])
+  Q10(["Type 3<br>Q10 Percentage of users that rate<br>a restaurant from its page"])
+  Q11(["Type 4<br>Q11 Restaurants with most views and<br>searches per hour, to price<br>sponsored placements"])
+  Q12(["Type 4<br>Q12 Weekdays with most searches,<br>to tell restaurants when to<br>launch promotions"])
+  Q13(["Type *<br>Q13 Effect of crashes during review<br>submission on published reviews"])
+  Q14(["Type *<br>Q14 Map failures and wrong locations,<br>and whether the map feature<br>should be changed"])
 
   DB3 --> A1 --> V1 --> Q1
-  SENS --> A2
-  DB1 --> A2
-  DB2 --> A2
-  A2 --> V2 --> Q2
-  DB3 --> A3 --> V3 --> Q3
-  SENS --> A4
-  DB1 --> A4
-  DB2 --> A4
-  A4 --> V4 --> Q4
+  DB3 --> A2 --> V2 --> Q2
+  SENS --> A3
+  DB1 --> A3
+  DB2 --> A3
+  A3 --> V3 --> Q3
+  DB3 --> A4 --> V4 --> Q4
+  SENS --> A5
   DB1 --> A5
   DB2 --> A5
-  DB3 --> A5
   A5 --> V5 --> Q5
   DB1 --> A6
+  DB2 --> A6
   DB3 --> A6
   A6 --> V6 --> Q6
-  DB3 --> A7 --> V7 --> Q7
-  DB1 --> A8
-  DB3 --> A8
-  A8 --> V8 --> Q8
-  DB2 --> A9
+  DB1 --> A7
+  DB3 --> A7
+  A7 --> V7 --> Q7
+  DB3 --> A8 --> V8 --> Q8
+  DB1 --> A9
   DB3 --> A9
   A9 --> V9 --> Q9
   DB3 --> A10 --> V10 --> Q10
+  DB2 --> A11
+  DB3 --> A11
+  A11 --> V11 --> Q11
+  DB3 --> A12 --> V12 --> Q12
+  DB3 --> A13 --> V13 --> Q13
+  SENS --> A14
+  DB2 --> A14
+  DB3 --> A14
+  A14 --> V14 --> Q14
 
   classDef data fill:#FFFFFF,stroke:#333,stroke-width:2px,color:#111
   classDef agg fill:#F2F2EE,stroke:#777,color:#111
@@ -240,18 +259,16 @@ flowchart LR
   classDef ts fill:#DCD4FF,stroke:#B9AEE8,color:#111
 
   class SENS,DB1,DB2,DB3,EXT data
-  class A1,A2,A3,A4,A5,A6,A7,A8,A9,A10 agg
-  class V1,V2,V3,V4,V5,V6,V7,V8,V9,V10 viz
-  class Q1 t1
-  class Q2,Q3,Q4,Q5 t2
-  class Q6,Q7,Q8 t3
-  class Q9 t4
-  class Q10 ts
+  class A1,A2,A3,A4,A5,A6,A7,A8,A9,A10,A11,A12,A13,A14 agg
+  class V1,V2,V3,V4,V5,V6,V7,V8,V9,V10,V11,V12,V13,V14 viz
+  class Q1,Q2 t1
+  class Q3,Q4,Q5,Q6 t2
+  class Q7,Q8,Q9,Q10 t3
+  class Q11,Q12 t4
+  class Q13,Q14 ts
 ```
 
 **Legend.** Cylinders are data sources, circles are aggregation nodes, rectangles are visualizations and clouds are business questions, coloured by type. The dotted line marks data the team does not hold yet.
-
-
 
 ---
 
