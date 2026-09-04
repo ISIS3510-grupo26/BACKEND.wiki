@@ -19,7 +19,7 @@ As the app gains more users restaurants can pay to have their restaurant shown f
 
 3. Promotions
 
-Once restaurants see value in the platform they can pay to promote special deals or discounts to students, for example, a restaurant could offer 10% off on certain days based on our data of which days are most active or special student meals. This gives restaurants a direct way to attract students and also giving users an extra reason to try a new place. We will get a small royalty for each redeemed promotion.
+Once restaurants see value in the platform they can pay to promote special deals or discounts to students, for example, a restaurant could offer 10% off on certain days based on our data of which days are most active or special student meals. This gives restaurants another way to attract customers and also gives users an extra reason to try a new place. We will get a small royalty for each redeemed promotion.
 
 **Value proposition.**
 [...]
