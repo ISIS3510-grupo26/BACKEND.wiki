@@ -138,7 +138,7 @@ this is the case of a person who likes to socialized while eating cause he belie
 
 ### **Type \***
 13. How does the number of app crashes during the restaurant review submission affect the number of reviews successfully published and what changes to the review submission feature should be prioritized based on this information?
-14. How does the number of users who leave reviews change after receiving a notification asking them to leave a review and should the app continue using these notifications?
+14. How many times does the app display the restaurants location incorrectly on the map or doesn't work at all and should the map feature be improved or changed based on this?
 
 ---
 ## 7. VD Map (Value–Data Map)
