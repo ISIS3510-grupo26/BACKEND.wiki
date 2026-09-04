@@ -11,14 +11,14 @@ A mobile app that recommends nearby restaurants and food spots based on the tast
 
 1. External Advertisements
 
-Since the app will not have an established user base at the beginning external advertisements can be the first source of revenue, businesses that want to reach students around Los Andes like gyms, clothing stores, banks, events, etc... can pay to advertise through the app. The ad format used for these ads will be native image ads placed naturally within the app’s feed and clearly labeled as “Ad” This keeps the ads noticeable without making them too intrusive so as not to loose users.
+Since the app will not have an established user base at the beginning external advertisements can be the first source of revenue, businesses that want to reach students around Los Andes like gyms, clothing stores, banks, events, etc... can pay to advertise in the app. The ad format used for these ads will be native image ads placed naturally within the app’s feed and clearly labeled as “Ad” This keeps the ads noticeable without making them too intrusive so as not to loose users.
 
 2. Sponsored Placements
 
-As the app gains more users restaurants can pay to have their restaurant shown first or to more users in the apps recommendations. For example, a sponsored restaurant could appear near the top when students are looking for somewhere to eat.
+As the app gains more users restaurants can pay to have their restaurant shown first or to more users in the apps recommendations. For example, a sponsored restaurant could appear near the top when students are looking for somewhere to eat. This way they will hve more visibility if they are struggling to get views in the app or customers in the actual place.
 
 3. Promotions
-Once restaurants see value in the platform they can pay to promote special deals or discounts to students, for example, a restaurant could offer 10% off on certain days based on our data of which days are most active or special student lunch deals. This gives restaurants a direct way to attract students while giving users an extra reason to try a new place. We will get a small royalty for each redeemed promotion.
+Once restaurants see value in the platform they can pay to promote special deals or discounts to students, for example, a restaurant could offer 10% off on certain days based on our data of which days are most active or special student lunch deals. This gives restaurants a direct way to attract students and also giving users an extra reason to try a new place. We will get a small royalty for each redeemed promotion.
 
 **Value proposition.**
 [...]
