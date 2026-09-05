@@ -1,6 +1,10 @@
 ## 0. Ethical Video
-[Video Here!](url)
-# Falta subirlo
+
+https://github.com/user-attachments/assets/194877d9-d332-4751-af7e-3f9b55752968
+
+
+
+
 ***
 
 ## 1. Problem, Solution, Revenue Model & Value Proposition
