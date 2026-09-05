@@ -1,3 +1,7 @@
+## 0. Ethical Video
+[Video Here!](url)
+# Falta subirlo
+***
 
 ## 1. Problem, Solution, Revenue Model & Value Proposition
 
@@ -52,7 +56,11 @@ The main value provided by Gastro Match is personalized and trustworthy food dis
 ---
 
 ## 3. Context Canvas
-[Fields per MS3-O1 template]
+![Conext_Canvas drawio](https://github.com/user-attachments/assets/d7540819-488f-421f-8b0f-48593f7acab3)
+
+[Context_Canvas_Drive](https://drive.google.com/file/d/1l99g-sJMvv0M2ZC5LP2oYlrK1RKuCy_2/view?usp=sharing)
+
+[Context_Canvas_Drawio](https://app.diagrams.net/#G1l99g-sJMvv0M2ZC5LP2oYlrK1RKuCy_2#%7B%22pageId%22%3A%222fe18623-542f-d003-d1d0-6d74b0816c63%22%7D)
 
 ---
 
