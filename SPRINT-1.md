@@ -284,15 +284,16 @@ flowchart LR
 | 7 | The student taps on a recommended restaurant card to see why it was suggested. | The system displays an explanation showing the similarity between the student's taste profile and other students who rated the restaurant highly. | The student is unsure whether to trust a recommendation and wants evidence it fits their personal taste, not just general popularity. |
 | 8 | The student saves a restaurant to their favorites after a positive visit. | The system adds the restaurant to the student's favorites list and uses it to refine future recommendations. | The student wants to easily find and return to a place they enjoyed without searching again. |
 | 9 | The student opens the "who else is going" preview before agreeing to a social meal. | The system shows the taste profile compatibility of the other student(s) planning to attend, without revealing personal contact information. | The student is open to eating with people outside their usual group but wants some assurance of compatibility before committing to the plan. |
-| 10 | The student sets a maximum budget before searching for a place to eat. | The system filters and prioritizes restaurants and dishes whose reported prices are within the student's selected budget. | The student has limited money available for the meal and wants to avoid reviewing options that are too expensive. |
+| 10 | The student selects two restaurants to compare before making a decision. | The system displays a side-by-side comparison of price range, walking distance, ratings, dietary options, and cuisine type. | The student has narrowed the decision down to two restaurants and wants to quickly determine which option better matches their current needs. |
 | 11 | The student selects a restaurant and requests directions from their current location. | The system calculates the distance and estimated walking time to the restaurant and displays the route on the map. | The student is near the university and has limited time before their next class, so they need to know whether they can reach the restaurant and return on time. |
-| 12 | The student saves a restaurant they are interested in for future visits. | The system stores the restaurant in the student's saved places and makes it available in their profile for later access. | The student discovers an appealing restaurant but cannot visit it at that moment and wants to find it easily on another day. |
+| 12 | The student updates their taste profile by selecting cuisines and foods they like or dislike. | The system updates the student's taste profile and uses the new preferences to adjust future restaurant recommendations. | The student notices that some recommendations do not match their current tastes and wants to personalize the feed more accurately. |
 
 ---
 
 ## 9. Quality Scenarios (12 minimum)
 | # | Scenario Name | Quality Attribute | App Status & Context | Change in Context | System Reaction |
 |---|---|---|---|---|---|
-| 1 | | | | | |
+| 1 | Fast recommendation update | Performance | The student is browsing restaurant recommendations near the university during a break between classes. | The student changes a filter such as budget, dietary preference, or available time. | The system recalculates and displays the updated personalized restaurant recommendations within 2 seconds. |
+| 1 | Loss of internet connection | Availability/Reliability | The student is viewing restaurant information while connected to campus Wi-Fi or mobile data. | The internet connection becomes unstable or is temporarily lost. | The system keeps previously loaded restaurant information available, informs the student about the connectivity issue, and automatically synchronizes when the connection is restored. |
 ...
 | 12 | | | | | |
