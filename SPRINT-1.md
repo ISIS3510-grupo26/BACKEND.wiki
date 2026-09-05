@@ -284,6 +284,7 @@ flowchart LR
 | 7 | The student taps on a recommended restaurant card to see why it was suggested. | The system displays an explanation showing the similarity between the student's taste profile and other students who rated the restaurant highly. | The student is unsure whether to trust a recommendation and wants evidence it fits their personal taste, not just general popularity. |
 | 8 | The student saves a restaurant to their favorites after a positive visit. | The system adds the restaurant to the student's favorites list and uses it to refine future recommendations. | The student wants to easily find and return to a place they enjoyed without searching again. |
 | 9 | The student opens the "who else is going" preview before agreeing to a social meal. | The system shows the taste profile compatibility of the other student(s) planning to attend, without revealing personal contact information. | The student is open to eating with people outside their usual group but wants some assurance of compatibility before committing to the plan. |
+| 10 | The student sets a maximum budget before searching for a place to eat. | The system filters and prioritizes restaurants and dishes whose reported prices are within the student's selected budget. | The student has limited money available for the meal and wants to avoid reviewing options that are too expensive. |
 
 ---
 
