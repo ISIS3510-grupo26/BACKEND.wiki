@@ -294,6 +294,6 @@ flowchart LR
 | # | Scenario Name | Quality Attribute | App Status & Context | Change in Context | System Reaction |
 |---|---|---|---|---|---|
 | 1 | Fast recommendation update | Performance | The student is browsing restaurant recommendations near the university during a break between classes. | The student changes a filter such as budget, dietary preference, or available time. | The system recalculates and displays the updated personalized restaurant recommendations within 2 seconds. |
-| 1 | Loss of internet connection | Availability/Reliability | The student is viewing restaurant information while connected to campus Wi-Fi or mobile data. | The internet connection becomes unstable or is temporarily lost. | The system keeps previously loaded restaurant information available, informs the student about the connectivity issue, and automatically synchronizes when the connection is restored. |
+| 2 | Loss of internet connection | Availability/Reliability | The student is viewing restaurant information while connected to campus Wi-Fi or mobile data. | The internet connection becomes unstable or is temporarily lost. | The system keeps previously loaded restaurant information available, informs the student about the connectivity issue, and automatically synchronizes when the connection is restored. |
 ...
 | 12 | | | | | |
