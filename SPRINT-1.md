@@ -285,6 +285,8 @@ flowchart LR
 | 8 | The student saves a restaurant to their favorites after a positive visit. | The system adds the restaurant to the student's favorites list and uses it to refine future recommendations. | The student wants to easily find and return to a place they enjoyed without searching again. |
 | 9 | The student opens the "who else is going" preview before agreeing to a social meal. | The system shows the taste profile compatibility of the other student(s) planning to attend, without revealing personal contact information. | The student is open to eating with people outside their usual group but wants some assurance of compatibility before committing to the plan. |
 | 10 | The student sets a maximum budget before searching for a place to eat. | The system filters and prioritizes restaurants and dishes whose reported prices are within the student's selected budget. | The student has limited money available for the meal and wants to avoid reviewing options that are too expensive. |
+| 11 | The student selects a restaurant and requests directions from their current location. | The system calculates the distance and estimated walking time to the restaurant and displays the route on the map. | The student is near the university and has limited time before their next class, so they need to know whether they can reach the restaurant and return on time. |
+| 12 | The student saves a restaurant they are interested in for future visits. | The system stores the restaurant in the student's saved places and makes it available in their profile for later access. | The student discovers an appealing restaurant but cannot visit it at that moment and wants to find it easily on another day. |
 
 ---
 
