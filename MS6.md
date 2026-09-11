@@ -44,10 +44,6 @@ To facilitate clear and consistent navigation we selected simple and recognizabl
 This is the first prototype, to see if the colors, fond, icons and images do seem attractive and have a great relationship between them.
 <img width="1024" height="512" alt="CampusBites-Sketch" src="https://github.com/user-attachments/assets/d09ba355-546c-4747-8cb5-45ddc97ded0e" />
 
-- Tool used: [...]
-- Link: [...]
-- Screens included: [...]
-
 ### (v) Navigational Patterns
 
 | Pattern | Where it's used | Why |
