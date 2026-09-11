@@ -19,13 +19,14 @@
 
 ### (i) Colour Palette & Rationale
 ## Color Palette — CampusBites
+<img width="1024" height="512" alt="campusbites_final_palette" src="https://github.com/user-attachments/assets/050ba38d-017a-43b3-b7f1-078b63f4d611" />
 
 | Color | Hex | Role | Why we chose it |
 |---|---|---|---|
-| **Soft Tomato** | `#DD5E45` | Primary action color — buttons, active tab, active filters, match-% badges, favorite icon | Evokes appetite without being aggressive (we iterated away from a saturated pure orange/yellow and from an intense cherry red, since the app is used multiple times a day and needed to feel friendly, not urgent) |
-| **Fresh Mint** | `#4CAF7D` | Confirmation color — "saved" state, submitted review, unlocked badges | Used sparingly so confirmation never competes visually with the primary action color |
-| **Cream** | `#FFF8F0` | App-wide background | Warm, bright background instead of plain white, reinforcing a food/appetite feel rather than a clinical one |
-| **Espresso** | `#3A2A22` | All text and inactive icons | Warm near-black that stays legible on the Cream background without feeling as harsh as pure black |
+| **Soft Tomato** | #DD5E45 | Primary action color — buttons, active tab, active filters, match-% badges, favorite icon | Evokes appetite without being aggressive (we iterated away from a saturated pure orange/yellow and from an intense cherry red, since the app is used multiple times a day and needed to feel friendly, not urgent) |
+| **Fresh Mint** | #4CAF7D | Confirmation color — "saved" state, submitted review, unlocked badges | Used sparingly so confirmation never competes visually with the primary action color |
+| **Cream** | #FFF8F0 | App-wide background | Warm, bright background instead of plain white, reinforcing a food/appetite feel rather than a clinical one |
+| **Espresso** | #3A2A22 | All text and inactive icons | Warm near-black that stays legible on the Cream background without feeling as harsh as pure black |
 
 
 ### (ii) Fonts
