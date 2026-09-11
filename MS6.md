@@ -19,7 +19,7 @@
 
 ### (i) Colour Palette & Rationale
 ## Color Palette — CampusBites
-<img width="1024" height="512" alt="campusbites_final_palette" src="https://github.com/user-attachments/assets/050ba38d-017a-43b3-b7f1-078b63f4d611" />
+<img width="1024" height="256" alt="campusbites_final_palette" src="https://github.com/user-attachments/assets/050ba38d-017a-43b3-b7f1-078b63f4d611" />
 
 | Color | Hex | Role | Why we chose it |
 |---|---|---|---|
