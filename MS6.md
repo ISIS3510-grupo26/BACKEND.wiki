@@ -38,9 +38,7 @@
 
 ### (iii) Icons & Images
 
-- Icon style: [...]
-- Image style / sourcing: [...]
-- Rationale: [...]
+To facilitate clear and consistent navigation we selected simple and recognizable icons that were outlined when inactive and filled in tomato when active. In the case of restaurant images we utilize food-related images that enable users to quickly identify the type of food without only relying on text. This keeps a simple visual interface so that users are able to identify information quickly without distraction of important details like match percentage, price, distance and rating.
 
 ### (iv) UI Prototype
 This is the first prototype, to see if the colors, fond, icons and images do seem attractive and have a great relationship between them.
