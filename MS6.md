@@ -46,7 +46,17 @@ This is the first prototype, to see if the colors, fond, icons and images do see
 
 ### (v) Navigational Patterns
 
+CampusBites' navigation patterns were designed around how students actually use their phones between classes; short, rushed sessions with little patience to dig through menus. For that reason, we prioritized flat navigation with direct access to the main sections and the fewest possible steps to reach what actually matters, where to eat, how much it costs, and how long it takes to get there.
+
+We kept a bottom tab bar with four destinations (For You, Map, Saved, Profile), meaning flat navigation between sections of the same level of importance. We chose this pattern because with only four main sections, a side drawer isn't justified (drawers work better starting at five or more options), and because a tab bar keeps the options always visible and reachable with a single tap. This is key for a student who jumps in and out of the app quickly between classes, rather than browsing it leisurely.
+
+Building on that base, the following patterns were defined:
+
 | Pattern | Where it's used | Why |
 |---|---|---|
-| | | |
-| | | |
+| **Bottom Navigation** | Main navigation between **For You, Map, Saved, and Profile**. | Provides quick and direct access to the four main sections of the app without using a side drawer. |
+| **Hierarchical Navigation** | From a restaurant card or map pin to the **Restaurant Details** screen. | Allows users to move from general information to more detailed information about a specific place. |
+| **Back Navigation** | When returning from **Restaurant Details** or another secondary screen to the previous screen. | Uses the standard Android back button or gesture, following familiar platform conventions. |
+| **Persistent Navigation** | The bottom navigation bar across the main sections of the app. | Allows users to switch between the main destinations without returning to the home screen first. |
+| **Horizontal Scrolling** | The filter row in the **For You** screen. | Allows several filters to be displayed without taking too much vertical space, while keeping the user on the same screen. |
+
