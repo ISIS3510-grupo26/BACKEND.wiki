@@ -21,4 +21,4 @@
 
 
 ## Sprint 2
-### [MS6]()
+### [MS6](https://github.com/ISIS3510-grupo26/BACKEND/wiki/MS6)
