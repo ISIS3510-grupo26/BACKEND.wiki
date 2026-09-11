@@ -33,8 +33,21 @@
 
 | Font | Use (headings / body / UI labels) | Rationale |
 |---|---|---|
-| | | |
-| | | |
+| **DM Sans** | Headings, screen titles and restaurant names | A geometric sans serif with open shapes and short ascenders, which keeps long restaurant names legible even when they wrap on a narrow card |
+| **Work Sans** | Body text and UI labels: price, distance, wait time, match percentage, tab labels and filter chips | Designed for screen reading at small sizes, with wide apertures and clearly distinguishable numerals. Since most of our operational data is numeric, legibility of digits at small sizes was the deciding factor |
+
+Two families, both sans serif. Sans serifs read better than serifs on small screens, where thin serifs break up at low sizes, and this matters for our user: a university student checking the app during a short gap between classes, who scans the interface rather than reads it. Splitting headings and operational data into two families lets the user tell at a glance what is a name and what is a number, without adding a third family and fragmenting the visual identity.
+
+**Type hierarchy**
+
+| Level | Font | Weight | Example in the app |
+|---|---|---|---|
+| Title | DM Sans | Bold | "Comida del campus, a tu medida", "Mapa", "Guardados", "Perfil" |
+| Subtitle | DM Sans | Medium | Restaurant names on the cards, "Tus lugares favoritos" |
+| Text | Work Sans | Regular | Price, distance, wait time, cuisine and description lines |
+| UI label | Work Sans | Medium | Tab bar labels, filter chips, match badges |
+
+Hierarchy is built with weight and size inside the two families, never by adding another typeface, and the same four levels are applied consistently across every screen.
 
 ### (iii) Icons & Images
 
