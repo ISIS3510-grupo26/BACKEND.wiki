@@ -41,7 +41,7 @@
 - Rationale: [...]
 
 ### (iv) UI Prototype
-<img width="2816" height="1200" alt="CampusBites-Sketch" src="https://github.com/user-attachments/assets/d09ba355-546c-4747-8cb5-45ddc97ded0e" />
+<img width="1024" height="512" alt="CampusBites-Sketch" src="https://github.com/user-attachments/assets/d09ba355-546c-4747-8cb5-45ddc97ded0e" />
 
 - Tool used: [...]
 - Link: [...]
