@@ -1,9 +1,10 @@
 ## Value Proposition
 
+
 **What is the core value your solution delivers?**
 
 CampusBites helps university students discover restaurants they are genuinely likely to enjoy, instead of simply showing the most popular places nearby.
-The application reduces the uncertainty of trying a new restaurant by generating personalized recommendations based on students with similar tastes and characteristics. Factors such as faculty, budget, dietary restrictions, and preferred cuisine are used to identify places that are more relevant to each user.
+The application reduces the uncertainty of trying a new restaurant by generating personalized recommendations based on students with similar tastes and characteristics. Factors such as faculty (since students from the same faculty tend to share similar class schedules, campus locations, and budget patterns, making their restaurant preferences more comparable), budget, dietary restrictions, and preferred cuisine are used to identify places that are more relevant to each user.
 The core value is therefore not only restaurant discovery, but trusted and personalized discovery: helping students feel confident that a recommended place is worth their time and money because other students with similar preferences have already had positive experiences there.
 
 ### What makes it different from existing solutions?
@@ -45,8 +46,8 @@ Two families, both sans serif. Sans serifs read better than serifs on small scre
 
 | Level | Font | Weight | Example in the app |
 |---|---|---|---|
-| Title | DM Sans | Bold | "Comida del campus, a tu medida", "Mapa", "Guardados", "Perfil" |
-| Subtitle | DM Sans | Medium | Restaurant names on the cards, "Tus lugares favoritos" |
+| Title | DM Sans | Bold | "Food near campus, matched to you", "Map", "Saved", "Profile" |
+| Subtitle | DM Sans | Medium | Restaurant names on the cards, "Your favorite places" |
 | Text | Work Sans | Regular | Price, distance, wait time, cuisine and description lines |
 | UI label | Work Sans | Medium | Tab bar labels, filter chips, match badges |
 
@@ -75,4 +76,3 @@ Building on that base, the following patterns were defined:
 | **Back Navigation** | When returning from **Restaurant Details** or another secondary screen to the previous screen. | Uses the standard Android back button or gesture, following familiar platform conventions. |
 | **Persistent Navigation** | The bottom navigation bar across the main sections of the app. | Allows users to switch between the main destinations without returning to the home screen first. |
 | **Horizontal Scrolling** | The filter row in the **For You** screen. | Allows several filters to be displayed without taking too much vertical space, while keeping the user on the same screen. |
-
