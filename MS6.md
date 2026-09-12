@@ -1,17 +1,20 @@
 ## Value Proposition
 
 **What is the core value your solution delivers?**
-[...]
 
-**What makes it different from existing solutions?**
+CampusBites helps university students discover restaurants they are genuinely likely to enjoy, instead of simply showing the most popular places nearby.
+The application reduces the uncertainty of trying a new restaurant by generating personalized recommendations based on students with similar tastes and characteristics. Factors such as faculty, budget, dietary restrictions, and preferred cuisine are used to identify places that are more relevant to each user.
+The core value is therefore not only restaurant discovery, but trusted and personalized discovery: helping students feel confident that a recommended place is worth their time and money because other students with similar preferences have already had positive experiences there.
+
+### What makes it different from existing solutions?
 | Existing Solution / Alternative | Limitation | How CampusBites is different |
 |---|---|---|
-| | | |
-| | | |
-| | | |
+| **Google Maps** | Primarily relies on general popularity, location, and ratings from a broad group of users whose preferences may be very different from those of university students. | CampusBites prioritizes recommendations based on similarity between students, considering factors such as taste, budget, dietary restrictions, preferred cuisine, and university context. |
+| **TikTok / Instagram** | Restaurant discovery depends on viral or sponsored content, and users must manually determine whether a place actually matches their preferences, budget, or dietary needs. | CampusBites converts restaurant discovery into a personalized feed where recommendations are selected according to the individual student's profile rather than general popularity or social media trends. |
+| **Recommendations from friends** | Recommendations can be trustworthy, but they are limited to the places a student's immediate social circle already knows and may not always match the student's specific preferences. | CampusBites extends the concept of word-of-mouth by using experiences from a broader university community while prioritizing students whose tastes and needs are similar to the user's. |
 
 **One-sentence value proposition statement:**
-[...]
+CampusBites helps university students confidently discover new places to eat by recommending restaurants loved by students with similar tastes, budgets, dietary needs, and food preferences, instead of simply showing what is most popular.
 
 ---
 
