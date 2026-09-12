@@ -63,7 +63,7 @@ This is the first prototype, to see if the colors, fond, icons and images do see
 
 ### (v) Navigational Patterns
 
-CampusBites' navigation patterns were designed around how students actually use their phones between classes; short, rushed sessions with little patience to dig through menus. For that reason, we prioritized flat navigation with direct access to the main sections and the fewest possible steps to reach what actually matters, where to eat, how much it costs, and how long it takes to get there.
+GastroMatch's navigation patterns were designed around how students actually use their phones between classes; short, rushed sessions with little patience to dig through menus. For that reason, we prioritized flat navigation with direct access to the main sections and the fewest possible steps to reach what actually matters, where to eat, how much it costs, and how long it takes to get there.
 
 We kept a bottom tab bar with four destinations (For You, Map, Saved, Profile), meaning flat navigation between sections of the same level of importance. We chose this pattern because with only four main sections, a side drawer isn't justified (drawers work better starting at five or more options), and because a tab bar keeps the options always visible and reachable with a single tap. This is key for a student who jumps in and out of the app quickly between classes, rather than browsing it leisurely.
 
