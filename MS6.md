@@ -61,6 +61,8 @@ To facilitate clear and consistent navigation we selected simple and recognizabl
 This is the first prototype, to see if the colors, fond, icons and images do seem attractive and have a great relationship between them.
 <img width="1024" height="512" alt="CampusBites-Sketch" src="https://github.com/user-attachments/assets/d09ba355-546c-4747-8cb5-45ddc97ded0e" />
 
+[Figma](https://www.figma.com/design/2EelCafS7sNLTmTkKJbmDu/CampusBite?node-id=0-1&t=2wcog20p2YfZfZHW-1)
+
 ### (v) Navigational Patterns
 
 GastroMatch's navigation patterns were designed around how students actually use their phones between classes; short, rushed sessions with little patience to dig through menus. For that reason, we prioritized flat navigation with direct access to the main sections and the fewest possible steps to reach what actually matters, where to eat, how much it costs, and how long it takes to get there.
