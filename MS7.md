@@ -10,6 +10,7 @@
 
 ## UI/UX Applied to Native Prototype
 To each prototype we used:
+
 Paleta de colores: 4 colores: Tomate Suave 
 DD5E45 (acción principal, botones, badges de match), Menta Fresca 
 4CAF7D (confirmación — "guardado", reseña enviada), Crema 
