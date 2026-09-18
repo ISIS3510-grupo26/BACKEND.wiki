@@ -26,5 +26,7 @@ Patrones de navegación: bottom tab bar con 4 destinos (For You, Map, Saved, Pro
 
 **Mockups required: 2 × 6 members = 12 views**
 They are in the same organization but in different projects
+
 Mockups Flutter: https://github.com/ISIS3510-grupo26/front-flutter
+
 Mockups Kotlin:https://github.com/ISIS3510-grupo26/front-kotlin
