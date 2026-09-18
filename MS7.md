@@ -25,4 +25,6 @@ Iconos e imágenes: iconos simples, outline cuando inactivos, rellenos en tomate
 Patrones de navegación: bottom tab bar con 4 destinos (For You, Map, Saved, Profile) — navegación plana, sin drawer porque son menos de 5 secciones. Más: navegación jerárquica (tarjeta/pin → Restaurant Details), navegación atrás (gesto/botón nativo Android), navegación persistente (tab bar visible siempre), scroll horizontal (fila de filtros en For You).
 
 **Mockups required: 2 × 6 members = 12 views**
-
+They are in the same organization but in different projects
+Mockups Flutter: https://github.com/ISIS3510-grupo26/front-flutter
+Mockups Kotlin:https://github.com/ISIS3510-grupo26/front-kotlin
