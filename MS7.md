@@ -25,3 +25,15 @@ They are in the same organization but in different projects
 Mockups Flutter: https://github.com/ISIS3510-grupo26/front-flutter
 
 Mockups Kotlin:https://github.com/ISIS3510-grupo26/front-kotlin
+
+
+## Flutter views:
+<img width="371" height="832" alt="image" src="https://github.com/user-attachments/assets/71047ad9-f2c7-45b6-8de7-820f29844942" />
+<img width="363" height="825" alt="image" src="https://github.com/user-attachments/assets/0953effd-698c-48d0-8833-f3301cb29bef" />
+<img width="360" height="828" alt="image" src="https://github.com/user-attachments/assets/0f573236-970c-490f-a11f-06b31b5ac71e" />
+<img width="360" height="832" alt="image" src="https://github.com/user-attachments/assets/1aae7720-3474-4816-9f40-04041a0e0e90" />
+
+
+
+
+
