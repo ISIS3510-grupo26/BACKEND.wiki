@@ -3,8 +3,10 @@
 **How do the Smart Features generate value?**
 [...]
 
-**How do the CAS (Context-Aware System) Features generate value?**
-[...]
+
+### How do the CAS (Context-Aware System) Features generate value?
+
+The CAS features generate value by adapting the recommendations to the user's current situation. In Gastro Match, we use information such as the user's location, available time, and budget to make the recommendations more relevant. For example, if a student only has 20 minutes before the next class, the app can prioritize nearby restaurants that can be reached within that time. The system can also consider the user's budget and show options that fit their spending limit. This reduces the time and effort needed to search for a restaurant and helps the user make a decision with less uncertainty. In this way, context-awareness makes the recommendations more useful for the user's specific situation.
 
 ---
 
