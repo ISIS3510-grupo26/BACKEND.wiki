@@ -34,6 +34,21 @@ Mockups Kotlin:https://github.com/ISIS3510-grupo26/front-kotlin
 <img width="360" height="832" alt="image" src="https://github.com/user-attachments/assets/1aae7720-3474-4816-9f40-04041a0e0e90" />
 
 
+## Kotlin Views:
+
+<img width="362" height="837" alt="image" src="https://github.com/user-attachments/assets/f534dc7d-35ca-4d7c-a2e2-af91a362c186" />
+
+<img width="362" height="836" alt="image" src="https://github.com/user-attachments/assets/51efcee5-18c8-4719-bd5a-3fe65833af15" />
+
+<img width="355" height="828" alt="image" src="https://github.com/user-attachments/assets/8d6e8d79-1506-45cf-a196-eabfe22753bf" />
+
+<img width="363" height="833" alt="image" src="https://github.com/user-attachments/assets/b96f7a18-f364-4d52-b398-14d95818d864" />
+
+<img width="366" height="835" alt="image" src="https://github.com/user-attachments/assets/5e9e783a-91de-493a-807f-7a1307ef4c1a" />
+
+
+
+
 
 
 
