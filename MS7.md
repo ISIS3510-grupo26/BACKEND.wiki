@@ -36,19 +36,15 @@ Mockups Kotlin:https://github.com/ISIS3510-grupo26/front-kotlin
 
 ## Kotlin Views:
 
-<img width="362" height="837" alt="image" src="https://github.com/user-attachments/assets/f534dc7d-35ca-4d7c-a2e2-af91a362c186" />
+<img width="392" height="836" alt="Screenshot 2026-09-18 223516" src="https://github.com/user-attachments/assets/fded7c90-5d0a-4ea9-a5a3-0fb78fe4bed5" />
 
-<img width="362" height="836" alt="image" src="https://github.com/user-attachments/assets/51efcee5-18c8-4719-bd5a-3fe65833af15" />
+<img width="398" height="835" alt="Screenshot 2026-09-18 223654" src="https://github.com/user-attachments/assets/9a13c909-998b-4b3f-934c-1805447d8274" />
 
-<img width="355" height="828" alt="image" src="https://github.com/user-attachments/assets/8d6e8d79-1506-45cf-a196-eabfe22753bf" />
+<img width="390" height="840" alt="Screenshot 2026-09-18 224344" src="https://github.com/user-attachments/assets/d2adf011-97e1-423f-bf31-156c7d2ef2d0" />
 
-<img width="363" height="833" alt="image" src="https://github.com/user-attachments/assets/b96f7a18-f364-4d52-b398-14d95818d864" />
+<img width="392" height="837" alt="Screenshot 2026-09-18 223828" src="https://github.com/user-attachments/assets/ba94bf6d-af25-4c3d-b75e-7fe8bbdc9802" />
 
-<img width="366" height="835" alt="image" src="https://github.com/user-attachments/assets/5e9e783a-91de-493a-807f-7a1307ef4c1a" />
+<img width="390" height="837" alt="Screenshot 2026-09-18 223952" src="https://github.com/user-attachments/assets/412bdc11-d501-4904-a060-394961acd543" />
 
-<img width="367" height="835" alt="image" src="https://github.com/user-attachments/assets/5bbb366b-be53-4a75-86b1-f46911c2fba8" />
-
-
-
-
+<img width="417" height="836" alt="Screenshot 2026-09-18 224522" src="https://github.com/user-attachments/assets/238728e4-df07-451c-b617-d14b38e6d593" />
 
