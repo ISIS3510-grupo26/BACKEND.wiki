@@ -46,7 +46,7 @@ Mockups Kotlin:https://github.com/ISIS3510-grupo26/front-kotlin
 
 <img width="366" height="835" alt="image" src="https://github.com/user-attachments/assets/5e9e783a-91de-493a-807f-7a1307ef4c1a" />
 
-
+<img width="367" height="835" alt="image" src="https://github.com/user-attachments/assets/5bbb366b-be53-4a75-86b1-f46911c2fba8" />
 
 
 
