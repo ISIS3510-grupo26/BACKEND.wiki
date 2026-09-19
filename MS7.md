@@ -1,6 +1,6 @@
 ## Value Proposition — Complement
 
-**How do the Smart Features generate value?**
+### How do the Smart Features generate value?
 CampusBites' core smart feature is a personalized recommendation engine that calculates a match percentage for each restaurant based on students' taste profiles, budgets, and dietary preferences, using similar students as a reference. Instead of asking the student to manually filter through generic ratings, the system does the comparison work for them, surfacing restaurants they are statistically more likely to enjoy. 
 
 ### How do the CAS (Context-Aware System) Features generate value?
