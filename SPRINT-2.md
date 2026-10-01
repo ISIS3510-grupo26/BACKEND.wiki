@@ -21,7 +21,7 @@
 
 | # | BQ # (from table above) | Implemented by | Type | Rationale |
 |---|---|---|---|---|
-| 1 |1 y 2 |Tomas Diaz |1 | |
+| 1 |1 y 2 |Tomas Diaz |1 | BQ1 muestra si la asincronía y los endpoints livianos funcionan, y BQ2 si los timeouts, reintentos y respaldo offline son suficientes.|
 | 2 | | | | |
 | 3 | | | | |
 | 4 | | | | |
