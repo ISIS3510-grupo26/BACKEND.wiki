@@ -1,147 +1,86 @@
-## 1. Implemented Business Questions
+# Sprint [N] — Business Questions, Analytics Pipeline & Architecture
 
-In this sprint, each team member implemented one Business Question (BQ) selected from the Business Questions defined in the Sprint 1 deliverable.
+## 1. Business Questions (BQs) Implemented [0 individual points]
 
-The implemented BQs are summarized below.
+*(Must come from the 14 BQs submitted in Sprint 1 — MS4/SPRINT-1 §6. Each member implements exactly one.)*
 
-| BQ | Business Question | Type | Responsible | Brief Rationale |
+**Reference — full list of 14 BQs from Sprint 1:**
+
+| # | Type | Business Question |
+|---|---|---|
+| 1 | Type 1 | What is the percentage of restaurant page loads that take more than 3 seconds? By device and OS |
+| 2 | Type 1 | What is the percentage of failed requests when loading the restaurant's information? |
+| 3 | Type 2 | What are the nearest restaurants with the highest average rating that the user hasn't tried yet? |
+| 4 | Type 2 | What is the last reported waiting time for each restaurant? |
+| 5 | Type 2 | Which restaurants in the user's favorite list are open now and within a 15 minute walk? |
+| 6 | Type 2 | Which restaurants have the lowest waiting times and highest compatibility with the user's preferences? |
+| 7 | Type 3 | How many active users add one or more restaurants to their favorites each month? |
+| 8 | Type 3 | What percentage of restaurant page visits include an interaction with the comments each month? |
+| 9 | Type 3 | What is the rate of users that visit restaurants based on the app's compatibility recommendations each month? |
+| 10 | Type 3 | What percentage of users use the restaurant rating feature when looking at a restaurant's page? |
+| 11 | Type 4 | Which restaurants receive the highest number of page views and searches during each hour? |
+| 12 | Type 4 | Which days of the week have the highest number of restaurant searches? |
+| 13 | Type * | How does the number of app crashes during the restaurant review submission affect the number of reviews successfully published, and what changes should be prioritized? |
+| 14 | Type * | How many times does the app display the restaurant's location incorrectly on the map or not at all, and should the map feature be improved or changed based on this? |
+
+**Implemented this sprint (1 per member, 6 total):**
+
+| # | BQ # (from table above) | Implemented by | Type | Rationale |
 |---|---|---|---|---|
-| BQ-XX | [Business Question] | [Type 1 / Type 2 / Type 3 / Type 4 / Type *] | [Name] | [Why this BQ was selected and what decision it supports] |
-| BQ-XX | [Business Question] | [Type 1 / Type 2 / Type 3 / Type 4 / Type *] | [Name] | [Brief rationale] |
-| BQ-XX | [Business Question] | [Type 1 / Type 2 / Type 3 / Type 4 / Type *] | [Name] | [Brief rationale] |
-| BQ-XX | [Business Question] | [Type 1 / Type 2 / Type 3 / Type 4 / Type *] | [Name] | [Brief rationale] |
-| BQ-XX | [Business Question] | [Type 1 / Type 2 / Type 3 / Type 4 / Type *] | [Name] | [Brief rationale] |
-| BQ-XX | [Business Question] | [Type 1 / Type 2 / Type 3 / Type 4 / Type *] | [Name] | [Brief rationale] |
-
-
-### 1.1 BQ-XX — [Short BQ Name]
-
-**Business Question:**  
-[Write the complete Business Question.]
-
-**Type:**  
-[Type 1 / Type 2 / Type 3 / Type 4 / Type *]
-
-**Responsible:**  
-[Team member]
-
-**Rationale:**  
-[Briefly explain why this BQ is useful for the system and what type of decision or insight it supports.]
-
-**Implementation:**  
-[Briefly explain how this BQ was implemented in the application.]
-
-[Insert screenshot or visualization if applicable.]
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
+| 5 | | | | |
+| 6 | | | | |
 
 ---
 
-### 1.2 BQ-XX — [Short BQ Name]
+## 2. Analytics Pipeline [5 individual points]
 
-**Business Question:**  
-[Complete question]
+**Diagram:** [...]
 
-**Type:**  
-[Type]
-
-**Responsible:**  
-[Name]
-
-**Rationale:**  
-[Brief rationale]
-
-**Implementation:**  
-[How it was implemented]
-
-[Insert screenshot / visualization]
+**Rationale:**
+[...]
 
 ---
 
-### 1.3 BQ-XX — [Short BQ Name]
+## 3. Architectural Design [15 individual points]
 
-**Business Question:**  
-[Complete question]
+### a. Architecture — overall system structure and components
 
-**Type:**  
-[Type]
+**Diagram:** [...]
 
-**Responsible:**  
-[Name]
+**Rationale:**
+[...]
 
-**Rationale:**  
-[Brief rationale]
+### b. Architecture design — component interaction and communication
 
-**Implementation:**  
-[How it was implemented]
+**Diagram:** [...]
 
-[Insert screenshot / visualization]
+**Rationale:**
+[...]
 
----
+### c. Design patterns and tactics
 
-### 1.4 BQ-XX — [Short BQ Name]
-
-**Business Question:**  
-[Complete question]
-
-**Type:**  
-[Type]
-
-**Responsible:**  
-[Name]
-
-**Rationale:**  
-[Brief rationale]
-
-**Implementation:**  
-[How it was implemented]
-
-[Insert screenshot / visualization]
+| Pattern / Tactic | Where it's applied | Responsible member | Rationale |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
 
 ---
 
-### 1.5 BQ-XX — [Short BQ Name]
+## 4. List of Implemented Features [0 individual points]
 
-**Business Question:**  
-[Complete question]
-
-**Type:**  
-[Type]
-
-**Responsible:**  
-[Name]
-
-**Rationale:**  
-[Brief rationale]
-
-**Implementation:**  
-[How it was implemented]
-
-[Insert screenshot / visualization]
-
----
-
-### 1.6 BQ-XX — [Short BQ Name]
-
-**Business Question:**  
-[Complete question]
-
-**Type:**  
-[Type]
-
-**Responsible:**  
-[Name]
-
-**Rationale:**  
-[Brief rationale]
-
-**Implementation:**  
-[How it was implemented]
-
-[Insert screenshot / visualization]
-
-
----
-
-## 2. Analytics Pipeline
-
-The analytics pipeline describes how data generated by the application is collected, processed, stored, and transformed into information that can be used to answer the implemented Business Questions.
-
+| # | Feature | Responsible member(s) | App (iOS / Android / Backend) |
+|---|---|---|---|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+| 4 | | | |
+| 5 | | | |
+| 6 | | | |
