@@ -21,7 +21,7 @@
 
 | # | BQ # (from table above) | Implemented by | Type | Rationale |
 |---|---|---|---|---|
-| 1 | | | | |
+| 1 |1 y 2 |Tomas Diaz |1 | |
 | 2 | | | | |
 | 3 | | | | |
 | 4 | | | | |
