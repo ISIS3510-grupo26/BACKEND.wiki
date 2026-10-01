@@ -1,10 +1,4 @@
-# Sprint [N] — Business Questions, Analytics Pipeline & Architecture
-
 ## 1. Business Questions (BQs) Implemented [0 individual points]
-
-*(Must come from the 14 BQs submitted in Sprint 1 — MS4/SPRINT-1 §6. Each member implements exactly one.)*
-
-**Reference — full list of 14 BQs from Sprint 1:**
 
 | # | Type | Business Question |
 |---|---|---|
@@ -76,7 +70,7 @@
 
 ## 4. List of Implemented Features [0 individual points]
 
-| # | Feature | Responsible member(s) | App (iOS / Android / Backend) |
+| # | Feature | Responsible member(s) | App ( Android / Backend) |
 |---|---|---|---|
 | 1 | | | |
 | 2 | | | |
