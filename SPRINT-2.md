@@ -22,7 +22,7 @@
 | # | BQ # (from table above) | Implemented by | Type | Rationale |
 |---|---|---|---|---|
 | 1 |1 y 2 |Tomas Diaz |1 | BQ1 muestra si la asincronía y los endpoints livianos funcionan, y BQ2 si los timeouts, reintentos y respaldo offline son suficientes.|
-| 2 | | | | |
+| 2 |11 |Lucas Galindo |4 | This BQ helps understand which are rush hours so we can offer ad spots to restaurants|
 | 3 | | | | |
 | 4 | | | | |
 | 5 | | | | |
@@ -72,8 +72,8 @@
 
 | # | Feature | Responsible member(s) | App ( Android / Backend) |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
+| 1 | Hourly analytics endpoint for BQ11, aggregates page views and searches per restaurant by local hour | Lucas Galindo | Backend |
+| 2 | "Popular by hour" screen, full 24-hour ranking with views vs searches breakdown and navigation to each restaurant | Lucas Galindo | Kotlin |
 | 3 | | | |
 | 4 | | | |
 | 5 | | | |
