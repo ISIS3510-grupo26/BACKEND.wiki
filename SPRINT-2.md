@@ -1,3 +1,8 @@
+## 0. Ethics Video
+
+[![Sprint 2 Ethics Video](https://img.youtube.com/vi/0gRu1GjKj4U/maxresdefault.jpg)](https://youtu.be/0gRu1GjKj4U)
+---
+
 ## 1. Business Questions (BQs) Implemented [0 individual points]
 
 | # | Type | Business Question |
