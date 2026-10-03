@@ -26,7 +26,7 @@
 | 3 | 3 | Esteban Alvarado | 2 | The Taste Map was static. This BQ turns it into a real feature: it uses the phone's GPS and the user's review history to show nearby, well rated places the student has not tried yet, which is the discovery problem found in the interviews. |
 | 4 | 5/7 | Camilo Linares | 2/3 | BQ5 validates that the favorites filter, GPS, and opening hours work end-to-end, and BQ7 validates that authentication plus telemetry correctly capture distinct users adopting the favorites feature month over month.|
 | 5 | 12 | Alejandro Vides | 4 | Counts restaurant selections made from search results by weekday over a 28-day window, helping identify recurring high-demand days using the app’s existing timestamped search telemetry. |
-| 6 | | | | |
+| 6 | 10 | Gabriela Perdomo | 3 | Ratings were hardcoded and there was no way to publish one. This BQ measures, per month, how many users who open a restaurant page actually rate it, which tells us if students trust the community rating enough to contribute to it (the trust problem from the interviews). Views come from the `restaurant_detail` telemetry and ratings from the reviews table, so only reviews that were really saved are counted. |
 
 ---
 
@@ -65,6 +65,9 @@
 | Layered architecture (architectural) | Backend: `auth.py`, `users.py`, `FavoritesService`, `FavoritesRepository`. Flutter: `screens/` → `services/` → `repositories/` | Camilo Linares | Built auth and the favorites/BQ5/BQ7 pieces inside the existing layering instead of a separate structure. |
 | Decorator (design) | Flutter: `AuthClient` wraps `http.Client` and adds the Bearer token | Camilo Linares | Every repository gets authentication without changing its own code, and a 401 signs the user out in one place. |
 | Unit of Work (design) | Backend: `app/unit_of_work.py` used by `ReviewsService` | Gabriela Perdomo | Publishing a review and updating the spot's rating happen in one transaction; if one fails, both roll back. |
+| Layered architecture (architectural) | Backend: `routers/spots.py` → `ReviewsService` → `ReviewsRepository` / `SpotsRepository`. Flutter: `PlaceDetailScreen` / `WriteReviewScreen` → `SpotsRepository` → API | Gabriela Perdomo | Added reviews, BQ10 and change password as full vertical slices following the same layers, so the screens never call HTTP directly and the routers never touch SQL. |
+| Tactic: security, session revocation | Backend: `token_version` in `users` and the `ver` claim in the JWT (`AuthService.change_password`) | Gabriela Perdomo | A JWT is valid until it expires (7 days). Changing the password increments the version, so tokens from other devices stop working immediately. The current password is required even with a valid token. |
+| Tactic: data integrity, concurrency control | Backend: `UnitOfWork` opens the transaction with `BEGIN IMMEDIATE` | Gabriela Perdomo | If two students rate the same restaurant at the same time, the second one waits and computes the average over the updated value, so no rating is lost. |
 | Repository (design pattern) | Kotlin: BusquedasPorDiaRepository calls CampusBitesApi.busquedasPorDia() and maps the response for the weekday-search screen | Alejandro Vides | The repository separates the screen from HTTP requests and response mapping, so the UI consumes app data without handling the API directly. |
 
 ---
@@ -82,3 +85,7 @@
 | 7 | Page-load telemetry ingestion and analytics endpoints for BQ1 and BQ2: % of restaurant page loads over 3 s by device and OS, and % of failed requests when loading a restaurant's information | Tomas Diaz |Backend|
 | 8 | Restaurant catalog and detail loaded from the backend, with each page load timed and sent as telemetry in the background, a loading state, error with Retry, and an offline fallback catalog | Tomas Diaz | Kotlin |
 | 9 | BQ12 weekday search analytics endpoint and weekday chart on the existing “Popular by hour” screen, including loading, empty, and retry states | Alejandro Vides | Backend + Kotlin |
+| 10 | Reviews endpoint (one per user per spot, rating updated in the same transaction) and BQ10 analytics endpoint (% of restaurant page viewers who rate, per month, filterable by app) | Gabriela Perdomo | Backend |
+| 11 | Change password: requires the current password, returns a new token and signs out the other sessions | Gabriela Perdomo | Backend + Flutter |
+| 12 | Restaurant page loaded from the backend (it was static and not reachable): opens from For You, Saved and the Taste Map, shows real reviews, loading and Retry states, and sends each load as `restaurant_detail` telemetry (feeds BQ10, and BQ1/BQ2 now also get Flutter data) | Gabriela Perdomo | Flutter |
+| 13 | Write review screen (1–5 stars, optional comment) connected to the backend | Gabriela Perdomo | Flutter |
