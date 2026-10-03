@@ -23,7 +23,7 @@
 |---|---|---|---|---|
 | 1 |1 y 2 |Tomas Diaz |1 | BQ1 muestra si la asincronía y los endpoints livianos funcionan, y BQ2 si los timeouts, reintentos y respaldo offline son suficientes.|
 | 2 |11 |Lucas Galindo |4 | This BQ helps understand which are rush hours so we can offer ad spots to restaurants|
-| 3 | | | | |
+| 3 | 5/7 |Camilo Linares | 2/3 | BQ5 validates that the favorites filter, GPS, and opening hours work end-to-end, and BQ7 validates that authentication plus telemetry correctly capture distinct users adopting the favorites feature month over month. |
 | 4 | | | | |
 | 5 | | | | |
 | 6 | | | | |
@@ -74,7 +74,7 @@
 |---|---|---|---|
 | 1 | Hourly analytics endpoint for BQ11, aggregates page views and searches per restaurant by local hour | Lucas Galindo | Backend |
 | 2 | "Popular by hour" screen, full 24-hour ranking with views vs searches breakdown and navigation to each restaurant | Lucas Galindo | Kotlin |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
+| 3 |Email/password authentication (signup, login, JWT, session restore) | Camilo Linares|Backend + Flutter|
+| 4 |Favorites sync (heart toggle saves/removes on the server, reconciles on load) | Camilo Linares | Backend + Flutter|
+| 5 |Nearby open favorites search for BQ5 (GPS + opening hours + walking distance)backed by a telemetry queue feeding monthly active favoriters analytics (BQ7)| Camilo Linares| Backend + Flutter |
 | 6 | | | |
