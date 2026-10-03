@@ -21,10 +21,10 @@
 
 | # | BQ # (from table above) | Implemented by | Type | Rationale |
 |---|---|---|---|---|
-| 1 |1 y 2 |Tomas Diaz |1 | BQ1 muestra si la asincronía y los endpoints livianos funcionan, y BQ2 si los timeouts, reintentos y respaldo offline son suficientes.|
-| 2 |11 |Lucas Galindo |4 | This BQ helps understand which are rush hours so we can offer ad spots to restaurants|
-| 3 |3 |Esteban Alvarado |2 | The Taste Map was static. This BQ turns it into a real feature: it uses the phone's GPS and the user's review history to show nearby, well rated places the student has not tried yet, which is the discovery problem found in the interviews. |
-| 4 | | | | |
+| 1 | 1 y 2 | Tomas Diaz | 1 | BQ1 muestra si la asincronía y los endpoints livianos funcionan, y BQ2 si los timeouts, reintentos y respaldo offline son suficientes. |
+| 2 | 11 | Lucas Galindo | 4 | This BQ helps understand which are rush hours so we can offer ad spots to restaurants |
+| 3 | 3 | Esteban Alvarado | 2 | The Taste Map was static. This BQ turns it into a real feature: it uses the phone's GPS and the user's review history to show nearby, well rated places the student has not tried yet, which is the discovery problem found in the interviews. |
+| 4 | 5/7 | Camilo Linares | 2/3 | BQ5 validates that the favorites filter, GPS, and opening hours work end-to-end, and BQ7 validates that authentication plus telemetry correctly capture distinct users adopting the favorites feature month over month.|
 | 5 | | | | |
 | 6 | | | | |
 
@@ -62,7 +62,8 @@
 | Layered architecture (architectural) | Backend: `routers/` → `services/` → `repositories/` → SQLite | Tomas Diaz | Each layer has one job: HTTP, business rules or data access. New BQs are added as a router plus a service without touching the database code. |
 | Tactic: performance, asynchronous processing | Kotlin: `TelemetriaCargas` queues events and sends them in batches on `Dispatchers.IO` | Tomas Diaz | Measuring page loads for BQ1 and BQ2 must never block the UI or slow down the load being measured. |
 | MVVM (architectural) | Kotlin: `CampusBitesViewModel` holds `EstadoPopularidad`; `PantallaParaTi` and `PantallaPopularidad` only render it | Lucas Galindo | Screens do not know where data comes from, and the hourly ranking of BQ11 survives recompositions. |
-| Decorator (design) | Flutter: `AuthClient` wraps `http.Client` and adds the Bearer token | Camilo Linares | Every repository gets authentication without changing its code, and a 401 signs the user out in one place. |
+| Layered architecture (architectural) | Backend: `auth.py`, `users.py`, `FavoritesService`, `FavoritesRepository`. Flutter: `screens/` → `services/` → `repositories/` | Camilo Linares | Built auth and the favorites/BQ5/BQ7 pieces inside the existing layering instead of a separate structure. |
+| Decorator (design) | Flutter: `AuthClient` wraps `http.Client` and adds the Bearer token | Camilo Linares | Every repository gets authentication without changing its own code, and a 401 signs the user out in one place. |
 | Unit of Work (design) | Backend: `app/unit_of_work.py` used by `ReviewsService` | Gabriela Perdomo | Publishing a review and updating the spot's rating happen in one transaction; if one fails, both roll back. |
 
 ---
@@ -75,5 +76,5 @@
 | 2 | "Popular by hour" screen, full 24-hour ranking with views vs searches breakdown and navigation to each restaurant | Lucas Galindo | Kotlin |
 | 3 | Nearby untried picks endpoint for BQ3, filters reviewed places and ranks by rating and distance | Esteban Alvarado | Backend |
 | 4 | Live Taste Map with OpenStreetMap, user GPS location, pins for the top 5 untried picks and a summary card on tap. Uses sensor, is context aware, smart, answers a Type 2 BQ and uses an external service | Esteban Alvarado | Flutter |
-| 5 | | | |
-| 6 | | | |
+| 5 | Authentication (signup, login, JWT) with favorites sync (save/remove persisted to the server) | Camilo Linares | Backend + Flutter |
+| 6 | Nearby open favorites for BQ5 (GPS + opening hours) and the telemetry queue feeding monthly active favoriters for BQ7 | Camilo Linares | Backend + Flutter |
