@@ -65,6 +65,7 @@
 | Layered architecture (architectural) | Backend: `auth.py`, `users.py`, `FavoritesService`, `FavoritesRepository`. Flutter: `screens/` → `services/` → `repositories/` | Camilo Linares | Built auth and the favorites/BQ5/BQ7 pieces inside the existing layering instead of a separate structure. |
 | Decorator (design) | Flutter: `AuthClient` wraps `http.Client` and adds the Bearer token | Camilo Linares | Every repository gets authentication without changing its own code, and a 401 signs the user out in one place. |
 | Unit of Work (design) | Backend: `app/unit_of_work.py` used by `ReviewsService` | Gabriela Perdomo | Publishing a review and updating the spot's rating happen in one transaction; if one fails, both roll back. |
+| Repository (design pattern) | Kotlin: BusquedasPorDiaRepository calls CampusBitesApi.busquedasPorDia() and maps the response for the weekday-search screen | Alejandro Vides | The repository separates the screen from HTTP requests and response mapping, so the UI consumes app data without handling the API directly. |
 
 ---
 
