@@ -78,3 +78,4 @@
 | 4 | Live Taste Map with OpenStreetMap, user GPS location, pins for the top 5 untried picks and a summary card on tap. Uses sensor, is context aware, smart, answers a Type 2 BQ and uses an external service | Esteban Alvarado | Flutter |
 | 5 | Authentication (signup, login, JWT) with favorites sync (save/remove persisted to the server) | Camilo Linares | Backend + Flutter |
 | 6 | Nearby open favorites for BQ5 (GPS + opening hours) and the telemetry queue feeding monthly active favoriters for BQ7 | Camilo Linares | Backend + Flutter |
+| 7 | Page-load telemetry ingestion and analytics endpoints for BQ1 and BQ2: % of restaurant page loads over 3 s by device and OS, and % of failed requests when loading a restaurant's information | Tomas Diaz |Backend |
