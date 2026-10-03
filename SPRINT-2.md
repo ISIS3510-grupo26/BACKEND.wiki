@@ -85,7 +85,8 @@
 | 7 | Page-load telemetry ingestion and analytics endpoints for BQ1 and BQ2: % of restaurant page loads over 3 s by device and OS, and % of failed requests when loading a restaurant's information | Tomas Diaz |Backend|
 | 8 | Restaurant catalog and detail loaded from the backend, with each page load timed and sent as telemetry in the background, a loading state, error with Retry, and an offline fallback catalog | Tomas Diaz | Kotlin |
 | 9 | BQ12 weekday search analytics endpoint and weekday chart on the existing “Popular by hour” screen, including loading, empty, and retry states | Alejandro Vides | Backend + Kotlin |
-| 10 | Reviews endpoint (one per user per spot, rating updated in the same transaction) and BQ10 analytics endpoint (% of restaurant page viewers who rate, per month, filterable by app) | Gabriela Perdomo | Backend |
-| 11 | Change password: requires the current password, returns a new token and signs out the other sessions | Gabriela Perdomo | Backend + Flutter |
-| 12 | Restaurant page loaded from the backend (it was static and not reachable): opens from For You, Saved and the Taste Map, shows real reviews, loading and Retry states, and sends each load as `restaurant_detail` telemetry (feeds BQ10, and BQ1/BQ2 now also get Flutter data) | Gabriela Perdomo | Flutter |
-| 13 | Write review screen (1–5 stars, optional comment) connected to the backend | Gabriela Perdomo | Flutter |
+| 10 | BQ12 weekday-search screen: displays restaurant search counts grouped by day of the week using the analytics endpoint | Alejandro Vides | Kotlin |
+| 11 | Reviews endpoint (one per user per spot, rating updated in the same transaction) and BQ10 analytics endpoint (% of restaurant page viewers who rate, per month, filterable by app) | Gabriela Perdomo | Backend |
+| 12 | Change password: requires the current password, returns a new token and signs out the other sessions | Gabriela Perdomo | Backend + Flutter |
+| 13 | Restaurant page loaded from the backend (it was static and not reachable): opens from For You, Saved and the Taste Map, shows real reviews, loading and Retry states, and sends each load as `restaurant_detail` telemetry (feeds BQ10, and BQ1/BQ2 now also get Flutter data) | Gabriela Perdomo | Flutter |
+| 14 | Write review screen (1–5 stars, optional comment) connected to the backend | Gabriela Perdomo | Flutter |
