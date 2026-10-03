@@ -25,7 +25,7 @@
 | 2 | 11 | Lucas Galindo | 4 | This BQ helps understand which are rush hours so we can offer ad spots to restaurants |
 | 3 | 3 | Esteban Alvarado | 2 | The Taste Map was static. This BQ turns it into a real feature: it uses the phone's GPS and the user's review history to show nearby, well rated places the student has not tried yet, which is the discovery problem found in the interviews. |
 | 4 | 5/7 | Camilo Linares | 2/3 | BQ5 validates that the favorites filter, GPS, and opening hours work end-to-end, and BQ7 validates that authentication plus telemetry correctly capture distinct users adopting the favorites feature month over month.|
-| 5 | | | | |
+| 5 | 12 | Alejandro Vides | 4 | Counts restaurant selections made from search results by weekday over a 28-day window, helping identify recurring high-demand days using the app’s existing timestamped search telemetry. |
 | 6 | | | | |
 
 ---
