@@ -37,10 +37,26 @@
 
 ## 2. Analytics Pipeline [5 individual points]
 
-**Diagram:** [...]
+**Diagram:** 
+```mermaid
+flowchart TB
+    subgraph ANDROID["Android / Kotlin"]
+        EVENTS["Search and page-load events"] --> TELEMETRY["TelemetriaCargas"]
+        TELEMETRY --> BATCH["Async batch sender"]
+        SCREEN["Popular by hour / weekday chart"]
+    end
+
+    BATCH -->|"REST / JSON"| ROUTER["Analytics router"]
+    SCREEN -->|"Analytics request"| ROUTER
+    ROUTER --> SERVICE["Analytics service"]
+    SERVICE --> REPO["Analytics repository"]
+    REPO <-->|"Read / write"| DB[("SQLite")]
+    SERVICE -->|"Aggregated BQ results"| ROUTER
+    ROUTER -->|"JSON response"| SCREEN
+```
 
 **Rationale:**
-[...]
+Telemetry is queued and sent in batches asynchronously so it does not block the Android interface. The backend stores and reads the data through the repository and SQLite, while the analytics service returns aggregated results to the screen. This separates event collection, storage, and analysis.
 
 ---
 
@@ -48,10 +64,43 @@
 
 ### a. Architecture — overall system structure and components
 
-**Diagram:** [...]
+**Diagram:**
+```mermaid
+sequenceDiagram
+    participant UI as Compose screen
+    participant VM as CampusBitesViewModel
+    participant K as Kotlin repositories and TelemetriaCargas
+    participant API as FastAPI backend
+    participant DB as SQLite
+
+    UI->>VM: User selects a restaurant
+    VM->>K: Load details and enqueue telemetry
+
+    par Restaurant detail
+        K->>API: GET /api/v1/spots/{id}
+        API->>DB: Router → service → repository
+        DB-->>API: Restaurant data
+        API-->>K: JSON response
+        K-->>VM: DTO mapped to app model
+    and Batched telemetry
+        K-)API: POST /api/v1/telemetry/page-loads
+        API->>DB: Store event through telemetry repository
+    end
+
+    UI->>VM: Open Popular by hour
+    VM->>K: Request hourly ranking
+    K->>API: GET /api/v1/analytics/spot-views-by-hour
+    API->>DB: AnalyticsService → TelemetryRepository
+    DB-->>API: Aggregated results
+    API-->>K: JSON response
+    K-->>VM: DTO mapped to app model
+    VM-->>UI: Update observable state
+    UI-->>UI: Compose recomposes the screen
+```
 
 **Rationale:**
-[...]
+The Android client separates presentation, processing, and data access. Compose screens render the interface, CampusBitesViewModel coordinates user actions and application state, and the Kotlin data layer handles API requests and telemetry. The bundled catalog provides a fallback when the catalog request is unavailable.
+The backend separates HTTP endpoints from business and analytics logic, and separates that logic from SQL access and persistence. This structure keeps analytics queries and database operations out of the UI. The Android client and backend communicate over REST/HTTP with JSON. Binder and JNI are unnecessary for this client-to-server communication, and Pub/Sub would add messaging infrastructure that the current request/response flows do not require.
 
 
 ### b. Architecture design — component interaction and communication
