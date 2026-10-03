@@ -48,12 +48,151 @@
 **Rationale:**
 [...]
 
+
 ### b. Architecture design — component interaction and communication
 
-**Diagram:** [...]
+Both apps (Kotlin and Flutter) talk to a single FastAPI backend through a REST API over HTTP with JSON bodies, all under `/api/v1` and in camelCase, so both clients use exactly the same contract. We use two communication styles depending on what the user is waiting for:
 
-**Rationale:**
-[...]
+- **Synchronous request/response** for anything shown on screen (catalog, restaurant page, login, favorites, publishing a review). The screen waits for the answer and shows loading, error and Retry states.
+- **Asynchronous, batched, fire and forget** for telemetry. Events are queued in memory and sent in the background, the user never waits for them.
+
+#### Diagram 1. Components and communication channels
+
+```mermaid
+flowchart LR
+  subgraph Phone["Android phone"]
+    GPS["GPS sensor"]
+    subgraph K["Kotlin app"]
+      KUI["Compose screens"] --> KVM["CampusBitesViewModel"]
+      KVM --> KR["SpotsRepository"]
+      KR --> KAPI["Retrofit + OkHttp<br/>10 s timeout"]
+      KT["TelemetriaCargas<br/>queue on Dispatchers.IO"] --> KAPI
+      KR -. "no network" .-> KOFF["Local sample catalog<br/>(offline fallback)"]
+    end
+    subgraph F["Flutter app"]
+      FUI["Screens"] --> FS["Services<br/>AuthSession, loaders"]
+      FS --> FR["Repositories"]
+      FR --> FAC["AuthClient<br/>adds Bearer token"]
+      FT["TelemetryQueue<br/>batch every 15 s"] --> FAC
+      FS --- TS[("flutter_secure_storage<br/>JWT")]
+      FMAP["Taste Map<br/>flutter_map"]
+    end
+  end
+  subgraph BE["Backend (FastAPI)"]
+    RT["Routers /api/v1"] --> SV["Services"]
+    SV --> RP["Repositories"]
+    RP --> DB[("SQLite")]
+  end
+  OSM["OpenStreetMap<br/>tile server"]
+  KAPI -- "HTTP REST + JSON<br/>no token yet" --> RT
+  FAC -- "HTTP REST + JSON<br/>Authorization: Bearer JWT" --> RT
+  FMAP -- "HTTPS GET map tiles" --> OSM
+  GPS -. "geolocator" .-> FS
+```
+
+**Rationale:** A single backend serves both apps so the analytics can combine data from both of them (every telemetry event carries a `platform` field, and the BQs can be filtered by app). REST with JSON was chosen because Retrofit and Dart's `http` package consume it directly and the same endpoints work for both clients without any adapter. Inside each side the communication only goes one way through the layers (screen → logic → repository → network or database), so a screen never builds an HTTP request and a router never writes SQL. The map tiles are downloaded straight from OpenStreetMap because they are public and do not depend on our data, so sending them through our backend would only add latency. The Kotlin app does not send a token yet because login was implemented in Flutter first; its endpoints are the public ones (catalog, detail and telemetry), and adding the token there is pending.
+
+#### Diagram 2. Authenticated communication (Flutter)
+
+```mermaid
+sequenceDiagram
+  actor U as Student
+  participant L as LoginScreen
+  participant S as AuthSession
+  participant C as AuthClient
+  participant API as FastAPI
+  participant DB as SQLite
+  U->>L: email and password
+  L->>S: logIn()
+  S->>API: POST /auth/login
+  API->>DB: find user and check bcrypt hash
+  API-->>S: 200 accessToken (JWT, 7 days)
+  S->>S: save token in secure storage
+  Note over C,API: every later request
+  C->>API: request + Authorization: Bearer token
+  API->>API: require_user_id checks signature, expiration and version
+  alt token is valid
+    API-->>C: 200 with the data
+  else expired or password was changed
+    API-->>C: 401
+    C->>S: expire(token), user goes back to login
+  end
+```
+
+**Rationale:** We use a stateless JWT so the backend does not have to keep a sessions table: each request proves who the user is by itself. The token is added in one single place, `AuthClient`, which wraps the `http.Client` (Decorator), so the repositories do not know anything about authentication, and a 401 from any endpoint signs the user out in the same place. The token carries a version number (`ver`); when the user changes the password the version goes up and every old token gets a 401, which is how the other devices are signed out even though JWTs normally stay valid until they expire. The token is stored in `flutter_secure_storage` (Android Keystore) and not in plain preferences, because whoever has it can act as the user.
+
+#### Diagram 3. Opening a restaurant page and sending telemetry in the background
+
+```mermaid
+sequenceDiagram
+  actor U as Student
+  participant P as Restaurant page
+  participant R as SpotsRepository
+  participant Q as Telemetry queue
+  participant API as FastAPI
+  participant DB as SQLite
+  U->>P: tap a restaurant card
+  P->>R: fetchSpot(id) and start stopwatch
+  R->>API: GET /spots/{id}
+  API->>DB: read spot, menu and reviews
+  API-->>R: 200 JSON
+  R-->>P: show the page
+  P->>Q: enqueue restaurant_detail (durationMs, success, errorType)
+  Note over P,Q: the user is not blocked, the event waits in memory
+  Q->>API: POST /telemetry/page-loads with a batch
+  API->>DB: INSERT OR IGNORE by eventId
+  API-->>Q: 202 accepted and duplicates
+  alt 5xx or no network
+    Q->>Q: keep the events and retry on the next send
+  end
+```
+
+**Rationale:** The page load is measured for BQ1, BQ2 and BQ10, and measuring it must not make it slower, so the event is only put in a queue and sent later in a separate request. Flutter sends the queue every 15 seconds in batches of up to 100 events, and Kotlin tries to send every time a new event arrives; both keep the events in memory if the send fails. Sending in batches means fewer requests and less battery than one request per event. Retrying is safe because every event has a unique `eventId` and the backend stores them with `INSERT OR IGNORE`, so if a batch arrives twice the duplicates are counted but not saved again (idempotent ingestion). The backend answers 202 Accepted because the client does not need anything back, only to know it can remove those events from the queue. A 4xx means the batch is invalid, so it is discarded instead of being retried forever. Known limitation: events still in memory are lost if the app is closed before the next send.
+
+#### Diagram 4. Publishing a review (one transaction with Unit of Work)
+
+```mermaid
+sequenceDiagram
+  actor U as Student
+  participant W as WriteReviewScreen
+  participant C as AuthClient
+  participant RT as spots router
+  participant SV as ReviewsService
+  participant UoW as UnitOfWork
+  participant DB as SQLite
+  U->>W: choose stars, write comment, Publish
+  W->>C: postReview()
+  C->>RT: POST /spots/{id}/reviews + Bearer token
+  RT->>RT: validate token and body (stars 1 to 5)
+  RT->>SV: submit()
+  SV->>UoW: open
+  UoW->>DB: BEGIN IMMEDIATE
+  SV->>DB: INSERT review (unique per spot and user)
+  SV->>DB: UPDATE spot rating and total_reviews
+  alt everything worked
+    UoW->>DB: COMMIT
+    RT-->>W: 201 with the new rating
+  else already reviewed or any error
+    UoW->>DB: ROLLBACK
+    RT-->>W: 409 or 5xx, nothing was saved
+  end
+```
+
+**Rationale:** Publishing a review is two writes: saving the review and updating the restaurant's average. If only the first one worked we would have a review that does not count in the rating, so the `UnitOfWork` puts both in one transaction: it commits only if both succeed and rolls back otherwise. The transaction starts with `BEGIN IMMEDIATE`, which takes the write lock from the beginning, so if two students rate the same place at the same time the second one waits and calculates the average over the already updated value. The duplicate check is done by a unique index in the database and not only in the app, so it cannot be skipped. For BQ10 the ratings are read from this table and not from a client event, because the server is the source of truth: a review only counts if it was really saved.
+
+#### Communication summary
+
+| Interaction | From → To | Style | Auth | If it fails |
+|---|---|---|---|---|
+| Catalog and restaurant page | Kotlin, Flutter → Backend | Synchronous REST (GET) | Not required | Error + Retry; Kotlin shows a local catalog offline |
+| Signup, login, change password | Flutter → Backend | Synchronous REST (POST) | Change password needs the token | Message on the form; wrong current password is 400, not 401 |
+| Favorites, nearby favorites, recommendations | Flutter → Backend | Synchronous REST | Bearer JWT | Error message; the user can try again |
+| Publish review | Flutter → Backend | Synchronous REST (POST), one DB transaction | Bearer JWT | 409 if already reviewed; rollback on error |
+| Telemetry | Kotlin, Flutter → Backend | Asynchronous batches (POST, 202) | Optional (Flutter sends it) | Kept in memory and retried; duplicates ignored by `eventId` |
+| Analytics (BQs) | Team / dashboard → Backend | Synchronous REST (GET `/analytics/*`) | Not required | — |
+| Map tiles | Flutter → OpenStreetMap | HTTPS GET | — | Tiles that fail stay blank; the pins still come from our backend |
+| Location | GPS → Flutter | Device sensor (`geolocator`) | Location permission | Falls back to a default campus location |
+
 
 ### c. Design patterns and tactics
 
