@@ -228,7 +228,7 @@
 - Fix password length and Unicode bugs in authentication (auth_service.py, schemas.py) in Backend — BACKEND #31
 - Align password rules and messages with the backend (password_rules.dart, login_screen.dart) in Flutter app — front-flutter #13
 - Pull requests: front-flutter #PR, #PR · BACKEND #PR, #PR
-- Reviewed and approved PR #__ of __
+- Reviewed and approved PR #35 of Lucas Galindo (BACKEND)
 
 ### Lucas Galindo
 
