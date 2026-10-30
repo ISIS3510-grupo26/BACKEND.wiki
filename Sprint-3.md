@@ -1,3 +1,9 @@
+#	Change	Why	Responsible	App
+1	The taste profile and the favorites are now saved on the phone with DataStore	Before they lived in Compose state and in the ViewModel, so closing the app erased what the student had chosen	Lucas Galindo	Kotlin
+2	The hourly popularity cache (BQ11) went from a HashMap to an LruCache	The HashMap never released anything: every hour the app stayed open left an expired entry in memory	Lucas Galindo	Kotlin
+3	Fixed the favorite heart and the reviews that disappeared from the restaurant page	Both were bugs found after Sprint 2	Tomas Diaz	Kotlin
+
+
 ## 2. Eventual connectivity scenarios
 
 **BQ 14**
