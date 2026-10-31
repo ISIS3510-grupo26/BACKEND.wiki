@@ -5,6 +5,10 @@
 | 1 | The taste profile and the favorites are now saved on the phone with DataStore | Before they lived in Compose state and in the ViewModel, so closing the app erased what the student had chosen | Lucas Galindo | Kotlin |
 | 2 | The hourly popularity cache (BQ11) went from a HashMap to an LruCache | The HashMap never released anything: every hour the app stayed open left an expired entry in memory | Lucas Galindo | Kotlin |
 | 3 | Fixed the favorite heart and the reviews that disappeared from the restaurant page | Both were bugs found after Sprint 2 | Tomas Diaz | Kotlin |
+| 4 | The telemetry queue went from memory to a file on the phone | Before, pending events lived in memory, so closing the app lost every event that hadn't been sent | Camilo Linares | Flutter |
+| 5 | The Taste Map and Place Detail use saved data only when there is no network | Before, a server error also showed the saved data, as if the student were offline, hiding the real failure | Camilo Linares | Flutter |
+| 6 | The heart on the restaurant page and the Saved screen now use the student's real favorites from the server | The heart was a local variable of the screen: it started empty even if the place was saved, and it never called the server. Saved started with sample data (`sampleSpots`), showing favorites that weren't the student's | Camilo Linares | Flutter |
+| 7 | Dietary Preferences and Taste Profile are saved on the phone | "Save preferences" only closed the screen, so opening it again showed the default values, without even closing the app | Camilo Linares | Flutter |
 
 ## 2. Eventual connectivity scenarios
 
@@ -31,8 +35,22 @@
 | 5 | The student opens "Popular by hour" without internet | The last saved ranking appears with "Offline · showing the last ranking saved X min ago. It refreshes when you reconnect." If nothing was ever saved, a message explains it and offers Retry | Last good response saved in a file | Lucas Galindo |
 | 6 | The student edits their taste profile without internet | Everything works: "You're offline, and that's fine: your taste profile is saved on this phone and your matches are calculated here." | Offline first: DataStore, no network needed | Lucas Galindo |
 | 7 | The student opens Saved without internet | Their favorites still show, with the banner "Offline: your saved places are shown from this phone." | Local data: DataStore | Lucas Galindo |
+| 8 | The student opens For You without internet, after having used it before | "Best for you right now" shows the last saved ranking with the banner "Offline · data from HH:mm". It doesn't show "reported X min ago", because that age is no longer exact once the data comes from the phone | Last good response: SQLite | Camilo Linares |
+| 9 | The student opens For You without internet for the first time | "Best for you right now" shows "Offline · your best picks show up when you're back online" with a Retry button | Graceful degradation | Camilo Linares |
+| 10 | There is internet but the server fails | "Best for you right now" shows "Couldn't load your best picks right now." with Retry. It doesn't fall back to the saved data, because the student isn't offline, and showing old data would hide a real failure | Telling network errors apart from server errors | Camilo Linares |
+| 11 | The student changes their Taste Profile or Dietary Preferences | "Best for you right now" reloads by itself with the new profile | Cache keyed by taste profile | Camilo Linares |
+| 12 | The connection comes back | "Best for you right now" and "Popular right now" reload by themselves, and the telemetry queue sends everything pending. The student doesn't need to press anything | Connectivity stream with automatic retry | Camilo Linares |
+| 13 | The student opens For You without internet, after having used "Popular right now" before | "Popular right now" shows the last saved ranking with the banner "Offline · data from HH:mm", and the "By hour" link is hidden | Last good response: shared_preferences | Camilo Linares |
+| 14 | The student opens For You without internet, with no popularity data saved | "Popular right now" shows "Offline · popular spots show up when you're back online" with a Retry button. The "By hour" link is hidden here too | Graceful degradation | Camilo Linares |
+| 15 | There is internet but the popularity server fails | "Popular right now" shows "Couldn't load what's popular right now." with Retry, without using the saved data | Telling network errors apart from server errors | Camilo Linares |
+| 16 | The student searches without internet | Search works over the catalog bundled with the app (`spots_data.dart`). When the student opens a restaurant from the results, the `search` event goes into the persistent queue and is sent later | Offline first | Camilo Linares |
+| 17 | Events are created without internet, or the app is closed before sending them | Events are saved in a local file and sent when the connection returns (stream), when the app opens again, or by a 15 s timer as a backup. There are no duplicates: each event keeps its `eventId` and the backend ignores repeated ones (`event_id` is UNIQUE) | Store and forward + connectivity stream | Camilo Linares |
+| 18 | The network drops while the student is entering or on the "By hour" screen | If there is no network on the way in, the screen shows "Couldn't load the ranking. Check your connection." with Retry. If the ranking loaded and then the weekday query fails, only the card shows "Couldn't load weekday searches. Check your connection." with Retry. Without network For You hides the "By hour" link, so this only happens if the connection is lost on the way in or while there | Graceful degradation | Camilo Linares |
+| 19 | The student opens Saved without internet | When the favorites can't be fetched from the server, the screen shows "Couldn't load your saved places. Check your connection and try again." with "Try again" | Graceful degradation | Camilo Linares |
+| 20 | The student taps the heart without internet | The heart changes right away and goes back when the request fails, with the message "Couldn't update your saved places. Try again." | Graceful degradation (optimistic update with rollback) | Camilo Linares |
+| 21 | The student edits Dietary Preferences or Taste Profile without internet | The changes are saved on the phone with shared_preferences, and the app shows "Saved on this phone, but your matches couldn't be updated. Save again when you're online." | Offline first (local) + graceful degradation (sync) | Camilo Linares |
 
-**Rationale:** Most of what BQ6 needs is already on the phone: the taste profile never leaves it and the wait times from BQ4 are stored in Room. So instead of hiding the section when there is no signal, the app calculates the same ranking with the data it has and says how old it is. Reviews were the riskiest part, because before this sprint a review written offline lived in memory and was lost when the app closed. Now publishing never depends on the network: the review goes into a queue and WorkManager sends it later.
+**Rationale:** Most of what BQ6 needs is already on the phone: the taste profile never leaves it and the wait times from BQ4 are stored in Room. So instead of hiding the section when there is no signal, the app calculates the same ranking with the data it has and says how old it is. Reviews were the riskiest part, because before this sprint a review written offline lived in memory and was lost when the app closed. Now publishing never depends on the network: the review goes into a queue and WorkManager sends it later. **Flutter:** The signal on campus comes and goes, and BQ6 is meant for the short break between classes, when the student is walking and has no time to wait for a reload. So "Best for you right now" and "Popular right now" show the last ranking they saw along with how old it is, and reload by themselves when the connection returns. A server error is treated differently from having no network: the student isn't offline, so showing old data would hide a real problem. Telemetry events can't be lost because the analytics are calculated from them, so they're saved on disk first and the `eventId` makes resending safe.
 
 **BQ 4**
 
@@ -46,7 +64,7 @@
 | 6 | The connection comes back | The app reloads the data and sends everything pending without the student pressing anything | Connectivity monitoring with automatic retry | Tomas Diaz |
 | 7 | The student opens the Taste Map without internet | Pins come from the spots saved on the phone and open their saved info. Map areas seen before still load | Local fallback: Room + tile cache | Tomas Diaz |
 
-**Rationale:** A wait time is only useful if it arrives, and the moment a student reports it is usually while standing in a line with bad signal. That's why reports are saved first and sent later, and why each one carries a `reportId`: if WorkManager retries, the backend ignores the copy. For reading, every screen tries the network first and falls back to the last copy it saved, so the app opens with data even underground or with mobile data 
+**Rationale:** A wait time is only useful if it arrives, and the moment a student reports it is usually while standing in a line with bad signal. That's why reports are saved first and sent later, and why each one carries a `reportId`: if WorkManager retries, the backend ignores the copy. For reading, every screen tries the network first and falls back to the last copy it saved, so the app opens with data even underground or with mobile data [TODO: finish this sentence]
 
 ## 3a. Features delivered
 
@@ -73,6 +91,17 @@
 | 6 | Reviews can be written and published offline, with an autosaved draft | Lucas Galindo | Kotlin |
 | 7 | Taste profile and favorites saved on the phone, Sprint 2 correction | Lucas Galindo | Kotlin |
 | 8 | "Popular by hour" and "Popular right now" work offline | Lucas Galindo | Kotlin |
+| 9 | "Best for you right now" section in For You: top 5 with rank, emoji, reported wait and the label "Matches your taste" when compatibility is 70 or more | Camilo Linares | Flutter |
+| 10 | BQ6 personalized with the Taste Profile and Dietary Preferences ("Fast food" → "Artisan Burgers", "Good value" → "Budget-friendly", diets sent as they are) | Camilo Linares | Flutter |
+| 11 | "Best for you right now" and "Popular right now" reload by themselves when the network returns | Camilo Linares | Flutter |
+| 12 | Same card design for the two sections of For You | Camilo Linares | Flutter |
+| 13 | "Popular right now" section in For You (Flutter version of Lucas's BQ11) | Camilo Linares | Flutter |
+| 14 | "By hour" screen, with the "Restaurant searches by weekday" card (BQ12 in the backend) | Camilo Linares | Flutter |
+| 15 | Search in For You, with the `search` event | Camilo Linares | Flutter |
+| 16 | Persistent telemetry queue saved in a file | Camilo Linares | Flutter |
+| 17 | Directions and share buttons on the restaurant page | Camilo Linares | Flutter |
+| 18 | Fixes listed in section 1 (changes 5–7), Sprint 2 correction | Camilo Linares | Flutter |
+| 19 | Sign in, favorites sync, BQ5 (nearby favorites) and BQ7 (Sprint 2) | Camilo Linares | Flutter |
 
 **BQ 4**
 
@@ -99,7 +128,8 @@
 
 | BQ # | Implemented by | Type | Rationale |
 |---|---|---|---|
-| 6 | Lucas Galindo | Type 2 | Students have a short break between classes, so the best place is the one they like that won't make them wait 30 minutes. BQ6 mixes the last reported wait (BQ4) with how well each place matches the student's taste profile. The match is calculated on the phone because preferences like vegan or halal can reveal personal beliefs, so the backend only sends wait times. |
+| 6 | Lucas Galindo (Kotlin) | Type 2 | Students have a short break between classes, so the best place is the one they like that won't make them wait 30 minutes. BQ6 mixes the last reported wait (BQ4) with how well each place matches the student's taste profile. The match is calculated on the phone because preferences like vegan or halal can reveal personal beliefs, so the backend only sends wait times. |
+| 6 | Camilo Linares (Flutter) | Type 2 | Which restaurants have the lowest waiting times and highest compatibility with the user's preferences? Students have a short break between classes, so the best place is one they like that won't make them wait. The data comes from the analytics engine (`GET /recommendations/best-for-you`): the BQ4 wait reports from the last 2 hours plus the catalog, and it's already in the team dashboard. The score is 50% wait time and 50% compatibility (cuisine 50, vegetarian/vegan diet 30, budget 20). The app shows the top 5 in the "Best for you right now" section. |
 
 **BQ 4**
 
@@ -126,6 +156,15 @@
 | Local draft | `BorradorResena.kt` | The student doesn't lose a half-written review if the app dies. | Lucas Galindo |
 | Last good response | `PopularidadRepository.kt` | "Popular by hour" shows the last ranking with its age instead of an error. | Lucas Galindo |
 | Offline first | `AlmacenGusto.kt` | The taste profile and favorites never need the network, so those screens work the same with or without signal. | Lucas Galindo |
+| Last good response | `best_for_you_loader.dart` (SQLite) | "Best for you right now" shows the last ranking with the time it was saved instead of an error. | Camilo Linares |
+| Telling network errors apart from server errors | `best_for_you_loader.dart` | Saved picks are shown only when there really is no network; a server error shows its own message with Retry. | Camilo Linares |
+| Automatic retry with a stream | `for_you_screen.dart` | "Best for you right now" and "Popular right now" reload as soon as the connection returns, without the student pressing Retry. | Camilo Linares |
+| Last good response | `popularity_loader.dart`, `popularity_prefs.dart` | "Popular right now" shows the last ranking with the time it was saved instead of an error. | Camilo Linares |
+| Telling network errors apart from server errors | `api_exception.dart` (`isNetworkError`), used by `popularity_loader.dart`, `taste_map_loader.dart` and `place_detail_loader.dart` | Saved data is shown only when there really is no network; a server error shows its own message with Retry. | Camilo Linares |
+| Store and forward | `telemetry_store.dart`, `telemetry_queue.dart` | Events created offline or right before the app closes are not lost. | Camilo Linares |
+| Automatic retry with a stream | `telemetry_queue.dart` | The queue sends what's pending as soon as the connection returns, without the student doing anything. | Camilo Linares |
+| Offline first | Search, `profile_prefs.dart` | Search and the student's preferences don't need the network, so they work the same with or without signal. | Camilo Linares |
+| Graceful degradation | Saved, the heart, "By hour" | Actions that really need the network say so clearly instead of showing wrong data. | Camilo Linares |
 
 **BQ 4**
 
@@ -155,6 +194,10 @@
 | Preferences, DataStore | `AlmacenGusto.kt` (`"gusto"`): taste profile and favorites | A few loose values (texts and sets of texts) that are read all together when the app opens. A table would be too much. | Lucas Galindo |
 | Local file | `borradores_resena/`, one JSON per restaurant, in `BorradorResena.kt` | A draft is one document that's rewritten whole every time. It's written to a `.tmp` file and then renamed, so if the app dies halfway the previous draft stays intact. | Lucas Galindo |
 | Local file | `popularidad_por_hora.json` in `PopularidadRepository.kt` | The last full ranking with the time it was saved, read only when there is no network. | Lucas Galindo |
+| Relational database, sqflite | `local_database.dart`: table `best_for_you_spots`, one row per restaurant | The ranking is replaced as a whole in one transaction, so offline the student never sees half of two different rankings. The database goes to version 2 with an explicit migration (`onUpgrade`) that keeps Esteban's tables. | Camilo Linares |
+| Preferences, shared_preferences | `popularity_prefs.dart`: the last ranking and the time it was saved | One small value read as a whole only when there is no network; a table would be too much. | Camilo Linares |
+| Preferences, shared_preferences | `profile_prefs.dart`: one JSON entry per screen (`profile.dietary`, `profile.taste`) | Each screen reads its entry when it opens, and saving is a single write. A table would be too much. | Camilo Linares |
+| Local file | `telemetry_queue.jsonl`: one JSON event per line | Adding an event appends one line instead of rewriting the whole list, as shared_preferences would on every event. The file is rewritten only when the backend answers 202 or 4xx, or when it passes 500 events (the oldest are dropped). It's written to a `.tmp` file and renamed over the old one, so a crash halfway leaves the previous queue intact, and corrupted lines are skipped when reading. | Camilo Linares |
 
 **BQ 4**
 
@@ -182,6 +225,14 @@
 | Coroutines on Dispatchers.IO | `withContext(Dispatchers.IO)` in `BorradorResena.kt` and `PopularidadRepository.kt` | Reading and writing files never happens on the UI thread, so typing a review doesn't stutter while the draft saves. | Lucas Galindo |
 | Parallel coroutines with async | `EnvioPendientes.kt`: reviews go in their own `async` next to events and wait reports | They go to different endpoints and don't depend on each other, so sending them at the same time makes the sync shorter. | Lucas Galindo |
 | Flow | Room queue (`observar()`) and DataStore (`perfil`, `favoritos`) | The UI updates by itself when the data changes, without asking again. | Lucas Galindo |
+| async/await | `BestForYouLoader.load()` | The loading steps read in order: cache, network, saved copy. | Camilo Linares |
+| Future with handler | `.then().catchError()` when saving the BQ6 ranking to SQLite | The write is fire-and-forget: the UI never waits for it and a failed write doesn't break the section. | Camilo Linares |
+| Stream | `Connectivity().onConnectivityChanged` in `for_you_screen.dart` | For You reacts the moment the connection returns and reloads both sections. BQ6 doesn't use an isolate because the answer is only 5 entries; the isolate is used for Popular and "By hour". | Camilo Linares |
+| Isolate | `Isolate.run(parsePopularityReport)` in `popularity_service.dart`, for the current hour and for "By hour" | JSON parsing runs off the UI thread, so For You doesn't freeze. | Camilo Linares |
+| Future with handler | `.catchError()` in `popularity_loader.dart` and the telemetry queue; `.then().catchError()` in `home_shell.dart` | Disk writes are fire-and-forget: the UI never waits for them and a failed write doesn't break the screen. Sends use async with try/catch. | Camilo Linares |
+| FutureBuilder | "Restaurant searches by weekday" card in `popular_by_hour_screen.dart` | The card shows loading, data or error directly from the state of the Future; Retry creates a new Future. | Camilo Linares |
+| async/await | `PopularityLoader.load()` | The loading steps read in order: cache, network, saved copy. | Camilo Linares |
+| Stream | `TelemetryQueue` | The queue reacts the moment the connection changes and sends what's pending. | Camilo Linares |
 
 **BQ 4**
 
@@ -207,6 +258,9 @@
 | Strategy | Where | Why | Responsible |
 |---|---|---|---|
 | LRU cache | `LruCache` with size 3 and a 5 minute TTL in `PopularidadRepository.kt` | Only two keys are in use at any moment: the current hour ("Popular right now") and the full day ("Popular by hour"). The third slot covers the change of hour: when "hour-14" comes in, the one that leaves is "hour-13", which nobody asks for anymore. The LRU limits how many entries there are and the TTL decides if one is still fresh. `LruCache` is already thread-safe, so the old Mutex was removed. | Lucas Galindo |
+| LRU cache | `BestForYouLoader`, reusing Esteban's `lru_cache.dart` | Key = taste profile, capacity 4, TTL 2 minutes. The ranking depends on the profile, so changing it can't reuse an old answer, and 4 entries cover a student trying a few profiles and going back to one. The TTL is short because wait times change quickly: the ranking uses reports from the last 2 hours. | Camilo Linares |
+| Design pattern: Service Adapter | `best_for_you_service.dart` | The screen never deals with the HTTP response; the adapter turns it into `best_for_you.dart` models, so a change in the endpoint only touches one file. | Camilo Linares |
+| LRU cache | `PopularityLoader`, reusing Esteban's `lru_cache.dart` | Only "Popular right now" uses it; "By hour" always goes to the network. Key = hour of the day (0–23), TTL 5 minutes so the ranking stays fresh without asking the backend every time For You opens. Capacity 24 because there are only 24 possible keys, so the LRU never evicts anything useful and freshness is decided by the TTL. | Camilo Linares |
 
 **BQ 4**
 
@@ -252,3 +306,14 @@
 - Implement the Taste Map with the real Uniandes area and backend coordinates (PantallaMapa.kt, MapSpotsData.kt) in Kotlin app
 - Pull requests: front-kotlin #8 · BACKEND #34
 - Reviewed and approved PR #12 of Lucas Galindo (front-kotlin)
+
+### Camilo Linares
+
+- Implement "Popular right now" and the "By hour" screen with LRU cache (reusing lru_cache.dart), isolate parsing and offline fallback (popularity_service.dart, popularity_loader.dart, popularity_prefs.dart, popular_by_hour_screen.dart, hourly_ranking.dart, weekday_searches.dart, popularity_ranking.dart, popular_now_section.dart, api_exception.dart, taste_map_loader.dart, place_detail_loader.dart) in Flutter app — front-flutter #16
+- Implement search, heart and Saved fixes, directions, share, and Dietary/Taste saved on the phone (for_you_screen.dart, spot.dart, spots_data.dart, telemetry_event.dart, favorites_controller.dart, saved_places_screen.dart, place_detail_screen.dart, home_shell.dart, food_preferences.dart, profile_prefs.dart, dietary_preferences_screen.dart, taste_profile_screen.dart) in Flutter app — front-flutter PR #20
+- Implement persistent telemetry queue with a local file and connectivity stream (telemetry_store.dart, telemetry_queue.dart, home_shell.dart, map_event_outbox.dart) in Flutter app — front-flutter #17
+- Implement sign in, favorites sync, BQ5 (nearby favorites) and BQ7, Sprint 2 (auth_session.dart, auth_repository.dart, auth_client.dart, token_store.dart, login_screen.dart, favorites_repository.dart, favorites_controller.dart, telemetry_queue.dart, telemetry_event.dart, location_service.dart, nearby_favorites_loader.dart) in Flutter app
+- Pull requests: front-flutter #18, #20, #22, #24
+- Reviewed and approved front-flutter #14 and #15 of Esteban Alvarado
+- Merged front-flutter #8 of Gabriela
+- Implement BQ6 "Best for you right now" with SQLite, LRU cache, Service Adapter and automatic reload (best_for_you.dart, best_for_you_service.dart, best_for_you_loader.dart, local_database.dart, best_for_you_section.dart, for_you_section.dart, retry_row.dart, for_you_screen.dart, home_shell.dart, best_for_you_test.dart) in Flutter app — front-flutter PR #24
