@@ -9,6 +9,8 @@
 | 5 | The Taste Map and Place Detail use saved data only when there is no network | Before, a server error also showed the saved data, as if the student were offline, hiding the real failure | Camilo Linares | Flutter |
 | 6 | The heart on the restaurant page and the Saved screen now use the student's real favorites from the server | The heart was a local variable of the screen: it started empty even if the place was saved, and it never called the server. Saved started with sample data (`sampleSpots`), showing favorites that weren't the student's | Camilo Linares | Flutter |
 | 7 | Dietary Preferences and Taste Profile are saved on the phone | "Save preferences" only closed the screen, so opening it again showed the default values, without even closing the app | Camilo Linares | Flutter |
+| 8 | `PUT /users/{id}/preferences` now saves the preferences in the backend | The endpoint answered 200 but never wrote to the database, so the compatibility % never changed with the profile. Found because 5 tests of `test_matches.py` failed | Gabriela Perdomo | Backend |
+| 9 | Removed the Notifications button from Profile | It did nothing when tapped, so it promised a feature the app doesn't have | Gabriela Perdomo | Flutter |
 
 ## 2. Eventual connectivity scenarios
 
@@ -66,6 +68,19 @@
 
 **Rationale:** A wait time is only useful if it arrives, and the moment a student reports it is usually while standing in a line with bad signal. That's why reports are saved first and sent later, and why each one carries a `reportId`: if WorkManager retries, the backend ignores the copy. For reading, every screen tries the network first and falls back to the last copy it saved, so the app opens with data even underground or with mobile data [TODO: finish this sentence]
 
+
+**BQ 13**
+
+| # | Scenario | How the app behaves | Strategy | Responsible |
+|---|---|---|---|---|
+| 1 | The student is writing a review and loses the signal | A banner says "You're offline · your review stays saved here". The text and stars keep being saved on the phone, and the Publish button changes to "Waiting for connection…". When the signal comes back the button turns on by itself | Local draft (Hive) + connection aware button | Gabriela Perdomo |
+| 2 | The student presses Publish and the request fails (no answer or timeout) | The review is not shown as published. The message says it couldn't be published and that the review is saved on the phone. The attempt is saved as a BQ13 `network` failure | Local draft (Hive), the student retries | Gabriela Perdomo |
+| 3 | The app closes while the review is being sent (crash, OS kills it, student swipes it away) | When the student opens the place again the button says "Continue your review" and the screen restores the stars and text ("We kept the draft you started at HH:mm"). On that launch the app reports the attempt as a BQ13 `crash`. If the server had already saved it, publishing again returns 409 and the draft is cleaned | Attempt saved before the request + recovery on launch | Gabriela Perdomo |
+| 4 | BQ13 events are created without internet, and the app is closed | The events stay in Hive and are sent when the app opens, after each attempt and when the connection comes back. They are deleted only after the backend answers 202 | Store and forward (Hive outbox) | Gabriela Perdomo |
+| 5 | The student opens For You without internet | The feed keeps the compatibility % of the last time, with the banner "Offline · match % from HH:mm", instead of going back to the fixed catalog %. When the connection returns the % is asked again | Cached data (stale-while-revalidate) + reconnection | Gabriela Perdomo |
+
+**Rationale:** A review takes a while to write, and students write them walking out of the restaurant, where the signal comes and goes. Losing a half written review is the main reason someone gives up on rating, so the text is always saved on the phone first. In Flutter we kept the decision of not publishing reviews offline (scenario 4 of BQ14): a review shown as published but not saved would lie to the student, so the app never says "published" until the backend answers 201. For BQ13, the crash itself is the moment the app can't send anything, so the attempt is written to disk before the request and checked the next time the app opens.
+
 ## 3a. Features delivered
 
 **BQ 14**
@@ -116,6 +131,20 @@
 | 7 | Fixed the favorite heart and the disappearing reviews, Sprint 2 correction | Tomas Diaz | Kotlin |
 | 8 | Taste Map showing the real Universidad de los Andes area (OpenStreetMap) with pins at the coordinates sent by the backend | Tomas Diaz | Kotlin |
 
+**BQ 13**
+
+| # | Feature | Responsible | App |
+|---|---|---|---|
+| 1 | BQ13 endpoint `GET /analytics/review-crashes`: attempts, crashes, reviews lost to crashes, crash impact % and the changes to prioritize, with tests | Gabriela Perdomo | Backend |
+| 2 | BQ13 card in the team dashboard | Gabriela Perdomo | Backend |
+| 3 | Review attempts tracked: every attempt sends a `review_submit` event and crashes are detected on the next launch | Gabriela Perdomo | Flutter |
+| 4 | Review drafts saved on the phone while typing, restored when coming back ("Continue your review") | Gabriela Perdomo | Flutter |
+| 5 | Offline aware Write review screen: banner and Publish button that waits for the connection | Gabriela Perdomo | Flutter |
+| 6 | Compatibility % available offline with automatic refresh | Gabriela Perdomo | Flutter |
+| 7 | Shake to decide, weather aware feed, BQ4 wait times screen and the compatibility % (Sprint 2) | Gabriela Perdomo | Flutter + Backend |
+| 8 | Fixes listed in section 1 | Gabriela Perdomo | Backend + Flutter |
+
+
 ## 3b. Business questions
 
 **BQ 14**
@@ -136,6 +165,13 @@
 | BQ # | Implemented by | Type | Rationale |
 |---|---|---|---|
 | 4 | Tomas Diaz | Type 2 | The length of the line decides where a student eats more often than the menu does. BQ4 shows the last wait time reported by other students for each restaurant, so they know before walking there. It's also the data BQ6 needs to rank places by wait. |
+
+**BQ 13**
+
+| BQ # | Implemented by | Type | Rationale |
+|---|---|---|---|
+| 13 | Gabriela Perdomo | Type * | Reviews are what makes the ratings trustworthy (BQ10), so a review lost while being sent is a lost contribution that the team never sees. BQ13 counts every attempt to publish, how many ended with the app closing, and crosses them with the `reviews` table (the server is the source of truth) to know how many of those reviews were really lost. It answers how crashes affect the published reviews (`crashImpactPercentage`) and which change to make first (`priorities`, from the most to the least frequent failure). It is in the team dashboard. |
+
 
 ## 3c. Eventual connectivity strategies
 
@@ -176,6 +212,16 @@
 | Last result saved | `RecomendacionesRepository.kt` | "Picks near you" shows the last picks with their age. | Tomas Diaz |
 | Graceful degradation | Sign in and "Picks near you" | Actions that really need the network say so clearly and the rest of the app keeps working. | Tomas Diaz |
 
+**BQ 13**
+
+| Strategy | Where | Why | Responsible |
+|---|---|---|---|
+| Local draft | `write_review_screen.dart`, `hive_store.dart` (box `review_drafts`) | The review survives losing the signal, a failed send and the app closing. | Gabriela Perdomo |
+| Connection aware action | Connectivity stream in `write_review_screen.dart` | The student can keep writing offline, the button only waits, and it turns on by itself when the signal returns. | Gabriela Perdomo |
+| Store and forward with confirmation | `review_event_outbox.dart` (box `review_events`) | BQ13 events are deleted only after a 202, so a crash or closing the app doesn't lose them. They live in Hive next to the attempts (not in the shared telemetry queue) so crash detection can check if an attempt already has its event, and only the current user's events are sent. | Gabriela Perdomo |
+| Cached data with reconnection | `match_scores_cache.dart`, `home_shell.dart` | For You keeps the student's compatibility % offline and updates it when the connection comes back. | Gabriela Perdomo |
+
+
 ## 3d. Local storage strategies
 
 **BQ 14**
@@ -206,6 +252,13 @@
 | Relational database, Room | `campusbites.db`, tables `sitios_guardados`, `detalles_guardados`, `tiempos_espera`, `eventos_pendientes` and `reportes_espera_pendientes` (`Entidades.kt`, `Daos.kt`, `CampusDb.kt`) | Structured data that's queried and replaced by restaurant, plus the queues of pending events and reports. | Tomas Diaz |
 | Preferences, DataStore | `SesionLocal.kt` (`"sesion"`) | The session is four loose values read when the app opens. | Tomas Diaz |
 | Local file | `recomendaciones_cercanas.json` in `RecomendacionesRepository.kt` | The last "Picks near you" answer for the user, used only offline. | Tomas Diaz |
+
+**BQ 13**
+
+| Strategy | Where | Why | Responsible |
+|---|---|---|---|
+| Key-value NoSQL database, Hive | `hive_store.dart`: boxes `review_drafts` (key: spot id), `review_attempts` (key: attempt id), `review_events` (key: event id) and `match_scores` (key: user id) | Every record is a small document read by one key, without relations or queries, so a table schema would only add migrations. Once a box is opened it stays in memory, so the draft is read without `await` and appears instantly. It is also a different store from the SQLite, preferences and files the team already uses in Flutter. | Gabriela Perdomo |
+
 
 ## 3e. Multi-threading strategies
 
@@ -244,6 +297,16 @@
 | CoroutineWorker | `SyncWorker.kt` | WorkManager runs the sync when the system detects network, even after the phone restarts. | Tomas Diaz |
 | StateFlow | `EstadoRed.kt` | Screens react the moment the connection changes. | Tomas Diaz |
 
+**BQ 13**
+
+| Strategy | Where | Why | Responsible |
+|---|---|---|---|
+| Future.wait | `HiveStore.open()` | The four boxes are independent files, so they are opened at the same time instead of one after the other, which makes the app start faster. | Gabriela Perdomo |
+| Single flight (shared Future) | `ReviewEventOutbox.flush()` and `MatchScoresCache._fetch()` | Several calls can arrive together (app opens and the connection returns). They all wait on the same request instead of sending the same events twice or asking for the same % twice. | Gabriela Perdomo |
+| Debounce with Timer | `_saveSoon()` in `write_review_screen.dart` | The draft is written 500 ms after the student stops typing, not on every key, so the UI never waits for the disk. | Gabriela Perdomo |
+| async* Stream | `MatchScoresCache.load()` | One call gives two values over time: the saved % right away and then the new one, and the feed is redrawn with each. | Gabriela Perdomo |
+
+
 ## 3f. Caching strategies
 
 **BQ 14**
@@ -269,6 +332,13 @@
 | LRU cache | `LruCache` of 20 restaurant details in `SpotsRepository.kt` | Reopening a restaurant during the same session doesn't read disk or parse JSON. Order: memory, then Room, then network. | Tomas Diaz |
 | LRU cache | `LruCache` of 8 cells of about 110 m, valid for 3 minutes, in `RecomendacionesRepository.kt` | A student moves between a few spots on campus; coming back to one doesn't repeat the request. | Tomas Diaz |
 | Map tile cache | osmdroid disk cache in `PantallaMapa.kt` | Areas of the campus already seen load without internet and the app makes fewer requests to OpenStreetMap. | Tomas Diaz |
+
+**BQ 13**
+
+| Strategy | Where | Why | Responsible |
+|---|---|---|---|
+| Stale-while-revalidate, two levels (memory + Hive) | `match_scores_cache.dart` | The feed shows the saved % at once and updates it when the answer arrives. Within 2 minutes it doesn't ask again (the % only changes when the profile changes or someone reviews). After editing preferences or writing a review it always asks again. It is not an LRU because there is only one list per student, nothing to evict. | Gabriela Perdomo |
+
 
 ## Contributions
 
@@ -317,3 +387,17 @@
 - Reviewed and approved front-flutter #14 and #15 of Esteban Alvarado
 - Merged front-flutter #8 of Gabriela
 - Implement BQ6 "Best for you right now" with SQLite, LRU cache, Service Adapter and automatic reload (best_for_you.dart, best_for_you_service.dart, best_for_you_loader.dart, local_database.dart, best_for_you_section.dart, for_you_section.dart, retry_row.dart, for_you_screen.dart, home_shell.dart, best_for_you_test.dart) in Flutter app — front-flutter PR #24
+
+
+### Gabriela Perdomo
+
+- Implement BQ13 endpoint, dashboard card and tests (analytics.py, analytics_service.py, telemetry_repository.py, schemas.py, dashboard.html, test_review_crashes.py) in Backend — BACKEND #__
+- Fix preferences not being saved (matches.py) in Backend — BACKEND #__
+- Implement Hive local storage and BQ13 attempt tracking with crash detection (hive_store.dart, review_submitter.dart, main.dart, telemetry_event.dart) in Flutter app — front-flutter #__
+- Implement BQ13 events store and forward (review_event_outbox.dart) in Flutter app — front-flutter #__
+- Implement review drafts and offline aware Write review screen (write_review_screen.dart, place_detail_screen.dart) in Flutter app — front-flutter #__
+- Implement stale-while-revalidate cache for the compatibility % (match_scores_cache.dart, home_shell.dart, for_you_screen.dart) in Flutter app — front-flutter #__
+- Remove the Notifications button that did nothing (profile_screen.dart) in Flutter app — front-flutter #__
+- Implement shake to decide, weather, BQ4 wait times screen and compatibility %, Sprint 2 (shake_detector.dart, weather_service.dart, wait_times_screen.dart, matches_repository.dart) in Flutter app — front-flutter #21
+- Pull requests: front-flutter #21, #__ · BACKEND #37, #__
+- Reviewed and approved PR #22 and #24 of Camilo Linares (front-flutter)
