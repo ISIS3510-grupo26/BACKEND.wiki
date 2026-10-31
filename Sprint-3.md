@@ -1,5 +1,5 @@
 ## 0. Ethics Video
-
+[![Sprint 3 Ethics Video](https://github.com/user-attachments/assets/3101ee74-76a5-42f8-8606-8fc2016d89c6)](https://youtu.be/BCIzMUpmBAw)
 
 ## 1. Changes from Sprint 2
 
