@@ -1,3 +1,6 @@
+## 0. Ethics Video
+
+
 ## 1. Changes from Sprint 2
 
 | # | Change | Why | Responsible | App |
