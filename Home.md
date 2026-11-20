@@ -27,3 +27,6 @@
 
 ## Sprint 3
 ### [Sprint 3](https://github.com/ISIS3510-grupo26/BACKEND/wiki/SPRINT-3)
+
+## Sprint 4
+### [Sprint 4](https://github.com/ISIS3510-grupo26/BACKEND/wiki/Sprint-4)
