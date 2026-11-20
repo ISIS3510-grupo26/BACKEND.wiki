@@ -42,6 +42,8 @@ Changes made after the Sprint 3 review and the oral exam. Each member adds the r
 
 ## 3. Micro-optimizations
 
+One subsection per member, with the same structure: problem, optimization, how it was measured, before and after, and logs.
+
 ### 3.1 Taste Map: tapping a pin rebuilds only what changes (Esteban Alvarado, Flutter)
 
 **Problem.** The selected pin was a field of the Taste Map's `State`. Tapping a pin called `setState`, which rebuilt the whole screen: the `FlutterMap`, its `TileLayer` with every visible tile, the `MarkerLayer`, all the pins and the place card. On every rebuild it also created a new `CachedTileProvider` and ran `hasValidCoordinates` (a Vincenty distance) for every pick, even though the picks had not changed.
@@ -114,6 +116,8 @@ Each run separately is in [`docs/profiling/taste_map/README.md`](https://github.
 
 ## 4. New views
 
+One new view per member; each member adds their row.
+
 | View | Responsible | App | What it shows |
 |---|---|---|---|
 | Compare (`compare_screen.dart`) and its picker (`compare_picker_sheet.dart`) | Esteban Alvarado | Flutter | Two restaurants side by side: taste match, rating, price, walk, wait reported now, vegetarian and cuisine, with the winner of each row in green, the verdict and buttons to open either place. It opens from the Compare button of any restaurant page; the picker searches the catalog on the phone and shows the recent comparisons. |
@@ -122,7 +126,7 @@ Each run separately is in [`docs/profiling/taste_map/README.md`](https://github.
 
 ### a. Features by sprint
 
-**Sprint 4**
+**Sprint 4** (each member adds their rows)
 
 | # | Feature | Responsible | App |
 |---|---|---|---|
@@ -153,6 +157,8 @@ Each run separately is in [`docs/profiling/taste_map/README.md`](https://github.
 | 6 | Reviews endpoint and BQ10; change password; restaurant page from the backend; Write review screen | Gabriela Perdomo | Backend + Flutter |
 
 ### b. Business questions of Sprint 4
+
+One new BQ per member, from the Sprint 1 list; each member adds their row.
 
 | BQ # | Implemented by | Type | Rationale |
 |---|---|---|---|
