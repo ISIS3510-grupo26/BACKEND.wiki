@@ -21,6 +21,7 @@
 | 12 | Type 4 | Which days of the week have the highest number of restaurant searches? |
 | 13 | Type * | How does the number of app crashes during the restaurant review submission affect the number of reviews successfully published, and what changes should be prioritized? |
 | 14 | Type * | How many times does the app display the restaurant's location incorrectly on the map or not at all, and should the map feature be improved or changed based on this? |
+|15 | type 2 | At what time of the day is the reported waiting time at each restaurant the shortest?|
 
 **Implemented this sprint (1 per member, 6 total):**
 
