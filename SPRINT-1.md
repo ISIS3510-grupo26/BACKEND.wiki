@@ -155,6 +155,7 @@ this is the case of a person who likes to socialized while eating cause he belie
 4. What is the last reported waiting time for each restaurant?
 5. Which restaurants in the user’s favorite list are open now and within a 15 minute walk?
 6. Which restaurants have the lowest waiting times and highest compatibility with the user's preferences?
+15. At what time of the day is the reported waiting time at each restaurant the shortest?
 
 ### **Type 3**
 7. How many active users add one or more restaurants to their favorites each month? 
