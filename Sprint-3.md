@@ -354,8 +354,10 @@
 - Implement BQ14 endpoint and team dashboard (analytics.py, analytics_service.py, dashboard.html) in Backend — BACKEND #30
 - Fix password length and Unicode bugs in authentication (auth_service.py, schemas.py) in Backend — BACKEND #31
 - Align password rules and messages with the backend (password_rules.dart, login_screen.dart) in Flutter app — front-flutter #13
-- Pull requests: front-flutter #PR, #PR · BACKEND #PR, #PR
+- Pull requests: front-flutter #14, #15 · BACKEND #32, #33
 - Reviewed and approved PR #35 of Lucas Galindo (BACKEND)
+- Reviewed and merged PR #34 of Tomas Diaz (BACKEND)
+- Merged PR #21 of Gabriela Perdomo (front-flutter)
 
 ### Lucas Galindo
 
@@ -394,13 +396,13 @@
 
 ### Gabriela Perdomo
 
-- Implement BQ13 endpoint, dashboard card and tests (analytics.py, analytics_service.py, telemetry_repository.py, schemas.py, dashboard.html, test_review_crashes.py) in Backend — BACKEND #__
-- Fix preferences not being saved (matches.py) in Backend — BACKEND #__
-- Implement Hive local storage and BQ13 attempt tracking with crash detection (hive_store.dart, review_submitter.dart, main.dart, telemetry_event.dart) in Flutter app — front-flutter #__
-- Implement BQ13 events store and forward (review_event_outbox.dart) in Flutter app — front-flutter #__
-- Implement review drafts and offline aware Write review screen (write_review_screen.dart, place_detail_screen.dart) in Flutter app — front-flutter #__
-- Implement stale-while-revalidate cache for the compatibility % (match_scores_cache.dart, home_shell.dart, for_you_screen.dart) in Flutter app — front-flutter #__
-- Remove the Notifications button that did nothing (profile_screen.dart) in Flutter app — front-flutter #__
+- Implement BQ13 endpoint, dashboard card and tests (analytics.py, analytics_service.py, telemetry_repository.py, schemas.py, dashboard.html, test_review_crashes.py) in Backend — BACKEND #39
+- Fix preferences not being saved (matches.py) in Backend — BACKEND #39
+- Implement Hive local storage and BQ13 attempt tracking with crash detection (hive_store.dart, review_submitter.dart, main.dart, telemetry_event.dart) in Flutter app — front-flutter #25
+- Implement BQ13 events store and forward (review_event_outbox.dart) in Flutter app — front-flutter #25
+- Implement review drafts and offline aware Write review screen (write_review_screen.dart, place_detail_screen.dart) in Flutter app — front-flutter #25
+- Implement stale-while-revalidate cache for the compatibility % (match_scores_cache.dart, home_shell.dart, for_you_screen.dart) in Flutter app — front-flutter #25
+- Remove the Notifications button that did nothing (profile_screen.dart) in Flutter app — front-flutter #25
 - Implement shake to decide, weather, BQ4 wait times screen and compatibility %, Sprint 2 (shake_detector.dart, weather_service.dart, wait_times_screen.dart, matches_repository.dart) in Flutter app — front-flutter #21
-- Pull requests: front-flutter #21, #__ · BACKEND #37, #__
-- Reviewed and approved PR #22 and #24 of Camilo Linares (front-flutter)
+- Pull requests: front-flutter #21, #25 · BACKEND #37, #39
+- Reviewed and approved PR #22 and merged PR #18, #20 and #24 of Camilo Linares (front-flutter)
