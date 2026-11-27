@@ -212,3 +212,38 @@ One new BQ per member, from the Sprint 1 list; each member adds their row.
 - Implement BQ9 endpoint, dashboard card and tests (analytics.py, analytics_service.py, telemetry_repository.py, schemas.py, dashboard.html, test_recommendation_visits.py) in Backend — BACKEND #40
 - Sprint 4 milestone, issues, the SPRINT 4 Kanban board and this wiki page — BACKEND #41
 - Pull requests: front-flutter #37 · BACKEND #42
+- Reviewed, approved and merged PR #51 of Camilo Linares (BACKEND) and PR #40 of Camilo Linares (front-flutter)
+- Merged PR #48 of Tomas Diaz (BACKEND) and left a written review
+
+### Lucas Galindo
+
+- Implement BQ5 and BQ7 with favorites saved in the account (FavoritosRepository.kt, FavoritosLocal.kt, TelemetriaCargas.kt, CampusBitesApi.kt) in Kotlin app — front-kotlin #17, #18
+- Implement the new view "Open near you" (AbiertosCercaRepository.kt, AbiertoCerca.kt, PantallaAbiertosCerca.kt, CampusBitesViewModel.kt) in Kotlin app — front-kotlin #17
+- Micro-optimization of the restaurant list with its test (SpotsParaUi.kt, MicroOptimizacionSpotsTest.kt) in Kotlin app — front-kotlin #17
+- Add tests for the BQ6 score with wait and taste (test_best_for_you.py) in Backend — BACKEND #46, #47
+- Pull requests: front-kotlin #17 · BACKEND #46
+- Reviewed and merged PR #19 of Tomas Diaz (front-kotlin) and PR #42 of Esteban Alvarado (BACKEND)
+
+### Tomas Diaz
+
+- Implement the new view "Best time to go" with Room and offline mode (MejorHoraRepository.kt, EsperasPorHora.kt, MejorHora.kt, PantallaMejorHora.kt, CampusDb.kt) in Kotlin app — front-kotlin #19, #20
+- Micro-optimization of the search (Perfilado.kt, SpotsRepository.kt, PantallaParaTi.kt) in Kotlin app — front-kotlin #19, #21
+- Implement the "Best time to go" endpoint, its dashboard card, a script to simulate wait reports and tests (wait_times_service.py, wait_times_repository.py, analytics.py, schemas.py, dashboard.html, simulate_wait_reports.py, test_best_time_to_go.py) in Backend — BACKEND #48, #49, #50
+- Pull requests: front-kotlin #19 · BACKEND #48
+- Reviewed and merged PR #17 of Lucas Galindo (front-kotlin) and PR #46 of Lucas Galindo (BACKEND)
+
+### Camilo Linares
+
+- Implement offline first favorites with Hive, a queue of pending changes and a single sync at a time (favorites_local_store.dart, favorites_controller.dart) in Flutter app — front-flutter #28, #29
+- Show the restaurant photo with the image cache in Best for you, Popular right now and By hour (spot_photo.dart, for_you_section.dart, popular_by_hour_screen.dart) in Flutter app — front-flutter #30
+- Separate the offline message from the server error in login and ignore double taps (login_screen.dart) in Flutter app — front-flutter #31
+- Implement the new view "All reviews" with pagination, LRU cache, offline copy in Hive and Helpful offline (all_reviews_screen.dart, all_reviews_loader.dart, reviews_service.dart, reviews_local_store.dart, helpful_queue.dart) in Flutter app — front-flutter #38, #40
+- Implement BQ8 review interactions event (review_interactions.dart, telemetry_event.dart) in Flutter app — front-flutter #40
+- Implement BQ8 endpoint and dashboard card, paginated reviews and idempotent Helpful votes (analytics.py, analytics_service.py, reviews_repository.py, spots.py, db.py, dashboard.html, seed_dashboard.py) in Backend — BACKEND #43, #44, #51
+- Pull requests: front-flutter #28, #29, #30, #31, #40 · BACKEND #51
+- Reviewed in writing and merged PR #37 of Esteban Alvarado (front-flutter)
+
+### Gabriela Perdomo
+
+- Sprint 3 corrections: reviews, wait times, preferences, profile and password without internet in Flutter app — front-flutter #26
+- Pull requests: front-flutter #26
