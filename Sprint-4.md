@@ -234,16 +234,14 @@ One new BQ per member, from the Sprint 1 list; each member adds their row.
 
 ### Camilo Linares
 
-- Implement offline first favorites with Hive, a queue of pending changes and a single sync at a time (favorites_local_store.dart, favorites_controller.dart) in Flutter app — front-flutter #28, #29
-- Show the restaurant photo with the image cache in Best for you, Popular right now and By hour (spot_photo.dart, for_you_section.dart, popular_by_hour_screen.dart) in Flutter app — front-flutter #30
-- Separate the offline message from the server error in login and ignore double taps (login_screen.dart) in Flutter app — front-flutter #31
+- Sprint 3 corrections, not part of Sprint 4 (listed in section 1): offline first favorites with Hive, restaurant photos with the image cache and login offline messages — front-flutter #28, #29, #30, #31
 - Implement the new view "All reviews" with pagination, LRU cache, offline copy in Hive and Helpful offline (all_reviews_screen.dart, all_reviews_loader.dart, reviews_service.dart, reviews_local_store.dart, helpful_queue.dart) in Flutter app — front-flutter #38, #40
 - Implement BQ8 review interactions event (review_interactions.dart, telemetry_event.dart) in Flutter app — front-flutter #40
 - Implement BQ8 endpoint and dashboard card, paginated reviews and idempotent Helpful votes (analytics.py, analytics_service.py, reviews_repository.py, spots.py, db.py, dashboard.html, seed_dashboard.py) in Backend — BACKEND #43, #44, #51
-- Pull requests: front-flutter #28, #29, #30, #31, #40 · BACKEND #51
+- Pull requests: front-flutter #40 · BACKEND #51
 - Reviewed in writing and merged PR #37 of Esteban Alvarado (front-flutter)
 
 ### Gabriela Perdomo
 
-- Sprint 3 corrections: reviews, wait times, preferences, profile and password without internet in Flutter app — front-flutter #26
+- Sprint 3 corrections, not part of Sprint 4 (listed in section 1): reviews, wait times, preferences, profile and password without internet in Flutter app — front-flutter #26
 - Pull requests: front-flutter #26
