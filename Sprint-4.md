@@ -1,3 +1,7 @@
+## 0. Ethics Video
+[![Sprint 4 Ethics Video](https://github.com/user-attachments/assets/1d8cb93f-6a16-4409-94f7-95c1823a1210)](https://youtu.be/UQqTCXNTOuQ)
+
+
 ## 1. Changes from Sprint 3
 
 Changes made after the Sprint 3 review and the oral exam. Each member adds the rows of their own changes.
