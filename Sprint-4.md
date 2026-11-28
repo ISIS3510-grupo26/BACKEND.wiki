@@ -10,8 +10,9 @@ Changes made after the Sprint 3 review and the oral exam. Each member adds the r
 | 4 | BQ14 events of a load that failed for lack of network go to the offline outbox even if the phone says it has Wi-Fi | With Wi-Fi without internet the events went to the queue and could be lost | Esteban Alvarado | Flutter |
 | 5 | Offline banner also when the picks come from the LRU cache, failed map tiles load again, clearer offline messages, an old load can't replace a newer one, and the Place Detail never starts two loads at once | Found while testing eventual connectivity with airplane mode after Sprint 3 | Esteban Alvarado | Flutter |
 | 6 | Reviews, wait times, preferences, profile and password handle the lack of internet | Sprint 3 corrections (front-flutter PR #26) | Gabriela Perdomo | Flutter |
-| 7 | Favorites work offline first with Hive: the heart stays, the change is queued and sent when the network returns | Sprint 3 corrections (front-flutter PR #28 and #29) | Camilo Linares | Flutter |
-| 8 | Login ignores a double tap and separates the offline message from the server error | Sprint 3 corrections (front-flutter PR #31) | Camilo Linares | Flutter |
+| 7 | Favorites work offline first with Hive: the heart stays as the student left it, the change is queued and sent when the network returns, and Saved shows the copy on the phone with "Offline · saved places from HH:mm" | Offline the heart reverted on any error and Saved showed "Couldn't load your saved places" because there was no local copy (front-flutter PR #28 and #29) | Camilo Linares | Flutter |
+| 8 | Login shows a single error under the form, ignores a double tap and separates the offline message from the server error | Old SnackBars stayed on screen, a double tap sent the form twice and every failure looked the same (front-flutter PR #31) | Camilo Linares | Flutter |
+| 9 | Restaurant photos in Best for you, Popular right now and By hour use `SpotPhoto` with `CachedNetworkImage` | Photos were downloaded again on every scroll and didn't show offline (front-flutter PR #30) | Camilo Linares | Flutter |
 
 ## 2. Value proposition delivered
 
@@ -25,11 +26,11 @@ Changes made after the Sprint 3 review and the oral exam. Each member adds the r
 | Available time | "Best for you right now" ranks by the last reported wait (BQ4) and by taste match (BQ6); "In a rush" and "5 min walk" filters; walking minutes on every card and in Compare | 2, 3, 4 |
 | Nearby and new places | Live Taste Map with the nearest highest rated places the student hasn't tried yet (BQ3); nearby open favorites (BQ5) | 2 |
 | Budget | Budget filter and price on every card; Compare marks the cheapest option | 2, 4 |
-| Experiences from other students | Reviews and ratings that students publish (BQ10), wait time reports (BQ4), "Popular right now" from what other students open (BQ11) | 2, 3 |
+| Experiences from other students | Reviews and ratings that students publish (BQ10); All reviews with sort, stars, search and Helpful votes (BQ8); wait time reports (BQ4), "Popular right now" from what other students open (BQ11) | 2, 3, 4 |
 | Confidence before spending money | Compare puts two places side by side (match, rating, price, walk, wait, vegetarian) and says which one wins | 4 |
 | Works on campus, where the signal comes and goes | Every screen keeps the last data it saw and says how old it is, actions are queued and sent when the network returns | 3, 4 |
 
-**Does it work? The business questions measure it.** BQ9 (Sprint 4) closes the loop of the value proposition: it measures how many students who open a compatibility recommendation actually walk to that restaurant. BQ10 measures whether students trust the community enough to rate, BQ7 whether they keep using favorites month after month, and BQ13 and BQ14 whether reviews and the map fail in ways that would break that trust. All of them are in the team dashboard (`GET /dashboard` in the backend), fed by the telemetry the apps send.
+**Does it work? The business questions measure it.** BQ9 (Sprint 4) closes the loop of the value proposition: it measures how many students who open a compatibility recommendation actually walk to that restaurant. BQ8 (Sprint 4) measures whether students read and use the experiences of other students when they open a restaurant. BQ10 measures whether students trust the community enough to rate, BQ7 whether they keep using favorites month after month, and BQ13 and BQ14 whether reviews and the map fail in ways that would break that trust. All of them are in the team dashboard (`GET /dashboard` in the backend), fed by the telemetry the apps send.
 
 **Revenue model.** The data behind the BQs is also what the revenue model sells. BQ11 (views and searches per restaurant and hour) and BQ12 (searches per weekday) tell a restaurant when a sponsored placement or a promotion reaches more students. BQ9 is the number a restaurant would pay for: how many students who were recommended a place by compatibility actually went there. Ads and sponsored placements are not in the app yet; the data they need is.
 
@@ -114,6 +115,91 @@ Each run separately is in [`docs/profiling/taste_map/README.md`](https://github.
 
 **Logs.** The summaries of the 6 runs, the widget rebuild counts and the full timelines of the first run are in front-flutter, folder [`docs/profiling/taste_map`](https://github.com/ISIS3510-grupo26/front-flutter/tree/esteban-sprint4/docs/profiling/taste_map). Load a `*.timeline.json` in DevTools (Performance, Load data) to see the frames.
 
+### 3.2 Reviews and HomeShell: building only what changes (Camilo Linares, Flutter)
+
+**Problem.** Two screens built much more than what changed or what the student could see:
+- **Restaurant page.** The page built every review as a child of its list, with a `for ... _ReviewCard` inside `SliverList.list` (`place_detail_screen.dart:582` in commit 56661ba). With 200 reviews the page kept 200 cards alive and laid out their text on every rebuild.
+- **HomeShell.** One `ListenableBuilder` over `Listenable.merge([_favorites, _preferences])` rebuilt the `IndexedStack` with the 4 tabs on every `notifyListeners` (`home_shell.dart:489` in commit bebac72). Every tap on a heart fires one or two, so For You, Saved, Taste Map and Profile all rebuilt even though Taste Map and Profile don't use favorites.
+
+**Optimizations** (`lib/screens/place_detail_screen.dart`, `lib/screens/home_shell.dart`, branch `perf/reviews-list`)
+1. **The restaurant page shows only the first 5 reviews.** `_previewReviews = 5` (line 74), taken at line 289 and built with `SliverList.builder` (line 597). A "See all reviews (N)" button (line 620) opens the new All reviews view, which paginates, and sends the BQ8 `open_all` interaction.
+2. **Each tab of the HomeShell listens only to what it uses** (`home_shell.dart:485-544`). For You listens to `_forYouInputs`, Saved to `_favorites`, Taste Map to nothing, and Profile already listened to the preferences by itself. Gabriela's memoization of For You stays as it was.
+
+Before (every review is a child of the page, one listener for the 4 tabs):
+```dart
+SliverList.list(children: [
+  ...
+  for (final review in reviews) _ReviewCard(review: review),   // 200 cards
+]),
+
+ListenableBuilder(
+  listenable: Listenable.merge([_favorites, _preferences]),
+  builder: (context, _) => IndexedStack(
+    index: _tab,
+    children: [forYou, saved, tasteMap, profile],              // 4 tabs per heart tap
+  ),
+),
+```
+
+After (5 reviews built lazily, each tab listens by itself):
+```dart
+static const _previewReviews = 5;
+final preview = reviews.take(_previewReviews).toList();
+SliverList.builder(
+  itemCount: preview.length,
+  itemBuilder: (context, i) => _ReviewCard(review: preview[i]),   // "See all reviews (N)" opens the rest
+),
+
+IndexedStack(index: _tab, children: [
+  ListenableBuilder(listenable: _forYouInputs, builder: (_, __) => forYou),
+  ListenableBuilder(listenable: _favorites, builder: (_, __) => saved),
+  tasteMap,                                                    // listens to nothing
+  profile,                                                     // listens to preferences by itself
+]),
+```
+
+**How it was measured.** Profiling tool: the **Flutter timeline** recorded in **profile mode** by `integration_test` with `binding.traceAction`, on a physical Android phone. The test `integration_test/place_detail_perf_test.dart` opens a restaurant with 200 seeded reviews and does 5 loads, 30 rebuilds and 80 drags. The test `integration_test/home_shell_perf_test.dart` taps the heart of the first card 20 times. The script `docs/profiling/count_rebuilds.py` (generalized so it works for any test) counts which widgets rebuild from the timeline. The screenshots come from Flutter DevTools, Performance with "Trace widget builds" and CPU Profiler in Bottom up; for them the same scenario runs without `traceAction` (`PERF_DEVTOOLS`) and waits for the call to `ext.campus_bites.startPerf` before starting (`PERF_WAIT_FOR_START`). Each version was run 3 times; the tables show the average. Commits: restaurant page before 56661ba and after 5342adf; HomeShell before bebac72.
+
+```
+flutter drive --profile --no-dds --driver=test_driver/perf_driver.dart --target=integration_test/place_detail_perf_test.dart
+flutter drive --profile --no-dds --driver=test_driver/perf_driver.dart --target=integration_test/home_shell_perf_test.dart
+```
+
+**Results (restaurant page)**
+
+| Metric | Before | After | Change |
+|---|---|---|---|
+| `_ReviewCard` built during the scroll | 41 | 9 | -78% |
+| 99th percentile frame build time, 30 rebuilds (ms) | 13.34 | 9.73 | -27% |
+| 90th percentile frame build time (ms) | 7.20 | 6.44 | -11% |
+| Average frame build time (ms) | 3.32 | 3.19 | -4% |
+| Worst frame (ms) | 13.58 | 17.09 | +26% (noise) |
+| Widgets per rebuild | 556 | 617 | +11% |
+| Load: average / 99th percentile (ms) | 4.06 / 14.48 | 4.07 / 16.93 | no improvement |
+| CPU in `_NativeParagraph._layout` (ms) | 36.3 | 9.4 | -74% |
+| CPU in `updateSemantics` (ms) | 42.2 | 13.5 | -68% |
+| CPU in `ParagraphBuilder.build` (ms) | ~32.7 | 8.2 | -75% |
+| CPU samples | 3,745 / 1.4 s | 3,254 / 1.3 s | |
+
+![Reviews profiling before and after](images/sprint4/reviews_list_profiling.png)
+
+**Results (HomeShell)**
+
+| Metric | Before | After | Change |
+|---|---|---|---|
+| Widgets rebuilt per tap | 1,751 | 1,517 | -13% |
+| Taste Map / Profile / `IndexedStack` rebuilt per tap | 1 / 1 / 1 | 0 / 0 / 0 | -100% |
+| 99th percentile frame build time of the tap (ms) | 21.90 | 21.19 | -3% |
+| Worst frame (ms) | 26.88 | 25.55 | -5% |
+| Frames over 16 ms | 13.67 | 15.33 | +12% (noise) |
+| CPU samples | 4,579 / 1.9 s | 4,440 / 1.9 s | about the same |
+
+![HomeShell profiling before and after](images/sprint4/home_shell_profiling.png)
+
+**What the numbers show.** On the restaurant page the direct effect is in the reviews and their text: 78% fewer `_ReviewCard` built and about 70% less CPU laying out paragraphs and updating semantics, because the page no longer keeps 200 reviews alive. The frame time improves less (-27% at the 99th percentile, -4% on average) because `SliverList.list` was already lazy in layout and paint; the gain is in building less, laying out less text and memory. The load doesn't change, because the reviews already came in the same response. The scroll is not comparable: the new page is short, so the 80 drags reach the end and paint the overscroll effect (155 frames against 73), which is also why the worst frame and the widgets per rebuild go up. In DevTools the before is frame 355 (Build 2.3 · Layout 2.5 · Paint 1.6 · Raster 10.1 ms) and the after frame 326 (Build 3.3 · Layout 2.8 · Raster 12.5 ms); a single frame is an example, the comparison is the table. In the HomeShell, Taste Map, Profile and the `IndexedStack` stopped rebuilding on every heart tap. The frame time barely moves because about 1,500 of the 1,517 widgets that still rebuild belong to For You itself; the next step is to rebuild only the card that changed, noted in the README. In DevTools the before is frame 2049 (jank, Build 15.6 ms), and the after a typical tap (frame 2066, Paint 1.1 · Raster 6.6 ms, no jank) and the first tap (frame 2060, Build 26.8 ms, startup cost).
+
+**Logs.** The 3 runs of each version, `frame_times.csv`, the full timelines of the first run (`timelines_run1.zip`), the DevTools screenshots and a README are in front-flutter, branch `perf/reviews-list`, folders [`docs/profiling/reviews_list`](https://github.com/ISIS3510-grupo26/front-flutter/tree/perf/reviews-list/docs/profiling/reviews_list) and [`docs/profiling/home_shell_rebuilds`](https://github.com/ISIS3510-grupo26/front-flutter/tree/perf/reviews-list/docs/profiling/home_shell_rebuilds), each with `before/` and `after/`. Load a timeline in DevTools (Performance, Load data) to see the frames.
+
 ## 4. New views
 
 One new view per member; each member adds their row.
@@ -121,6 +207,7 @@ One new view per member; each member adds their row.
 | View | Responsible | App | What it shows |
 |---|---|---|---|
 | Compare (`compare_screen.dart`) and its picker (`compare_picker_sheet.dart`) | Esteban Alvarado | Flutter | Two restaurants side by side: taste match, rating, price, walk, wait reported now, vegetarian and cuisine, with the winner of each row in green, the verdict and buttons to open either place. It opens from the Compare button of any restaurant page; the picker searches the catalog on the phone and shows the recent comparisons. |
+| All reviews (`all_reviews_screen.dart`) | Camilo Linares | Flutter | Every review of a restaurant, with chips to sort (newest, highest, lowest, most helpful) and to filter by stars, search with a 300 ms debounce, more pages when the student reaches the end and a Helpful button with its counter. It opens from "Student Reviews (N)" and from "See all reviews (N)" on the restaurant page. Offline it shows the saved copy, and sort, stars and search work on it. |
 
 ## 5. Functionalities of the app
 
@@ -134,6 +221,10 @@ One new view per member; each member adds their row.
 | 2 | BQ9: the app follows the recommendations opened from "Best for you right now" and the feed sorted by match, and detects the visit by GPS while the app is open ("You made it to …") | Esteban Alvarado | Flutter |
 | 3 | BQ9 endpoint `GET /api/v1/analytics/recommendation-visits` and its card in the team dashboard | Esteban Alvarado | Backend |
 | 4 | Micro-optimization of the Taste Map with profiling evidence | Esteban Alvarado | Flutter |
+| 5 | All reviews: new view with pages, sort, stars, search and Helpful votes that work offline | Camilo Linares | Flutter |
+| 6 | BQ8: the app sends one `review_interaction` per action and visit (open all, sort, filter, search, helpful) | Camilo Linares | Flutter |
+| 7 | BQ8 endpoint `GET /api/v1/analytics/review-interactions` and its card in the team dashboard; reviews endpoint with pages, sort, stars and search; Helpful votes that can be sent twice safely | Camilo Linares | Backend |
+| 8 | Micro-optimization of the restaurant page and the HomeShell with profiling evidence | Camilo Linares | Flutter |
 
 **Sprint 3**
 
@@ -163,6 +254,7 @@ One new BQ per member, from the Sprint 1 list; each member adds their row.
 | BQ # | Implemented by | Type | Rationale |
 |---|---|---|---|
 | 9 | Esteban Alvarado | Type 3 | *What is the rate of users that visit restaurants based on the app's compatibility recommendations each month?* The value proposition promises recommendations students trust enough to act on, and this is the only BQ that checks the action, not the click. The app sends `recommendation_open` when a student opens a place from "Best for you right now" or from the feed sorted by their match, and `recommendation_visit` when the phone gets within 100 m of that place in the next 4 hours. The backend reports, per month, how many students opened recommendations, how many of them went, the rate and the most visited places. It is in the team dashboard. It is also the number the revenue model can sell to restaurants. |
+| 8 | Camilo Linares | Type 3 | *What percentage of restaurant page visits include an interaction with the comments each month?* The value proposition promises experiences from other students, and this BQ checks whether students actually use them before choosing. A visit is the `restaurant_detail` event the app already sent; an interaction is opening All reviews, sorting, filtering by stars, searching or marking a review as Helpful. The app sends `review_interaction` with the id `rvi-<visit eventId>-<action>`, once per action and visit, so a visit counts only once and no new columns were needed. The backend reports, per month, the page visits, the visits with an interaction, the percentage and the split by action, with 0 in months without data and a platform filter. It is in the team dashboard. |
 
 ### c. Eventual connectivity strategies
 
@@ -174,6 +266,9 @@ One new BQ per member, from the Sprint 1 list; each member adds their row.
 | Automatic retry on reconnection | Connectivity stream in `compare_screen.dart` with `retryAfterReconnect` | Compare reloads by itself at 1, 3 and 6 s; a reload that is still offline doesn't change what the student sees | Esteban Alvarado |
 | Offline first | `compare_picker_sheet.dart` | The picker and "Recent comparisons" only use the catalog and SQLite on the phone | Esteban Alvarado |
 | Store and forward | BQ9 events through `telemetry_queue.dart` (file); candidates in SQLite | A visit detected offline is sent when the network returns, and a recommendation opened before closing the app can still become a visit | Esteban Alvarado |
+| Network first with local fallback | `all_reviews_loader.dart`, `all_reviews_screen.dart` | Without network All reviews shows the pages saved in Hive with "Offline · reviews from HH:mm", and sort, stars and search work on that copy; with nothing saved it explains it loads when back online | Camilo Linares |
+| Telling network errors apart from server errors | `all_reviews_loader.dart` | A server error shows "CampusBites couldn't load the reviews right now." with Retry and never the saved copy, so a real failure isn't hidden | Camilo Linares |
+| Store and forward | `helpful_queue.dart` (toggle at line 64, flush at line 74) | A Helpful vote offline stays marked as pending and is sent when the network returns, one at a time; a 4xx drops it and a 5xx keeps it. The backend answers 204 to a repeated vote, so sending it again is safe | Camilo Linares |
 
 ### d. Local storage strategies
 
@@ -182,6 +277,8 @@ One new BQ per member, from the Sprint 1 list; each member adds their row.
 | Relational database, sqflite | `campus_bites.db` version 3, table `comparisons` (`comparison_history.dart`) | Recent comparisons are ordered by date and trimmed to 10 with one SQL statement, inside the same transaction as the insert. The same pair in either order is one row (`pair_id`) | Esteban Alvarado |
 | Relational database, sqflite | Table `recommendation_candidates` (`recommendation_visit_tracker.dart`) | Candidates must survive closing the app (the student opens a recommendation, closes CampusBites and walks there) and are deleted by age with a query | Esteban Alvarado |
 | Explicit migration | `local_database.dart`, `onUpgrade` from 2 to 3 | Phones with Sprint 3 keep their saved picks, pages and BQ6 ranking instead of starting over | Esteban Alvarado |
+| Key-value, Hive | Box `review_pages` (`reviews_local_store.dart`) | Each page is saved with the user's votes and `savedAt`, so the offline copy says how old it is | Camilo Linares |
+| Key-value, Hive | Box `helpful_pending` (`reviews_local_store.dart`) | reviewId → state the student wants; voting and unvoting offline keeps only the last state, so only one request is sent. Both boxes are cleared on sign out (`main.dart`) | Camilo Linares |
 
 ### e. Multi-threading strategies
 
@@ -192,6 +289,9 @@ One new BQ per member, from the Sprint 1 list; each member adds their row.
 | Future with handler | `.catchError()` when saving pages, waits and the comparison | Disk writes are fire-and-forget; the screen never waits for them | Esteban Alvarado |
 | Single flight (shared Future) | `RecommendationVisitTracker.checkForVisits()` | Opening the app, coming back to it and the 2 minute timer can ask together; they share one GPS read and a visit is never sent twice | Esteban Alvarado |
 | Timer | `startWatching()` / `stopWatching()` in `recommendation_visit_tracker.dart` | Checks every 2 minutes only while the app is in the foreground and there are candidates | Esteban Alvarado |
+| Parallel futures (`Future.wait`) | `all_reviews_loader.dart` | The page of reviews and the user's Helpful votes are two independent requests; they run at the same time | Camilo Linares |
+| Isolate | `Isolate.run(parseReviewPage)` in `reviews_service.dart` | The page is decoded and its text prepared for search off the UI thread, so the list never stutters when a page arrives | Camilo Linares |
+| Stream | `helpful_queue.dart` | The view listens to the pending votes through a stream, and only one send runs at a time, so a vote is never sent twice | Camilo Linares |
 
 ### f. Caching strategies
 
@@ -199,6 +299,7 @@ One new BQ per member, from the Sprint 1 list; each member adds their row.
 |---|---|---|---|
 | LRU cache of restaurant pages | `CompareLoader`, reusing `lru_cache.dart`, capacity 6, TTL 5 min | A student compares A with B, then A with C, and goes back to a page: none of those asks for the same page again. 6 covers three comparisons; 5 minutes keeps ratings fresh | Esteban Alvarado |
 | LRU cache of wait times | `CompareLoader`, capacity 1, TTL 2 min | The BQ4 list is the same for every comparison; 2 minutes because waits change fast | Esteban Alvarado |
+| LRU cache of review pages | `all_reviews_loader.dart`, capacity 12, TTL 2 min, key (spot, sort, stars, search, page) | A student changes the sort or the stars and goes back: the same page isn't asked for again. 2 minutes so new reviews and Helpful counts show up soon | Camilo Linares |
 
 ## Contributions
 
@@ -238,6 +339,7 @@ One new BQ per member, from the Sprint 1 list; each member adds their row.
 - Implement the new view "All reviews" with pagination, LRU cache, offline copy in Hive and Helpful offline (all_reviews_screen.dart, all_reviews_loader.dart, reviews_service.dart, reviews_local_store.dart, helpful_queue.dart) in Flutter app — front-flutter #38, #40
 - Implement BQ8 review interactions event (review_interactions.dart, telemetry_event.dart) in Flutter app — front-flutter #40
 - Implement BQ8 endpoint and dashboard card, paginated reviews and idempotent Helpful votes (analytics.py, analytics_service.py, reviews_repository.py, spots.py, db.py, dashboard.html, seed_dashboard.py) in Backend — BACKEND #43, #44, #51
+- Micro-optimization of the restaurant page and the HomeShell with profiling before and after (place_detail_screen.dart, home_shell.dart, place_detail_perf_test.dart, home_shell_perf_test.dart, count_rebuilds.py) in Flutter app — front-flutter #39
 - Pull requests: front-flutter #40 · BACKEND #51
 - Reviewed in writing and merged PR #37 of Esteban Alvarado (front-flutter)
 
