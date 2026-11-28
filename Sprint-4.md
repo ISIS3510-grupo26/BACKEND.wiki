@@ -23,7 +23,7 @@ Changes made after the Sprint 3 review and the oral exam. Each member adds the r
 | Part of the value proposition | What delivers it in the app | Sprint |
 |---|---|---|
 | Personalized recommendations based on tastes and dietary preferences | Taste Profile and Dietary Preferences saved on the phone; compatibility % per restaurant calculated from the profile and from students with similar tastes; the For You feed sorted by that match; "Why it fits your profile" on each restaurant | 2, 3 |
-| Available time | "Best for you right now" ranks by the last reported wait (BQ4) and by taste match (BQ6); "In a rush" and "5 min walk" filters; walking minutes on every card and in Compare | 2, 3, 4 |
+| Available time | "Best for you right now" ranks by the last reported wait (BQ4) and by taste match (BQ6); "In a rush" and "5 min walk" filters; walking minutes on every card and in Compare; "Best time to go" tells at what hour each restaurant has the shortest line, so the student can plan around their classes (BQ15) | 2, 3, 4 |
 | Nearby and new places | Live Taste Map with the nearest highest rated places the student hasn't tried yet (BQ3); nearby open favorites (BQ5) | 2 |
 | Budget | Budget filter and price on every card; Compare marks the cheapest option | 2, 4 |
 | Experiences from other students | Reviews and ratings that students publish (BQ10); All reviews with sort, stars, search and Helpful votes (BQ8); wait time reports (BQ4), "Popular right now" from what other students open (BQ11) | 2, 3, 4 |
@@ -32,10 +32,10 @@ Changes made after the Sprint 3 review and the oral exam. Each member adds the r
 
 **Does it work? The business questions measure it.** BQ9 (Sprint 4) closes the loop of the value proposition: it measures how many students who open a compatibility recommendation actually walk to that restaurant. BQ8 (Sprint 4) measures whether students read and use the experiences of other students when they open a restaurant. BQ10 measures whether students trust the community enough to rate, BQ7 whether they keep using favorites month after month, and BQ13 and BQ14 whether reviews and the map fail in ways that would break that trust. All of them are in the team dashboard (`GET /dashboard` in the backend), fed by the telemetry the apps send.
 
-**Revenue model.** The data behind the BQs is also what the revenue model sells. BQ11 (views and searches per restaurant and hour) and BQ12 (searches per weekday) tell a restaurant when a sponsored placement or a promotion reaches more students. BQ9 is the number a restaurant would pay for: how many students who were recommended a place by compatibility actually went there. Ads and sponsored placements are not in the app yet; the data they need is.
+**Revenue model.** The data behind the BQs is also what the revenue model sells. BQ11 (views and searches per restaurant and hour) and BQ12 (searches per weekday) tell a restaurant when a sponsored placement or a promotion reaches more students. BQ9 is the number a restaurant would pay for: how many students who were recommended a place by compatibility actually went there. Ads and sponsored placements are not in the app yet; the data they need is. BQ15 (average wait per restaurant and hour) also shows a restaurant the hours when it is empty, which is when a promotion would bring more students.
 
 **First value proposition vs. final app.** The core promise (personalized discovery with trust from other students) was built and is measured. Some ideas from Sprint 1 changed or stayed out:
-- *Short on time* (functional scenario 5) became the wait times, the "In a rush" filter and "Best for you right now" instead of a separate mode.
+- *Short on time* (functional scenario 5) became the wait times, the "In a rush" filter, "Best for you right now" and "Best time to go" (when to go to avoid the line) instead of a separate mode.
 - *Compare two restaurants* (functional scenario 10) was added in Sprint 4.
 - *Crowdsourced dietary tags* (PAS 6) are reduced to the vegetarian flag and the dietary preferences of the profile.
 - *Who else is going* (functional scenario 9) and the social meal idea were left out: they need to share information about one student with others, and the team gave priority to finding a good place fast.
@@ -200,6 +200,90 @@ flutter drive --profile --no-dds --driver=test_driver/perf_driver.dart --target=
 
 **Logs.** The 3 runs of each version, `frame_times.csv`, the full timelines of the first run (`timelines_run1.zip`), the DevTools screenshots and a README are in front-flutter, branch `perf/reviews-list`, folders [`docs/profiling/reviews_list`](https://github.com/ISIS3510-grupo26/front-flutter/tree/perf/reviews-list/docs/profiling/reviews_list) and [`docs/profiling/home_shell_rebuilds`](https://github.com/ISIS3510-grupo26/front-flutter/tree/perf/reviews-list/docs/profiling/home_shell_rebuilds), each with `before/` and `after/`. Load a timeline in DevTools (Performance, Load data) to see the frames.
 
+
+### 3.3 For You search: the feed is calculated only when the search really changes (Gabriela Perdomo, Flutter)
+
+**Problem.** For You listened to the search box with `_search.addListener(() => setState(() {}))`. A `TextEditingController` notifies on every change of its value, and the value is the text **and** the selection, so moving the cursor, selecting a word or a space at the end also called `setState`. Every `setState` ran the whole `build()`, and `build()` calculated the feed again from zero (filter the spots, copy each one with its compatibility %, sort by match and order by distance when it rains) and built every visible `SpotCard` again, even when the feed was the same as one frame before. It is the screen of quality scenario 1 of Sprint 1 (fast recommendation update when the student changes what they are looking for).
+
+**Optimizations** (`lib/screens/for_you_screen.dart`, front-flutter PR #41)
+1. **Only rebuild for a change the student can see.** `_onSearchChanged` keeps the trimmed query and whether the box is empty (for the clear button); if neither changed it returns without `setState`.
+2. **Memoization of the feed and its cards.** `build()` puts everything the feed depends on in a record. If it is equal to the last one, the same feed and the same `SpotCard` objects are reused; Flutter sees the same widget instance and skips that subtree.
+
+Before:
+```dart
+_search.addListener(() => setState(() {}));
+...
+final query = _search.text.trim();
+var feed = [
+  for (final spot in widget.spots)
+    if (searching ? spot.matchesSearch(query) : _activeFilters.every(spot.matchesFilter))
+      scores?[spot.id] == null ? spot : spot.copyWith(affinityPercent: scores![spot.id]),
+];
+if (scores != null) feed.sort((a, b) => b.affinityPercent.compareTo(a.affinityPercent));
+feed = orderForWeather(feed, weather);
+...
+itemBuilder: (context, index) => SpotCard(spot: feed[index], ...),
+```
+
+After:
+```dart
+void _onSearchChanged() {
+  final query = _search.text.trim();
+  final empty = _search.text.isEmpty;
+  if (query == _query && empty == _searchBoxEmpty) return; // cursor, selection, space at the end
+  setState(() {
+    _query = query;
+    _searchBoxEmpty = empty;
+  });
+}
+...
+final inputs = (widget.spots, scores, query, _filtersVersion, weather, openSpot, widget.onToggleSaved);
+if (inputs != _feedInputs) {
+  _feedInputs = inputs;
+  _feed = Timeline.timeSync('ForYouFeed', () { /* filter, match %, sort, rain */ });
+  _cards = [for (final spot in _feed) SpotCard(key: ValueKey(spot.id), spot: spot, ...)];
+}
+...
+itemBuilder: (context, index) => cards[index], // same instance: Flutter skips the rebuild
+```
+
+The record works because `HomeShell` always gives a new list of spots or a new map of scores when they change (it never edits them in place). `_filtersVersion` goes up on every filter toggle because `_activeFilters` is a `Set` edited in place.
+
+**How it was measured.** Profiling tool: the **Flutter timeline** recorded in **profile mode** by `integration_test` with `binding.traceAction`, on a real phone (Samsung Galaxy Z Flip5, Android 16), 3 runs before and 3 after. The test `integration_test/for_you_search_perf_test.dart` opens For You with 60 spots, each with a different match %, while it rains, and changes the search box 32 times: types "burger" letter by letter, moves the cursor 3 times after each letter, adds a space at the end and deletes letter by letter. `ForYouFeed` is a `Timeline.timeSync` event around the feed calculation (in both versions), so the timeline shows how many times the feed was calculated and how long it took. A second recording with `debugProfileBuildsEnabled` counts the widgets built. `profiling.py` turns the timelines into the table.
+
+```
+flutter drive --profile --no-dds --driver=test_driver/perf_driver.dart --target=integration_test/for_you_search_perf_test.dart
+python docs/profiling/for_you_search/profiling.py collect before 1
+python docs/profiling/for_you_search/profiling.py table
+```
+
+Before = commit `f9aee11`, after = commit `883fbad`.
+
+**Results** (per change of the search box, median of 3 runs)
+
+| Metric | Before (median) | After (median) | Change |
+|---|---|---|---|
+| Times the feed was calculated (`ForYouFeed`) | 0.59 | 0.38 | -36% |
+| Time inside `ForYouFeed` (ms) | 0.126 | 0.051 | -60% |
+| Widgets rebuilt | 371.6 | 270 | -27% |
+| `SpotCard` rebuilt | 2.5 | 1.5 | -40% |
+| `Text` rebuilt | 21.53 | 14.88 | -31% |
+| Average frame build time (ms) | 4.24 | 3.69 | -13% |
+| Average frame build time with build profiling on (ms) | 5.85 | 4.06 | -31% |
+| 99th percentile frame build time (ms) | 16.67 | 24.2 | +45% |
+
+Each run separately is in [`docs/profiling/for_you_search/README.md`](https://github.com/ISIS3510-grupo26/front-flutter/blob/main/docs/profiling/for_you_search/README.md).
+
+![before](https://github.com/user-attachments/assets/90d3f177-e973-40bf-9e34-257dd9c0a102)
+
+![after](https://github.com/user-attachments/assets/4307a341-c6f6-4d6b-9d85-4d7ebbcb1cd3)
+
+
+**What the numbers show.** After the optimization the feed is calculated 12 times in the 32 changes (0.38 per change), exactly the changes where the search text really changes (6 letters typed and 6 deleted); the 18 cursor moves, the space and removing that space no longer do anything. Before it was 19 times: on a real phone several notifications that arrive in the same frame produce a single build, so not all 32 became a rebuild, but the cursor moves still did. With less work the time spent calculating the feed drops 60%, a quarter of the widgets are no longer built and the average frame is faster. The 99th percentile and the worst frame are the 2 or 3 frames per run where the screen switches between the feed and the search results (first letter and empty box), rebuilt in both versions; with only 64 frames per run they depend on one frame and moved in the other direction. They stay the cost of that switch, not of the cursor moves.
+
+**Logs.** The summaries of the 6 runs, `results.csv` and the full timelines of the first run are in front-flutter, folder [`docs/profiling/for_you_search`](https://github.com/ISIS3510-grupo26/front-flutter/tree/main/docs/profiling/for_you_search). The `*.timeline.json` files open in Perfetto (ui.perfetto.dev, Open trace file); searching `ForYouFeed` shows each calculation.
+
+
 ## 4. New views
 
 One new view per member; each member adds their row.
@@ -208,6 +292,7 @@ One new view per member; each member adds their row.
 |---|---|---|---|
 | Compare (`compare_screen.dart`) and its picker (`compare_picker_sheet.dart`) | Esteban Alvarado | Flutter | Two restaurants side by side: taste match, rating, price, walk, wait reported now, vegetarian and cuisine, with the winner of each row in green, the verdict and buttons to open either place. It opens from the Compare button of any restaurant page; the picker searches the catalog on the phone and shows the recent comparisons. |
 | All reviews (`all_reviews_screen.dart`) | Camilo Linares | Flutter | Every review of a restaurant, with chips to sort (newest, highest, lowest, most helpful) and to filter by stars, search with a 300 ms debounce, more pages when the student reaches the end and a Helpful button with its counter. It opens from "Student Reviews (N)" and from "See all reviews (N)" on the restaurant page. Offline it shows the saved copy, and sort, stars and search work on it. |
+| Best time to go (`best_time_screen.dart`) | Gabriela Perdomo | Flutter | BQ15: the calmest hour on campus with one bar per hour, and for each restaurant the hour to go and the hour to avoid with their average wait, what the line usually is at the current hour and its bars. Windows of 7 days and 4 weeks and pull to refresh. It opens from the Best time button of Wait times now; offline it shows the copy saved on the phone with the time it was saved and reloads by itself when the network returns |
 
 ## 5. Functionalities of the app
 
@@ -225,6 +310,7 @@ One new view per member; each member adds their row.
 | 6 | BQ8: the app sends one `review_interaction` per action and visit (open all, sort, filter, search, helpful) | Camilo Linares | Flutter |
 | 7 | BQ8 endpoint `GET /api/v1/analytics/review-interactions` and its card in the team dashboard; reviews endpoint with pages, sort, stars and search; Helpful votes that can be sent twice safely | Camilo Linares | Backend |
 | 8 | Micro-optimization of the restaurant page and the HomeShell with profiling evidence | Camilo Linares | Flutter |
+| Best time to go (`best_time_screen.dart`) | Gabriela Perdomo | Flutter | BQ15: the calmest hour on campus with one bar per hour, and for each restaurant the hour to go and the hour to avoid with their average wait, what the line usually is at the current hour and its bars. Windows of 7 days and 4 weeks and pull to refresh. It opens from the Best time button of Wait times now; offline it shows the copy saved on the phone with the time it was saved and reloads by itself when the network returns |
 
 **Sprint 3**
 
@@ -255,6 +341,7 @@ One new BQ per member, from the Sprint 1 list; each member adds their row.
 |---|---|---|---|
 | 9 | Esteban Alvarado | Type 3 | *What is the rate of users that visit restaurants based on the app's compatibility recommendations each month?* The value proposition promises recommendations students trust enough to act on, and this is the only BQ that checks the action, not the click. The app sends `recommendation_open` when a student opens a place from "Best for you right now" or from the feed sorted by their match, and `recommendation_visit` when the phone gets within 100 m of that place in the next 4 hours. The backend reports, per month, how many students opened recommendations, how many of them went, the rate and the most visited places. It is in the team dashboard. It is also the number the revenue model can sell to restaurants. |
 | 8 | Camilo Linares | Type 3 | *What percentage of restaurant page visits include an interaction with the comments each month?* The value proposition promises experiences from other students, and this BQ checks whether students actually use them before choosing. A visit is the `restaurant_detail` event the app already sent; an interaction is opening All reviews, sorting, filtering by stars, searching or marking a review as Helpful. The app sends `review_interaction` with the id `rvi-<visit eventId>-<action>`, once per action and visit, so a visit counts only once and no new columns were needed. The backend reports, per month, the page visits, the visits with an interaction, the percentage and the split by action, with 0 in months without data and a platform filter. It is in the team dashboard. |
+| 15 | Gabriela Perdomo (Flutter view; the endpoint `GET /api/v1/analytics/best-time-to-go` was made by Tomas Diaz for the Kotlin app) | Type 2 | *At what time of the day is the reported waiting time at each restaurant the shortest?* Wait times now (BQ4) tells how long the line is right now; this one lets the student plan when to go, around their classes, using the same reports. It answers the "available time" part of the value proposition |
 
 ### c. Eventual connectivity strategies
 
@@ -269,6 +356,9 @@ One new BQ per member, from the Sprint 1 list; each member adds their row.
 | Network first with local fallback | `all_reviews_loader.dart`, `all_reviews_screen.dart` | Without network All reviews shows the pages saved in Hive with "Offline · reviews from HH:mm", and sort, stars and search work on that copy; with nothing saved it explains it loads when back online | Camilo Linares |
 | Telling network errors apart from server errors | `all_reviews_loader.dart` | A server error shows "CampusBites couldn't load the reviews right now." with Retry and never the saved copy, so a real failure isn't hidden | Camilo Linares |
 | Store and forward | `helpful_queue.dart` (toggle at line 64, flush at line 74) | A Helpful vote offline stays marked as pending and is sent when the network returns, one at a time; a 4xx drops it and a 5xx keeps it. The backend answers 204 to a repeated vote, so sending it again is safe | Camilo Linares |
+| Cache, then network, then local copy | `best_time_loader.dart` | Without network Best time to go shows the last report of that window saved in SQLite, with "Offline · saved at HH:MM"; an average of days of reports is still useful hours later | Gabriela Perdomo |
+| Telling network errors apart from server errors | `best_time_loader.dart` (`isNetworkError`) | A server error shows its own message and Try again, never the old copy, so a real failure isn't hidden | Gabriela Perdomo |
+| Automatic reload on reconnection | Connectivity stream in `best_time_screen.dart` | If the screen is showing the saved copy or the offline message, it asks the backend again by itself when the network returns; online it does nothing, so it doesn't reload while the student reads | Gabriela Perdomo |
 
 ### d. Local storage strategies
 
@@ -279,6 +369,8 @@ One new BQ per member, from the Sprint 1 list; each member adds their row.
 | Explicit migration | `local_database.dart`, `onUpgrade` from 2 to 3 | Phones with Sprint 3 keep their saved picks, pages and BQ6 ranking instead of starting over | Esteban Alvarado |
 | Key-value, Hive | Box `review_pages` (`reviews_local_store.dart`) | Each page is saved with the user's votes and `savedAt`, so the offline copy says how old it is | Camilo Linares |
 | Key-value, Hive | Box `helpful_pending` (`reviews_local_store.dart`) | reviewId → state the student wants; voting and unvoting offline keeps only the last state, so only one request is sent. Both boxes are cleared on sign out (`main.dart`) | Camilo Linares |
+| Relational database, sqflite | `wait_times.db` version 2, tables `best_time_reports`, `best_time_spots`, `best_time_hours` (`wait_times_store.dart`) | It is the same data as the wait times (reports) summarized by hour, and it is relational: a window has restaurants and each restaurant has hours. Each window is replaced in one transaction with a batch, so the copy is never half old and half new | Gabriela Perdomo |
+| Explicit migration | `wait_times_store.dart`, `onUpgrade` from 1 to 2 | Phones with Sprint 3 keep their wait times and pending reports; only the new tables are created | Gabriela Perdomo |
 
 ### e. Multi-threading strategies
 
@@ -292,6 +384,9 @@ One new BQ per member, from the Sprint 1 list; each member adds their row.
 | Parallel futures (`Future.wait`) | `all_reviews_loader.dart` | The page of reviews and the user's Helpful votes are two independent requests; they run at the same time | Camilo Linares |
 | Isolate | `Isolate.run(parseReviewPage)` in `reviews_service.dart` | The page is decoded and its text prepared for search off the UI thread, so the list never stutters when a page arrives | Camilo Linares |
 | Stream | `helpful_queue.dart` | The view listens to the pending votes through a stream, and only one send runs at a time, so a vote is never sent twice | Camilo Linares |
+| Isolate | `Isolate.run(parseBestTimeReport)` in `best_time_service.dart` | The answer has every restaurant with up to 24 hours plus the campus hours; it is decoded off the UI thread so the spinner keeps moving. It is a top-level function so the isolate only gets the bytes | Gabriela Perdomo |
+| async/await | `BestTimeLoader.load()` | Cache, network and SQLite are read one after the other without blocking the UI thread | Gabriela Perdomo |
+| Future with handler | `.catchError()` when saving the report in SQLite | The screen shows the report right away; if the write fails only the offline copy is lost | Gabriela Perdomo |
 
 ### f. Caching strategies
 
@@ -300,6 +395,8 @@ One new BQ per member, from the Sprint 1 list; each member adds their row.
 | LRU cache of restaurant pages | `CompareLoader`, reusing `lru_cache.dart`, capacity 6, TTL 5 min | A student compares A with B, then A with C, and goes back to a page: none of those asks for the same page again. 6 covers three comparisons; 5 minutes keeps ratings fresh | Esteban Alvarado |
 | LRU cache of wait times | `CompareLoader`, capacity 1, TTL 2 min | The BQ4 list is the same for every comparison; 2 minutes because waits change fast | Esteban Alvarado |
 | LRU cache of review pages | `all_reviews_loader.dart`, capacity 12, TTL 2 min, key (spot, sort, stars, search, page) | A student changes the sort or the stars and goes back: the same page isn't asked for again. 2 minutes so new reviews and Helpful counts show up soon | Camilo Linares |
+| LRU cache of the best time report | `BestTimeLoader`, reusing `lru_cache.dart`, capacity 2, TTL 10 min, key = window in days | The screen offers only two windows, so both fit and switching between the chips never asks the backend again. It is an average of days of reports, so 10 minutes old is still a good answer (Wait times now has no cache because it shows the last report) | Gabriela Perdomo |
+| Memoization of the feed and its cards | `for_you_screen.dart` (micro-optimization) | The feed and its `SpotCard` objects are kept in memory with the inputs they came from and reused while those inputs are the same | Gabriela Perdomo |
 
 ## Contributions
 
@@ -346,4 +443,8 @@ One new BQ per member, from the Sprint 1 list; each member adds their row.
 ### Gabriela Perdomo
 
 - Sprint 3 corrections, not part of Sprint 4 (listed in section 1): reviews, wait times, preferences, profile and password without internet in Flutter app — front-flutter #26
-- Pull requests: front-flutter #26
+- Implement the new view "Best time to go" with LRU cache, isolate and offline copy in SQLite (best_time_screen.dart, best_time_loader.dart, best_time_service.dart, best_time.dart, wait_times_store.dart, wait_times_screen.dart, home_shell.dart) and its tests (g_best_time_test.dart) in Flutter app — front-flutter #41
+- Micro-optimization of the For You search with profiling before and after on a real phone (for_you_screen.dart, for_you_search_perf_test.dart, profiling.py, g_for_you_memo_test.dart) in Flutter app — front-flutter #41
+- Demo wait reports on startup so Best time to go has data on Render (demo_seed.py, config.py, main.py, test_demo_seed.py) in Backend — BACKEND #__
+- Backend deployed on Render and Flutter APK distributed with Firebase App Distribution
+- Pull requests: front-flutter #41 · BACKEND #53
